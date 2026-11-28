@@ -1071,7 +1071,7 @@ html[lang="fr"] .val2 .cur2{order:2}
 @media(max-width:600px){.sw button{min-width:0;flex:1 1 140px;padding:11px 14px}.sw button small{font-size:11.5px}}
 
 .ag-stage{position:relative;width:100%;aspect-ratio:1200/720;overflow:hidden;border-radius:10px;background:#050608}
-.ag{position:absolute;left:0;top:0;width:1200px;height:720px;transform-origin:0 0;display:flex;gap:12px;padding:12px;font:13px/1.4 Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#eef1f6;background:#040507;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;letter-spacing:normal}
+.ag{position:absolute;left:0;top:0;width:1200px;height:720px;transform-origin:0 0;display:flex;gap:12px;padding:12px;font:13px/1.4 Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#eef1f6;background:#040507;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;letter-spacing:normal;-webkit-text-size-adjust:100%;text-size-adjust:100%;isolation:isolate}
 .ag *{-webkit-user-select:none;user-select:none;box-sizing:border-box}
 .ag h1,.ag h2,.ag h3,.ag p{margin:0;max-width:none;font-family:inherit;letter-spacing:normal;text-wrap:wrap;line-height:1.25}
 .ag .a-shield{position:absolute;inset:0;z-index:60}
@@ -1115,7 +1115,7 @@ html[lang="fr"] .val2 .cur2{order:2}
 .ag .a-ph{display:flex;align-items:flex-end;gap:10px;margin-bottom:12px}
 .ag .a-ph div:first-child{flex:1}.ag .a-ph h2{font-size:26px;font-weight:600;letter-spacing:-.02em}
 .ag .a-ph p{font-size:11.5px;color:#8f97a7;margin-top:3px}
-.ag .a-card{background:rgba(17,19,25,.6);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.075);border-radius:14px;padding:13px}
+.ag .a-card{background:rgba(16,18,24,.92);border:1px solid rgba(255,255,255,.075);border-radius:14px;padding:13px}
 .ag .a-card h3{font-size:12.5px;font-weight:600}
 .ag .mut{color:#8f97a7}.ag .up{color:#3ddc84}.ag .dn{color:#ff6b6b}
 .ag .num{font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -1137,7 +1137,7 @@ html[lang="fr"] .val2 .cur2{order:2}
 .ag .seg span.on{background:rgba(255,255,255,.1);color:#eef1f6}.ag .seg span.b{background:#2d7cff;color:#fff}
 .ag .fig{position:relative;height:222px}
 .ag .fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.ag .ln{fill:none;stroke:#3a8bff;stroke-width:2.4;stroke-dasharray:1;stroke-dashoffset:1;animation:ag-draw 1.4s ease-out .3s forwards}
+.ag .ln{fill:none;stroke:#3a8bff;stroke-width:2.4;stroke-dasharray:var(--L,2000);stroke-dashoffset:var(--L,2000);animation:ag-draw 1.4s ease-out .3s forwards}
 @keyframes ag-draw{to{stroke-dashoffset:0}}
 .ag .lp{fill:none;stroke:rgba(255,255,255,.26);stroke-width:1.5;stroke-dasharray:4 5}
 .ag .ar{opacity:0;animation:ag-fade .8s ease .9s forwards}@keyframes ag-fade{to{opacity:1}}
@@ -1157,7 +1157,7 @@ html[lang="fr"] .val2 .cur2{order:2}
 .ag .li{padding:6px 0;font-size:11.5px}.ag .li .r{display:flex;justify-content:space-between}
 /* agenda */
 .ag .wk{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;height:calc(100% - 64px)}
-.ag .dy{border:1px solid rgba(255,255,255,.075);border-radius:13px;background:rgba(17,19,25,.6);padding:8px;display:flex;flex-direction:column;gap:7px}
+.ag .dy{border:1px solid rgba(255,255,255,.075);border-radius:13px;background:rgba(16,18,24,.92);padding:8px;display:flex;flex-direction:column;gap:7px}
 .ag .dy.td{border-color:rgba(45,124,255,.55);box-shadow:inset 0 0 0 1px rgba(45,124,255,.2)}
 .ag .dh{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:5px;border-bottom:1px solid rgba(255,255,255,.075)}
 .ag .dh span{color:#8f97a7;font-size:11px}.ag .dh b{font-size:17px;font-weight:600}.ag .td .dh b{color:#6aa6ff}
@@ -1174,7 +1174,7 @@ html[lang="fr"] .val2 .cur2{order:2}
 .ag .lg span.on{color:#eef1f6;border-color:rgba(45,124,255,.6);background:rgba(45,124,255,.12)}.ag .lg span.on::before{display:none}
 /* kanban */
 .ag .bd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;height:calc(100% - 64px)}
-.ag .ln2{border:1px solid rgba(255,255,255,.075);border-radius:13px;background:rgba(17,19,25,.6);padding:9px;display:flex;flex-direction:column;gap:8px;transition:border-color .25s,background .25s}
+.ag .ln2{border:1px solid rgba(255,255,255,.075);border-radius:13px;background:rgba(16,18,24,.92);padding:9px;display:flex;flex-direction:column;gap:8px;transition:border-color .25s,background .25s}
 .ag .ln2.ov{border-color:rgba(45,124,255,.7);background:rgba(45,124,255,.08)}
 .ag .lh b{display:flex;align-items:center;gap:6px;font-size:12px}.ag .lh b::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
 .ag .lh b span{font-size:10px;padding:0 6px;border-radius:99px;background:rgba(255,255,255,.08);color:#8f97a7}
@@ -1184,7 +1184,7 @@ html[lang="fr"] .val2 .cur2{order:2}
 .ag .kc p{font-weight:600;font-size:12px;margin:4px 0 1px}.ag .kc small{font-size:10.5px;color:#8f97a7}
 .ag .kc .pg{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:10px;color:#8f97a7}.ag .kc .pg .bar{flex:1;margin:0;height:4px}
 .ag .kc .k3{display:flex;justify-content:space-between;align-items:center;margin-top:7px}.ag .kc .k3 b{font-size:12px}
-.ag .kc.gh{position:absolute;z-index:40;transform:rotate(-2deg) scale(1.04);box-shadow:0 24px 50px rgba(0,0,0,.6),0 0 0 1px rgba(45,124,255,.55);background:#191c24}
+.ag .kc.gh{position:absolute;z-index:40;margin:0;will-change:transform;box-shadow:0 24px 50px rgba(0,0,0,.6),0 0 0 1px rgba(45,124,255,.55);background:#191c24}
 .ag .kc.ph{opacity:.28;border-style:dashed}
 .ag .kc.dp{animation:ag-dp .45s cubic-bezier(.34,1.56,.64,1)}@keyframes ag-dp{from{transform:scale(.94);border-color:#2d7cff}}
 .ag .late{color:#ff6b6b}
@@ -1694,8 +1694,8 @@ html[lang="fr"] .val2 .cur2{order:2}
 <div><span>Comandas fechadas hoje</span><b data-n="2">0</b><span class="dl"><em>↑ 0%</em>vs semana passada</span></div></div>
 <div class="ch"><div><h3>Estúdio de vendas</h3><p>R$ 326.280,00 neste período · <span class="up">+52%</span> vs período anterior</p></div><div style="display:flex;gap:6px"><div class="seg"><span class="b">Anterior</span></div><div class="seg"><span class="s12">12M</span><span class="on s6">6M</span><span>30D</span><span>7D</span></div></div></div>
 <div class="fig"><svg viewBox="0 0 620 230" preserveAspectRatio="none"><defs><linearGradient id="agGa" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2d7cff" stop-opacity=".38"/><stop offset="1" stop-color="#2d7cff" stop-opacity="0"/></linearGradient></defs><line x1="0" x2="620" y1="12" y2="12" class="gl"/><line x1="0" x2="620" y1="60" y2="60" class="gl"/><line x1="0" x2="620" y1="108" y2="108" class="gl"/><line x1="0" x2="620" y1="156" y2="156" class="gl"/><line x1="0" x2="620" y1="204" y2="204" class="gl"/>
-<g class="r6"><path d="M0.0,169.4 C62.0,169.4 62.0,157.9 124.0,157.9 C186.0,157.9 186.0,146.4 248.0,146.4 C310.0,146.4 310.0,150.2 372.0,150.2 C434.0,150.2 434.0,127.2 496.0,127.2 C558.0,127.2 558.0,138.7 620.0,138.7" class="lp"/><path class="ar" d="M0.0,161.8 C62.0,161.8 62.0,146.4 124.0,146.4 C186.0,146.4 186.0,154.1 248.0,154.1 C310.0,154.1 310.0,125.3 372.0,125.3 C434.0,125.3 434.0,35.0 496.0,35.0 C558.0,35.0 558.0,100.3 620.0,100.3 L620,204 L0,204Z" fill="url(#agGa)"/><path d="M0.0,161.8 C62.0,161.8 62.0,146.4 124.0,146.4 C186.0,146.4 186.0,154.1 248.0,154.1 C310.0,154.1 310.0,125.3 372.0,125.3 C434.0,125.3 434.0,35.0 496.0,35.0 C558.0,35.0 558.0,100.3 620.0,100.3" class="ln" pathLength="1"/><text x="0" y="226" text-anchor="start" class="ax">jun</text><text x="124" y="226" text-anchor="middle" class="ax">jul</text><text x="248" y="226" text-anchor="middle" class="ax">ago</text><text x="372" y="226" text-anchor="middle" class="ax">set</text><text x="496" y="226" text-anchor="middle" class="ax">out</text><text x="620" y="226" text-anchor="end" class="ax">nov</text></g>
-<g class="r12"><path d="M0.0,181.0 C28.2,181.0 28.2,175.2 56.4,175.2 C84.5,175.2 84.5,169.4 112.7,169.4 C140.9,169.4 140.9,173.3 169.1,173.3 C197.3,173.3 197.3,165.6 225.5,165.6 C253.6,165.6 253.6,161.8 281.8,161.8 C310.0,161.8 310.0,157.9 338.2,157.9 C366.4,157.9 366.4,154.1 394.5,154.1 C422.7,154.1 422.7,150.2 450.9,150.2 C479.1,150.2 479.1,152.2 507.3,152.2 C535.5,152.2 535.5,127.2 563.6,127.2 C591.8,127.2 591.8,138.7 620.0,138.7" class="lp"/><path class="ar" d="M0.0,165.6 C28.2,165.6 28.2,154.1 56.4,154.1 C84.5,154.1 84.5,157.9 112.7,157.9 C140.9,157.9 140.9,140.6 169.1,140.6 C197.3,140.6 197.3,146.4 225.5,146.4 C253.6,146.4 253.6,131.0 281.8,131.0 C310.0,131.0 310.0,136.8 338.2,136.8 C366.4,136.8 366.4,123.4 394.5,123.4 C422.7,123.4 422.7,111.8 450.9,111.8 C479.1,111.8 479.1,117.6 507.3,117.6 C535.5,117.6 535.5,35.0 563.6,35.0 C591.8,35.0 591.8,100.3 620.0,100.3 L620,204 L0,204Z" fill="url(#agGa)"/><path d="M0.0,165.6 C28.2,165.6 28.2,154.1 56.4,154.1 C84.5,154.1 84.5,157.9 112.7,157.9 C140.9,157.9 140.9,140.6 169.1,140.6 C197.3,140.6 197.3,146.4 225.5,146.4 C253.6,146.4 253.6,131.0 281.8,131.0 C310.0,131.0 310.0,136.8 338.2,136.8 C366.4,136.8 366.4,123.4 394.5,123.4 C422.7,123.4 422.7,111.8 450.9,111.8 C479.1,111.8 479.1,117.6 507.3,117.6 C535.5,117.6 535.5,35.0 563.6,35.0 C591.8,35.0 591.8,100.3 620.0,100.3" class="ln" pathLength="1"/><text x="0" y="226" text-anchor="start" class="ax">dez</text><text x="56" y="226" text-anchor="middle" class="ax">jan</text><text x="113" y="226" text-anchor="middle" class="ax">fev</text><text x="169" y="226" text-anchor="middle" class="ax">mar</text><text x="225" y="226" text-anchor="middle" class="ax">abr</text><text x="282" y="226" text-anchor="middle" class="ax">mai</text><text x="338" y="226" text-anchor="middle" class="ax">jun</text><text x="395" y="226" text-anchor="middle" class="ax">jul</text><text x="451" y="226" text-anchor="middle" class="ax">ago</text><text x="507" y="226" text-anchor="middle" class="ax">set</text><text x="564" y="226" text-anchor="middle" class="ax">out</text><text x="620" y="226" text-anchor="end" class="ax">nov</text></g></svg></div></div>
+<g class="r6"><path d="M0.0,169.4 C62.0,169.4 62.0,157.9 124.0,157.9 C186.0,157.9 186.0,146.4 248.0,146.4 C310.0,146.4 310.0,150.2 372.0,150.2 C434.0,150.2 434.0,127.2 496.0,127.2 C558.0,127.2 558.0,138.7 620.0,138.7" class="lp"/><path class="ar" d="M0.0,161.8 C62.0,161.8 62.0,146.4 124.0,146.4 C186.0,146.4 186.0,154.1 248.0,154.1 C310.0,154.1 310.0,125.3 372.0,125.3 C434.0,125.3 434.0,35.0 496.0,35.0 C558.0,35.0 558.0,100.3 620.0,100.3 L620,204 L0,204Z" fill="url(#agGa)"/><path d="M0.0,161.8 C62.0,161.8 62.0,146.4 124.0,146.4 C186.0,146.4 186.0,154.1 248.0,154.1 C310.0,154.1 310.0,125.3 372.0,125.3 C434.0,125.3 434.0,35.0 496.0,35.0 C558.0,35.0 558.0,100.3 620.0,100.3" class="ln"/><text x="0" y="226" text-anchor="start" class="ax">jun</text><text x="124" y="226" text-anchor="middle" class="ax">jul</text><text x="248" y="226" text-anchor="middle" class="ax">ago</text><text x="372" y="226" text-anchor="middle" class="ax">set</text><text x="496" y="226" text-anchor="middle" class="ax">out</text><text x="620" y="226" text-anchor="end" class="ax">nov</text></g>
+<g class="r12"><path d="M0.0,181.0 C28.2,181.0 28.2,175.2 56.4,175.2 C84.5,175.2 84.5,169.4 112.7,169.4 C140.9,169.4 140.9,173.3 169.1,173.3 C197.3,173.3 197.3,165.6 225.5,165.6 C253.6,165.6 253.6,161.8 281.8,161.8 C310.0,161.8 310.0,157.9 338.2,157.9 C366.4,157.9 366.4,154.1 394.5,154.1 C422.7,154.1 422.7,150.2 450.9,150.2 C479.1,150.2 479.1,152.2 507.3,152.2 C535.5,152.2 535.5,127.2 563.6,127.2 C591.8,127.2 591.8,138.7 620.0,138.7" class="lp"/><path class="ar" d="M0.0,165.6 C28.2,165.6 28.2,154.1 56.4,154.1 C84.5,154.1 84.5,157.9 112.7,157.9 C140.9,157.9 140.9,140.6 169.1,140.6 C197.3,140.6 197.3,146.4 225.5,146.4 C253.6,146.4 253.6,131.0 281.8,131.0 C310.0,131.0 310.0,136.8 338.2,136.8 C366.4,136.8 366.4,123.4 394.5,123.4 C422.7,123.4 422.7,111.8 450.9,111.8 C479.1,111.8 479.1,117.6 507.3,117.6 C535.5,117.6 535.5,35.0 563.6,35.0 C591.8,35.0 591.8,100.3 620.0,100.3 L620,204 L0,204Z" fill="url(#agGa)"/><path d="M0.0,165.6 C28.2,165.6 28.2,154.1 56.4,154.1 C84.5,154.1 84.5,157.9 112.7,157.9 C140.9,157.9 140.9,140.6 169.1,140.6 C197.3,140.6 197.3,146.4 225.5,146.4 C253.6,146.4 253.6,131.0 281.8,131.0 C310.0,131.0 310.0,136.8 338.2,136.8 C366.4,136.8 366.4,123.4 394.5,123.4 C422.7,123.4 422.7,111.8 450.9,111.8 C479.1,111.8 479.1,117.6 507.3,117.6 C535.5,117.6 535.5,35.0 563.6,35.0 C591.8,35.0 591.8,100.3 620.0,100.3" class="ln"/><text x="0" y="226" text-anchor="start" class="ax">dez</text><text x="56" y="226" text-anchor="middle" class="ax">jan</text><text x="113" y="226" text-anchor="middle" class="ax">fev</text><text x="169" y="226" text-anchor="middle" class="ax">mar</text><text x="225" y="226" text-anchor="middle" class="ax">abr</text><text x="282" y="226" text-anchor="middle" class="ax">mai</text><text x="338" y="226" text-anchor="middle" class="ax">jun</text><text x="395" y="226" text-anchor="middle" class="ax">jul</text><text x="451" y="226" text-anchor="middle" class="ax">ago</text><text x="507" y="226" text-anchor="middle" class="ax">set</text><text x="564" y="226" text-anchor="middle" class="ax">out</text><text x="620" y="226" text-anchor="end" class="ax">nov</text></g></svg></div></div>
 <div class="r2"><div class="a-card pop" style="--d:250"><h3 style="margin-bottom:4px">O que mais vende <span class="mut" style="font-weight:400">· 30 dias</span></h3>
 <div class="li"><div class="r"><span>Plataforma de cursos</span><b class="num">R$ 24.225,00</b></div><div class="bar"><i style="--w:100%"></i></div></div>
 <div class="li"><div class="r"><span>Site institucional</span><b class="num">R$ 9.000,00</b></div><div class="bar"><i style="--w:37%;--d:400"></i></div></div></div>
@@ -2410,6 +2410,7 @@ try{const sy=sessionStorage.getItem('alpha-scroll');if(sy!==null){sessionStorage
   const fit=()=>{ag.style.transform='scale('+stage.clientWidth/1200+')'};
   new ResizeObserver(fit).observe(stage);fit();
   ['contextmenu','dragstart','selectstart','copy'].forEach(ev=>stage.addEventListener(ev,e=>e.preventDefault()));
+  ag.querySelectorAll('.ln').forEach(l=>{try{l.style.setProperty('--L',Math.ceil(l.getTotalLength())+2)}catch(e){}});
   const pane=stage.closest('.sw-pane')||document;
   const views=[...ag.querySelectorAll('.a-view')],navs=[...ag.querySelectorAll('.a-nav [data-v]')],
         chips=[...pane.querySelectorAll('.chips span')],S=ag.querySelector('#agS'),cur=ag.querySelector('.a-cur');
@@ -2425,25 +2426,25 @@ try{const sy=sessionStorage.getItem('alpha-scroll');if(sy!==null){sessionStorage
   function count(el,id){const to=+el.dataset.n,m=el.hasAttribute('data-m'),t0=performance.now();
     (function f(t){const p=Math.min(1,(t-t0)/1200),e=1-Math.pow(1-p,3),v=to*e;el.textContent=m?brl(v):Math.round(v);if(p<1&&id===run)requestAnimationFrame(f);else if(id!==run)el.textContent=m?brl(to):to})(t0)}
   /* arrastar o card no Kanban */
-  const home={};
+  const home={};let ghost=null;const clean=()=>{if(ghost){ghost.remove();ghost=null}ag.querySelectorAll('.kc.gh').forEach(g=>g.remove());ag.querySelectorAll('.kc.ph').forEach(c=>c.classList.remove('ph'));ag.querySelectorAll('.ln2.ov').forEach(l=>l.classList.remove('ov'))};
   function resetBoard(v){const c=v.querySelector('[data-k="mv"]');if(!c)return;if(!home.p){home.p=c.parentElement;home.n=c.nextElementSibling}
     v.querySelectorAll('.kc.gh').forEach(g=>g.remove());c.classList.remove('ph','dp');if(c.parentElement!==home.p)home.p.insertBefore(c,home.n);v.querySelectorAll('.ln2').forEach(l=>l.classList.remove('ov'))}
   async function drag(v,id){
     const card=v.querySelector('[data-k="mv"]'),to=v.querySelector('.ln2[data-l="2"]');
     await move(card);if(id!==run)return;click();
     const[x0,y0]=off(card),ox=cx-x0,oy=cy-y0,g=card.cloneNode(true);g.removeAttribute('data-k');g.classList.add('gh');
-    Object.assign(g.style,{left:x0+'px',top:y0+'px',width:card.offsetWidth+'px'});ag.appendChild(g);card.classList.add('ph');
+    Object.assign(g.style,{left:x0+'px',top:y0+'px',width:card.offsetWidth+'px'});ag.appendChild(g);card.classList.add('ph');ghost=g;
     const anchor=[...to.querySelectorAll('.kc')].pop()||to.lastElementChild,[tx,ty0]=off(anchor),ty=ty0+anchor.offsetHeight+8;
     const tx2=tx,dur=RM?0:1100;to.classList.add('ov');
-    const ga=g.animate([{left:x0+'px',top:y0+'px'},{left:tx2+'px',top:ty+'px'}],{duration:dur,easing:'cubic-bezier(.45,.05,.25,1)',fill:'forwards'});
+    const ga=g.animate([{transform:'translate(0,0) rotate(0) scale(1)'},{transform:'translate(0,-6px) rotate(-2deg) scale(1.04)',offset:.15},{transform:'translate('+(tx2-x0)+'px,'+(ty-y0)+'px) rotate(-2deg) scale(1.04)'}],{duration:dur,easing:'cubic-bezier(.45,.05,.25,1)',fill:'forwards'});
     await Promise.all([moveTo(tx2+ox,ty+oy,dur),ga.finished.catch(()=>{})]);if(id!==run)return;
-    g.remove();to.classList.remove('ov');card.classList.remove('ph');to.appendChild(card);card.classList.add('dp');
+    g.remove();ghost=null;to.classList.remove('ov');card.classList.remove('ph');to.appendChild(card);card.classList.add('dp');
     const lc=to.querySelector('.lh span');if(lc)lc.textContent='3';const fc=v.querySelector('.ln2[data-l="1"] .lh span');if(fc)fc.textContent='2';
     v.classList.add('a1');
   }
   async function show(n,id){
-    views.forEach((v,k)=>{v.classList.toggle('on',k===n);v.classList.remove('a1','a2')});
-    if(n===2)resetBoard(views[2]);
+    clean();views.forEach((v,k)=>{v.classList.toggle('on',k===n);v.classList.remove('a1','a2')});
+    resetBoard(views[2]);
     const lc=views[2].querySelector('.ln2[data-l="2"] .lh span'),fc=views[2].querySelector('.ln2[data-l="1"] .lh span');if(n===2&&lc){lc.textContent='2';fc.textContent='3'}
     navs.forEach((l,k)=>l.classList.toggle('on',k===n));chips.forEach((c,k)=>c.classList.toggle('on',k===n));
     const v=views[n],t0=performance.now(),el=()=>performance.now()-t0;S.textContent='Sábado, 28 de novembro · '+v.dataset.t;
@@ -2461,7 +2462,7 @@ try{const sy=sessionStorage.getItem('alpha-scroll');if(sy!==null){sessionStorage
     click();await sleep(200);if(id!==run)return;
     i=nx;show(i,id);
   }
-  let on=false;const start=()=>{if(on)return;on=true;show(i,++run)},stop=()=>{on=false;run++};
+  let on=false;const start=()=>{if(on)return;on=true;fit();show(i,++run)},stop=()=>{on=false;run++;clean()};
   new IntersectionObserver(([e])=>e.isIntersecting?start():stop(),{threshold:.15}).observe(stage);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else{const r=stage.getBoundingClientRect();if(r.height&&r.top<innerHeight&&r.bottom>0)start()}});
 })();
