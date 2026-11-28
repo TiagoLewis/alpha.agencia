@@ -1058,17 +1058,23 @@ html[lang="fr"] .val2 .cur2{order:2}
 @media(max-width:600px){.sis{padding:84px 0 90px}.chips span{font-size:11.5px;padding:6px 10px}.win-frame{padding:6px;border-radius:14px}.win-bar .url{display:none}.demo-tag{right:14px}}
 @media(prefers-reduced-motion:reduce){.om .cur{transition:none}}
 /* ===== Sistemas: abas + demo Alpha Gestão ===== */
-.sw{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:44px auto 0}
-.sw button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:230px;padding:13px 20px;border-radius:16px;border:1px solid var(--line2);background:var(--card);color:var(--text);font:inherit;text-align:left;cursor:pointer;transition:border-color .25s,background .25s,transform .25s}
-.sw button:hover{transform:translateY(-2px);border-color:#3d5446}
-.sw button b{font-size:15px;font-weight:700;display:flex;align-items:center;gap:8px}
-.sw button b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--line2);transition:.25s}
-.sw button small{font-size:12.5px;color:var(--dim)}
-.sw button[aria-selected="true"]{border-color:var(--g2);background:rgba(42,166,90,.1)}
-.sw button[aria-selected="true"] b::before{background:#5FD487;box-shadow:0 0 10px #5FD487}
-.sw-pane[hidden]{display:none}
-.sw+.sw-pane .win,.sw~.sw-pane .win{margin-top:34px}
-@media(max-width:600px){.sw button{min-width:0;flex:1 1 140px;padding:11px 14px}.sw button small{font-size:11.5px}}
+.stk{position:relative;max-width:1120px;margin:118px auto 0}
+.stk .win{margin:0;max-width:none}
+.fold{transition:transform .65s cubic-bezier(.2,.8,.2,1),filter .65s ease,opacity .65s ease;transform-origin:50% 0}
+.fold.front{position:relative;z-index:2}
+.fold.back{position:absolute;left:0;right:0;top:0;z-index:1;transform:translateY(-64px) scale(.93);filter:brightness(.5) saturate(.75);cursor:pointer;outline:none}
+.fold.back .win-glow{opacity:0}
+.fold.back::after{content:"";position:absolute;inset:0;z-index:5;border-radius:18px}
+.fold.back:hover,.fold.back:focus-visible{transform:translateY(-82px) scale(.94);filter:brightness(.75) saturate(.9)}
+.fold.back:focus-visible .win-frame{box-shadow:0 0 0 2px var(--g2)}
+.fold.swap{animation:foldIn .65s cubic-bezier(.2,.8,.2,1)}
+@keyframes foldIn{0%{transform:translateY(-64px) scale(.93);filter:brightness(.5)}45%{transform:translateY(-120px) scale(.96)}100%{transform:none;filter:none}}
+.stk-hint{margin:22px auto 0;text-align:center;font-size:13px;color:var(--dim)}
+.stk-hint::before{content:"↑ ";color:var(--g1)}
+.chips[hidden]{display:none}
+@media(hover:none){.stk-hint{font-size:12.5px}}
+@media(max-width:600px){.stk{margin-top:84px}.fold.back{transform:translateY(-46px) scale(.93)}.fold.back:hover{transform:translateY(-46px) scale(.93)}@keyframes foldIn{0%{transform:translateY(-46px) scale(.93);filter:brightness(.5)}45%{transform:translateY(-80px) scale(.96)}100%{transform:none;filter:none}}}
+@media(prefers-reduced-motion:reduce){.fold{transition:none}.fold.swap{animation:none}}
 
 .ag-stage{position:relative;width:100%;aspect-ratio:1200/720;overflow:hidden;border-radius:10px;background:#050608}
 .ag{position:absolute;left:0;top:0;width:1200px;height:720px;transform-origin:0 0;display:flex;gap:12px;padding:12px;font:13px/1.4 Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#eef1f6;background:#040507;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;letter-spacing:normal;-webkit-text-size-adjust:100%;text-size-adjust:100%;isolation:isolate}
@@ -1474,12 +1480,9 @@ html[lang="fr"] .val2 .cur2{order:2}
 <p class="lead rv" style="max-width:660px" data-i18n="sisLead">Clínicas, lojas, restaurantes, escolas, academias, oficinas: criamos o sistema de gestão que a sua operação precisa, do jeito que ela funciona. Abaixo, dois exemplos que desenvolvemos: o <b>Salão Omega</b>, para salões de beleza, e o <b>Alpha Gestão</b>, que usamos para gerir a nossa própria agência.</p>
 <div class="niches rv" data-i18n="sisNi"><span>Clínicas</span><span>Lojas</span><span>Restaurantes</span><span>Escolas</span><span>Academias</span><span>Oficinas</span><span>Imobiliárias</span><span>Salões</span><span class="nmore">e o seu nicho</span></div>
 </div>
-<div class="sw rv" role="tablist" aria-label="Exemplos de sistemas" data-i18n-attr="aria-label:sisTabs">
-<button type="button" role="tab" id="swOm" aria-selected="true" aria-controls="paneOm" data-w="om"><b>Salão Omega</b><small data-i18n="sisTabO">Salões de beleza</small></button>
-<button type="button" role="tab" id="swAg" aria-selected="false" aria-controls="paneAg" data-w="ag" tabindex="-1"><b>Alpha Gestão</b><small data-i18n="sisTabA">Agências e prestadores de serviço</small></button>
-</div>
-<div class="sw-pane" id="paneOm" role="tabpanel" aria-labelledby="swOm" data-p="om">
-<div class="win rv" aria-label="Demonstração animada do sistema Salão Omega" data-i18n-attr="aria-label:sisAria">
+<div class="stk rv" id="stk">
+<div class="sw-pane fold front" id="paneOm" data-p="om" data-name="Salão Omega">
+<div class="win" aria-label="Demonstração animada do sistema Salão Omega" data-i18n-attr="aria-label:sisAria">
 <div class="win-glow"></div>
 <span class="demo-tag" data-i18n="sisTag">Exemplo · Salão Omega</span>
 <div class="win-frame">
@@ -1664,9 +1667,8 @@ html[lang="fr"] .val2 .cur2{order:2}
         </div>
 </div>
 </div>
-<div class="chips" data-i18n="sisChips"><span>Dashboard</span><span>Agenda</span><span>Comandas</span><span>Caixa</span><span>Comissões</span><span>Relatórios</span><span>Clientes</span></div>
 </div>
-<div class="sw-pane" id="paneAg" role="tabpanel" aria-labelledby="swAg" data-p="ag" hidden>
+<div class="sw-pane fold back" id="paneAg" data-p="ag" data-name="Alpha Gestão">
 <div class="win" aria-label="Demonstração animada do sistema Alpha Gestão" data-i18n-attr="aria-label:agAria">
 <div class="win-glow" style="background:radial-gradient(closest-side,rgba(45,124,255,.26),transparent)"></div>
 <span class="demo-tag" data-i18n="agTag">Exemplo · Alpha Gestão</span>
@@ -1741,8 +1743,11 @@ html[lang="fr"] .val2 .cur2{order:2}
 </div></div>
 </div>
 </div>
-<div class="chips" data-i18n="agChips"><span>Painel</span><span>Agenda</span><span>Projetos</span><span>Comandas</span><span>Comissões</span></div>
 </div>
+</div>
+<p class="stk-hint" data-i18n="stkHint">Passe o mouse na pasta de trás para ver o outro sistema</p>
+<div class="chips" data-for="om" data-i18n="sisChips"><span>Dashboard</span><span>Agenda</span><span>Comandas</span><span>Caixa</span><span>Comissões</span><span>Relatórios</span><span>Clientes</span></div>
+<div class="chips" data-for="ag" data-i18n="agChips" hidden><span>Painel</span><span>Agenda</span><span>Projetos</span><span>Comandas</span><span>Comissões</span></div>
 <div class="sis-cta rv"><a data-origem="sistemas" class="botao" href="https://wa.me/5547984456073?text=Ol%C3%A1%2C%20Tiago!%20Quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio."><span class="tx" data-i18n="sisCta">Quero um sistema sob medida</span><span class="ic">↗</span></a><span class="sis-note" data-i18n="sisNote">Exemplo animado com dados fictícios. Cada sistema é desenhado do zero para o negócio do cliente.</span></div>
 </div>
 </section>
@@ -2371,7 +2376,7 @@ try{const sy=sessionStorage.getItem('alpha-scroll');if(sy!==null){sessionStorage
   new ResizeObserver(fit).observe(stage);fit();
   ['contextmenu','dragstart','selectstart','copy'].forEach(ev=>stage.addEventListener(ev,e=>e.preventDefault()));
   const views=[...om.querySelectorAll('.om-view')],navs=[...om.querySelectorAll('.om-nav [data-v]')],
-        chips=[...(stage.closest('.sw-pane')||document).querySelectorAll('.chips span')],T=om.querySelector('#omT'),S=om.querySelector('#omS'),cur=om.querySelector('.o-cur');
+        chips=[...document.querySelectorAll('.chips[data-for="om"] span')],T=om.querySelector('#omT'),S=om.querySelector('#omS'),cur=om.querySelector('.o-cur');
   const BASE=4400,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;let i=0,run=0,cx=900,cy=500;
   const sleep=ms=>new Promise(r=>setTimeout(r,Math.max(0,ms)));
   const pos=el=>{let x=0,y=0,e=el;while(e&&e!==om){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent}return[x+Math.min(el.offsetWidth*.5,46),y+el.offsetHeight*.55]};
@@ -2398,9 +2403,10 @@ try{const sy=sessionStorage.getItem('alpha-scroll');if(sy!==null){sessionStorage
     click();await sleep(200);if(id!==run)return;
     i=nx;show(i,id);
   }
-  let on=false;const start=()=>{if(on)return;on=true;show(i,++run)},stop=()=>{on=false;run++};
-  new IntersectionObserver(([e])=>e.isIntersecting?start():stop(),{threshold:.15}).observe(stage);
-  document.addEventListener('visibilitychange',()=>document.hidden?stop():(stage.getBoundingClientRect().top<innerHeight&&stage.getBoundingClientRect().bottom>0&&start()));
+  let on=false,vis=false,act=!stage.closest('.fold.back');const start=()=>{if(on||!act||!vis||document.hidden)return;on=true;show(i,++run)},stop=()=>{on=false;run++};
+  new IntersectionObserver(([e])=>{vis=e.isIntersecting;vis?start():stop()},{threshold:.15}).observe(stage);
+  document.addEventListener('sis:front',e=>{act=e.detail==='om';act?start():stop()});
+  document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
 })();
 </script>
 <script>
@@ -2411,9 +2417,8 @@ try{const sy=sessionStorage.getItem('alpha-scroll');if(sy!==null){sessionStorage
   new ResizeObserver(fit).observe(stage);fit();
   ['contextmenu','dragstart','selectstart','copy'].forEach(ev=>stage.addEventListener(ev,e=>e.preventDefault()));
   ag.querySelectorAll('.ln').forEach(l=>{try{l.style.setProperty('--L',Math.ceil(l.getTotalLength())+2)}catch(e){}});
-  const pane=stage.closest('.sw-pane')||document;
   const views=[...ag.querySelectorAll('.a-view')],navs=[...ag.querySelectorAll('.a-nav [data-v]')],
-        chips=[...pane.querySelectorAll('.chips span')],S=ag.querySelector('#agS'),cur=ag.querySelector('.a-cur');
+        chips=[...document.querySelectorAll('.chips[data-for="ag"] span')],S=ag.querySelector('#agS'),cur=ag.querySelector('.a-cur');
   const BASE=5000,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;let i=0,run=0,cx=900,cy=500;
   const sleep=ms=>new Promise(r=>setTimeout(r,Math.max(0,ms)));
   const off=el=>{let x=0,y=0,e=el;while(e&&e!==ag){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent}return[x,y]};
@@ -2462,18 +2467,37 @@ try{const sy=sessionStorage.getItem('alpha-scroll');if(sy!==null){sessionStorage
     click();await sleep(200);if(id!==run)return;
     i=nx;show(i,id);
   }
-  let on=false;const start=()=>{if(on)return;on=true;fit();show(i,++run)},stop=()=>{on=false;run++;clean()};
-  new IntersectionObserver(([e])=>e.isIntersecting?start():stop(),{threshold:.15}).observe(stage);
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else{const r=stage.getBoundingClientRect();if(r.height&&r.top<innerHeight&&r.bottom>0)start()}});
+  let on=false,vis=false,act=!stage.closest('.fold.back');const start=()=>{if(on||!act||!vis||document.hidden)return;on=true;fit();show(i,++run)},stop=()=>{on=false;run++;clean()};
+  new IntersectionObserver(([e])=>{vis=e.isIntersecting;vis?start():stop()},{threshold:.15}).observe(stage);
+  document.addEventListener('sis:front',e=>{act=e.detail==='ag';act?start():stop()});
+  document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
 })();
 </script>
 
 <script>
-/* Abas dos exemplos de sistemas */
-(()=>{const tabs=[...document.querySelectorAll('.sw [role=tab]')];if(!tabs.length)return;
- const sel=t=>{tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on});
-  const p=document.getElementById(t.getAttribute('aria-controls'));p.querySelectorAll('.rv').forEach(e=>e.classList.add('on'))};
- tabs.forEach((t,k)=>{t.onclick=()=>sel(t);t.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const n=tabs[(k+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];sel(n);n.focus()}}});
+/* Pastas empilhadas: a de trás vem para a frente ao passar o mouse ou tocar */
+(()=>{const stk=document.getElementById('stk');if(!stk)return;
+ const folds=[...stk.querySelectorAll('.fold')],hint=document.querySelector('.stk-hint');
+ const isTouch=matchMedia('(hover:none)').matches;let armed=true,busy=false;
+ const L={pt:['Passe o mouse na pasta de trás para ver o ','Toque na pasta de trás para ver o '],en:['Hover over the back folder to see ','Tap the back folder to see '],es:['Pasa el mouse por la carpeta de atrás para ver ','Toca la carpeta de atrás para ver '],fr:['Survolez le dossier arrière pour voir ','Touchez le dossier arrière pour voir ']};
+ const lang=(document.documentElement.lang||'pt').slice(0,2),T=L[lang]||L.pt;
+ function label(){const b=stk.querySelector('.fold.back');b.setAttribute('role','button');b.tabIndex=0;b.setAttribute('aria-label','Ver '+b.dataset.name);
+  const f=stk.querySelector('.fold.front');f.removeAttribute('role');f.removeAttribute('tabindex');f.removeAttribute('aria-label');
+  if(hint)hint.textContent=T[isTouch?1:0]+b.dataset.name;
+  document.querySelectorAll('.chips[data-for]').forEach(c=>c.hidden=c.dataset.for!==f.dataset.p);
+  document.dispatchEvent(new CustomEvent('sis:front',{detail:f.dataset.p}))}
+ function swap(){if(busy)return;busy=true;armed=false;const b=stk.querySelector('.fold.back'),f=stk.querySelector('.fold.front');
+  f.classList.replace('front','back');b.classList.replace('back','front');b.classList.add('swap');label();
+  setTimeout(()=>{b.classList.remove('swap');busy=false},700)}
+ folds.forEach(el=>{
+  let tm=null;
+  el.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&el.classList.contains('back')&&armed&&!tm)tm=setTimeout(()=>{tm=null;if(el.classList.contains('back')&&el.matches(':hover'))swap()},160)});
+  el.addEventListener('pointerleave',e=>{clearTimeout(tm);tm=null;if(el.classList.contains('back'))armed=true});
+  el.addEventListener('click',e=>{if(el.classList.contains('back')){e.preventDefault();armed=true;swap()}});
+  el.addEventListener('keydown',e=>{if(el.classList.contains('back')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();swap();stk.querySelector('.fold.front .win')?.focus?.()}});
+ });
+ stk.addEventListener('pointerleave',()=>{armed=true});
+ label();
 })();
 </script>
 <div class="ctf" id="qf" role="dialog" aria-modal="true" aria-labelledby="qfT1" aria-hidden="true">
