@@ -1057,6 +1057,176 @@ html[lang="fr"] .val2 .cur2{order:2}
 
 @media(max-width:600px){.sis{padding:84px 0 90px}.chips span{font-size:11.5px;padding:6px 10px}.win-frame{padding:6px;border-radius:14px}.win-bar .url{display:none}.demo-tag{right:14px}}
 @media(prefers-reduced-motion:reduce){.om .cur{transition:none}}
+/* ===== Sistemas: abas + demo Alpha Gestão ===== */
+.sw{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:44px auto 0}
+.sw button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:230px;padding:13px 20px;border-radius:16px;border:1px solid var(--line2);background:var(--card);color:var(--text);font:inherit;text-align:left;cursor:pointer;transition:border-color .25s,background .25s,transform .25s}
+.sw button:hover{transform:translateY(-2px);border-color:#3d5446}
+.sw button b{font-size:15px;font-weight:700;display:flex;align-items:center;gap:8px}
+.sw button b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--line2);transition:.25s}
+.sw button small{font-size:12.5px;color:var(--dim)}
+.sw button[aria-selected="true"]{border-color:var(--g2);background:rgba(42,166,90,.1)}
+.sw button[aria-selected="true"] b::before{background:#5FD487;box-shadow:0 0 10px #5FD487}
+.sw-pane[hidden]{display:none}
+.sw+.sw-pane .win,.sw~.sw-pane .win{margin-top:34px}
+@media(max-width:600px){.sw button{min-width:0;flex:1 1 140px;padding:11px 14px}.sw button small{font-size:11.5px}}
+
+.ag-stage{position:relative;width:100%;aspect-ratio:1200/720;overflow:hidden;border-radius:10px;background:#050608}
+.ag{position:absolute;left:0;top:0;width:1200px;height:720px;transform-origin:0 0;display:flex;gap:12px;padding:12px;font:13px/1.4 Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#eef1f6;background:#040507;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;letter-spacing:normal}
+.ag *{-webkit-user-select:none;user-select:none;box-sizing:border-box}
+.ag h1,.ag h2,.ag h3,.ag p{margin:0;max-width:none;font-family:inherit;letter-spacing:normal;text-wrap:wrap;line-height:1.25}
+.ag .a-shield{position:absolute;inset:0;z-index:60}
+.ag .a-wm{position:absolute;inset:-50%;z-index:55;pointer-events:none;display:flex;flex-wrap:wrap;gap:110px 140px;align-content:center;justify-content:center;transform:rotate(-22deg);font:900 28px/1 Inter,sans-serif;letter-spacing:.25em;color:#fff;opacity:.035}
+.ag .a-side{width:200px;flex:none;border:1px solid rgba(255,255,255,.075);border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));padding:12px;display:flex;flex-direction:column;gap:2px;position:relative;overflow:hidden}
+.ag .a-side::after{content:"";position:absolute;left:-80px;bottom:-100px;width:250px;height:250px;background:radial-gradient(circle,rgba(45,124,255,.5),transparent 65%);filter:blur(20px)}
+.ag .a-brand{display:flex;align-items:center;gap:9px;padding:2px 2px 10px}
+.ag .a-logo{width:32px;height:32px;border-radius:10px;background:linear-gradient(145deg,#56a0ff,#1a55d6);display:grid;place-items:center;box-shadow:0 6px 16px rgba(45,124,255,.45)}
+.ag .a-logo svg{width:17px;height:17px}
+.ag .a-brand b{display:block;font-size:14px}.ag .a-brand small{color:#8f97a7;font-size:11px}
+.ag .a-sb{display:flex;align-items:center;gap:7px;height:32px;padding:0 9px;border-radius:10px;border:1px solid rgba(255,255,255,.075);background:rgba(255,255,255,.035);color:#8f97a7;font-size:12px;margin-bottom:4px}
+.ag .a-sb kbd{margin-left:auto;font:600 10px inherit;padding:1px 5px;border-radius:5px;background:rgba(255,255,255,.07)}
+.ag .a-nh{font-size:11px;color:#5d6575;padding:9px 9px 3px}
+.ag .a-nav div{display:flex;align-items:center;gap:9px;padding:7px 9px;border-radius:10px;color:#c3c9d5;font-weight:500;font-size:12.5px;transition:background .3s,color .3s,box-shadow .3s}
+.ag .a-nav div svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ag .a-nav div.on{background:linear-gradient(180deg,#3688ff,#1d60e4);color:#fff;box-shadow:0 6px 18px rgba(45,124,255,.35)}
+.ag .a-nav div i{margin-left:auto;font-style:normal;font-size:10px;font-weight:700;min-width:18px;height:17px;padding:0 5px;border-radius:99px;display:grid;place-items:center;background:rgba(255,255,255,.09)}
+.ag .a-me{margin-top:auto;position:relative;z-index:1;display:flex;align-items:center;gap:8px;padding:8px;border-radius:12px;border:1px solid rgba(255,255,255,.075);background:rgba(10,12,16,.6)}
+.ag .a-me b{display:block;font-size:12px}.ag .a-me small{color:#8f97a7;font-size:10.5px}
+.ag .a-sync{position:relative;z-index:1;display:flex;align-items:center;gap:6px;font-size:10.5px;color:#8f97a7;padding:0 6px 6px;margin-top:auto}
+.ag .a-sync::before{content:"";width:6px;height:6px;border-radius:50%;background:#3ddc84;box-shadow:0 0 6px #3ddc84}
+.ag .a-sync+.a-me{margin-top:0}
+.ag .av{width:26px;height:26px;border-radius:50%;display:inline-grid;place-items:center;font-weight:700;font-size:10px;color:#0b0d12;background:var(--c,#2d7cff);flex:none}
+.ag .av.s{width:21px;height:21px;font-size:9px}
+.ag .a-main{flex:1;position:relative;border:1px solid rgba(255,255,255,.075);border-radius:18px;background:#07080b;overflow:hidden;padding:14px 20px}
+.ag .a-orb{position:absolute;top:-120px;right:9%;width:290px;height:290px;border-radius:50%;background:radial-gradient(circle at 34% 30%,#f9c888 0%,#dc8c3c 30%,#9a5219 62%,#331605 100%);box-shadow:0 0 120px 25px rgba(220,140,60,.15);animation:ag-fl 14s ease-in-out infinite}
+@keyframes ag-fl{50%{transform:translate(-22px,14px)}}
+.ag .a-top{position:relative;z-index:2;display:flex;align-items:center;gap:8px;height:44px}
+.ag .a-top .hl{flex:1}.ag .a-top h1{font-size:16px;font-weight:600}
+.ag .a-top p{font-size:11px;color:#8f97a7;display:flex;align-items:center;gap:5px}
+.ag .a-top p::before{content:"";width:6px;height:6px;border-radius:50%;background:#3ddc84;box-shadow:0 0 6px #3ddc84}
+.ag .a-ib{width:34px;height:34px;border-radius:50%;background:rgba(18,20,26,.75);border:1px solid rgba(255,255,255,.13);display:grid;place-items:center;position:relative}
+.ag .a-ib svg{width:15px;height:15px;fill:none;stroke:#eef1f6;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ag .a-ib i{position:absolute;top:-3px;right:-3px;min-width:15px;height:15px;border-radius:99px;background:#2d7cff;font:700 9px/15px inherit;font-style:normal;text-align:center;border:2px solid #07080b}
+.ag .a-btn{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 13px;border-radius:99px;border:1px solid rgba(255,255,255,.13);background:rgba(18,20,26,.7);font-weight:600;font-size:12px;white-space:nowrap;color:#eef1f6}
+.ag .a-btn.p{background:linear-gradient(180deg,#3688ff,#1d5fe0);border-color:transparent;box-shadow:0 6px 18px rgba(45,124,255,.35)}
+.ag .a-btn.sm{height:27px;padding:0 10px;font-size:11px}
+.ag .a-view{display:none;position:absolute;left:20px;right:20px;top:66px;bottom:14px;z-index:2}
+.ag .a-view.on{display:block;animation:ag-in .4s ease both}
+@keyframes ag-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ag .a-ph{display:flex;align-items:flex-end;gap:10px;margin-bottom:12px}
+.ag .a-ph div:first-child{flex:1}.ag .a-ph h2{font-size:26px;font-weight:600;letter-spacing:-.02em}
+.ag .a-ph p{font-size:11.5px;color:#8f97a7;margin-top:3px}
+.ag .a-card{background:rgba(17,19,25,.6);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.075);border-radius:14px;padding:13px}
+.ag .a-card h3{font-size:12.5px;font-weight:600}
+.ag .mut{color:#8f97a7}.ag .up{color:#3ddc84}.ag .dn{color:#ff6b6b}
+.ag .num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ag .pop{opacity:0;animation:ag-pop .45s cubic-bezier(.2,.9,.3,1.15) forwards;animation-delay:calc(var(--d,0)*1ms)}
+@keyframes ag-pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ag .bar{height:6px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden;margin-top:5px}
+.ag .bar i{display:block;height:100%;width:0;border-radius:99px;background:var(--c,#2d7cff);animation:ag-fill 1s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--d,300)*1ms)}
+@keyframes ag-fill{to{width:var(--w)}}
+/* painel */
+.ag .g-dash{display:grid;grid-template-columns:1fr 262px;gap:12px;height:100%}
+.ag .kp{display:grid;grid-template-columns:repeat(3,1fr);padding-bottom:11px;margin-bottom:10px;border-bottom:1px solid rgba(255,255,255,.075)}
+.ag .kp>div{padding:0 13px;border-left:1px solid rgba(255,255,255,.075)}.ag .kp>div:first-child{padding-left:0;border:0}
+.ag .kp span{font-size:11px;color:#8f97a7}.ag .kp b{display:block;font-size:22px;font-weight:600;letter-spacing:-.02em}
+.ag .dl{font-size:10.5px;color:#8f97a7}.ag .dl em{font-style:normal;font-weight:700;padding:1px 6px;border-radius:99px;background:rgba(61,220,132,.13);color:#3ddc84;margin-right:4px}
+.ag .ch{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.ag .ch p{font-size:11px;color:#8f97a7;margin-top:2px}
+.ag .seg{display:flex;gap:3px;padding:3px;border-radius:99px;border:1px solid rgba(255,255,255,.075);background:rgba(0,0,0,.25)}
+.ag .seg span{padding:4px 9px;border-radius:99px;font-size:10.5px;font-weight:700;color:#8f97a7}
+.ag .seg span.on{background:rgba(255,255,255,.1);color:#eef1f6}.ag .seg span.b{background:#2d7cff;color:#fff}
+.ag .fig{position:relative;height:222px}
+.ag .fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ag .ln{fill:none;stroke:#3a8bff;stroke-width:2.4;stroke-dasharray:1;stroke-dashoffset:1;animation:ag-draw 1.4s ease-out .3s forwards}
+@keyframes ag-draw{to{stroke-dashoffset:0}}
+.ag .lp{fill:none;stroke:rgba(255,255,255,.26);stroke-width:1.5;stroke-dasharray:4 5}
+.ag .ar{opacity:0;animation:ag-fade .8s ease .9s forwards}@keyframes ag-fade{to{opacity:1}}
+.ag .gl{stroke:rgba(255,255,255,.06)}.ag .ax{fill:#5d6575;font-size:10px}
+.ag .r12,.ag .a1 .r6{display:none}.ag .a1 .r12{display:inline}
+.ag .a1 .s6{background:none;color:#8f97a7}.ag .s12{}.ag .a1 .s12{background:rgba(255,255,255,.1);color:#eef1f6}
+.ag .a-rg{display:flex;gap:12px;align-items:center;margin-top:8px}
+.ag .a-rg svg{width:96px;height:96px;flex:none}
+.ag .a-rg circle.f{stroke-dasharray:327;stroke-dashoffset:327;animation:ag-ring 1.4s cubic-bezier(.2,.8,.2,1) .4s forwards}
+@keyframes ag-ring{to{stroke-dashoffset:var(--o)}}
+.ag .a-rg dl{margin:0;flex:1;display:grid;gap:6px;font-size:11px}
+.ag .a-rg dl div{display:flex;justify-content:space-between;gap:6px}.ag .a-rg dt{color:#8f97a7}.ag .a-rg dd{margin:0;font-weight:700}
+.ag .lv{display:flex;gap:8px;align-items:center;padding:8px 0;border-top:1px solid rgba(255,255,255,.075)}
+.ag .lv b{width:38px;font-variant-numeric:tabular-nums}.ag .lv p{flex:1;font-size:11.5px;line-height:1.3}.ag .lv small{display:block;color:#8f97a7;font-size:10.5px}
+.ag .lv.nx{background:linear-gradient(90deg,rgba(45,124,255,.13),transparent);margin:0 -13px;padding:8px 13px}
+.ag .r2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.ag .li{padding:6px 0;font-size:11.5px}.ag .li .r{display:flex;justify-content:space-between}
+/* agenda */
+.ag .wk{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;height:calc(100% - 64px)}
+.ag .dy{border:1px solid rgba(255,255,255,.075);border-radius:13px;background:rgba(17,19,25,.6);padding:8px;display:flex;flex-direction:column;gap:7px}
+.ag .dy.td{border-color:rgba(45,124,255,.55);box-shadow:inset 0 0 0 1px rgba(45,124,255,.2)}
+.ag .dh{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:5px;border-bottom:1px solid rgba(255,255,255,.075)}
+.ag .dh span{color:#8f97a7;font-size:11px}.ag .dh b{font-size:17px;font-weight:600}.ag .td .dh b{color:#6aa6ff}
+.ag .ev{padding:7px 8px;border-radius:10px;background:rgba(255,255,255,.05)}
+.ag .ev .t{display:flex;align-items:center;gap:5px;font-size:10.5px;color:#8f97a7}
+.ag .ev .t::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--c)}
+.ag .ev b{display:block;font-size:11.5px;margin:2px 0 1px;line-height:1.25}
+.ag .ev small{display:flex;align-items:center;gap:5px;font-size:10.5px;color:#8f97a7}
+.ag .ev.dn2{opacity:.5}.ag .ev.dn2 b{text-decoration:line-through}
+.ag .ev.nw{display:none;box-shadow:0 0 0 1.5px #2d7cff}
+.ag .a1 .ev.nw{display:block;animation:ag-pop .5s cubic-bezier(.2,.9,.3,1.3) both}
+.ag .lg{display:flex;gap:7px;margin-bottom:10px}.ag .lg span{display:flex;align-items:center;gap:6px;font-size:11px;color:#8f97a7;padding:4px 10px;border-radius:99px;border:1px solid rgba(255,255,255,.075)}
+.ag .lg span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
+.ag .lg span.on{color:#eef1f6;border-color:rgba(45,124,255,.6);background:rgba(45,124,255,.12)}.ag .lg span.on::before{display:none}
+/* kanban */
+.ag .bd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;height:calc(100% - 64px)}
+.ag .ln2{border:1px solid rgba(255,255,255,.075);border-radius:13px;background:rgba(17,19,25,.6);padding:9px;display:flex;flex-direction:column;gap:8px;transition:border-color .25s,background .25s}
+.ag .ln2.ov{border-color:rgba(45,124,255,.7);background:rgba(45,124,255,.08)}
+.ag .lh b{display:flex;align-items:center;gap:6px;font-size:12px}.ag .lh b::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
+.ag .lh b span{font-size:10px;padding:0 6px;border-radius:99px;background:rgba(255,255,255,.08);color:#8f97a7}
+.ag .lh p{font-size:10.5px;color:#8f97a7;margin-top:1px}
+.ag .kc{background:#12141a;border:1px solid rgba(255,255,255,.075);border-radius:11px;padding:9px}
+.ag .kc .k1{display:flex;justify-content:space-between;font-size:10.5px}.ag .kc .k1 b{font-weight:700}
+.ag .kc p{font-weight:600;font-size:12px;margin:4px 0 1px}.ag .kc small{font-size:10.5px;color:#8f97a7}
+.ag .kc .pg{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:10px;color:#8f97a7}.ag .kc .pg .bar{flex:1;margin:0;height:4px}
+.ag .kc .k3{display:flex;justify-content:space-between;align-items:center;margin-top:7px}.ag .kc .k3 b{font-size:12px}
+.ag .kc.gh{position:absolute;z-index:40;transform:rotate(-2deg) scale(1.04);box-shadow:0 24px 50px rgba(0,0,0,.6),0 0 0 1px rgba(45,124,255,.55);background:#191c24}
+.ag .kc.ph{opacity:.28;border-style:dashed}
+.ag .kc.dp{animation:ag-dp .45s cubic-bezier(.34,1.56,.64,1)}@keyframes ag-dp{from{transform:scale(.94);border-color:#2d7cff}}
+.ag .late{color:#ff6b6b}
+/* comandas */
+.ag .sm3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:10px}
+.ag .sm3 span{font-size:11px;color:#8f97a7}.ag .sm3 b{display:block;font-size:19px;font-weight:600}
+.ag table{width:100%;border-collapse:collapse}
+.ag th,.ag td{text-align:left;padding:8px 9px;border-bottom:1px solid rgba(255,255,255,.05);font-size:11.5px;vertical-align:middle}
+.ag th{font-size:10.5px;font-weight:500;color:#8f97a7}.ag td.n,.ag th.n{text-align:right}
+.ag .pl{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:99px;font-size:10.5px;background:rgba(255,255,255,.06);color:var(--c)}
+.ag .pl::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.ag tr.nw{display:none}.ag .a2 tr.nw{display:table-row;animation:ag-pop .5s both}
+.ag .md{position:absolute;inset:-66px -20px -14px;background:rgba(2,3,5,.62);display:none;align-items:center;justify-content:center;z-index:20}
+.ag .a1 .md{display:flex;animation:ag-fade .25s both}.ag .a2 .md{display:none}
+.ag .mb{width:560px;background:#0e1015;border:1px solid rgba(255,255,255,.13);border-radius:18px;padding:18px;box-shadow:0 30px 80px rgba(0,0,0,.6);animation:ag-pop .35s both}
+.ag .mb h3{font-size:16px;margin-bottom:12px}
+.ag .fl{display:grid;gap:4px;margin-bottom:10px}.ag .fl label{font-size:10.5px;color:#8f97a7}
+.ag .fi{min-height:34px;border-radius:10px;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.04);padding:0 11px;display:flex;align-items:center;font-size:12px}
+.ag .g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ag .a-it{display:grid;grid-template-columns:2fr 50px 1fr 1.3fr;gap:7px;margin-bottom:7px}
+.ag .tt{display:flex;justify-content:space-between;align-items:baseline;padding:10px 12px;border-radius:12px;background:rgba(45,124,255,.08);border:1px solid rgba(45,124,255,.25);margin-top:4px}.ag .tt b{font-size:20px}
+.ag .mf{display:flex;justify-content:flex-end;gap:7px;margin-top:12px;padding-top:11px;border-top:1px solid rgba(255,255,255,.075)}
+.ag .tst{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);display:flex;align-items:center;gap:7px;background:#151922;border:1px solid rgba(255,255,255,.13);padding:9px 14px;border-radius:99px;font-size:12px;z-index:30;opacity:0;white-space:nowrap}
+.ag .tst::before{content:"✓";color:#3ddc84;font-weight:800}
+.ag .tst u{text-decoration:none;color:#6aa6ff;font-weight:700;border-left:1px solid rgba(255,255,255,.13);padding-left:9px;margin-left:3px}
+.ag .a1 .tst.t1,.ag .a2 .tst.t2{animation:ag-tst 2.6s ease .2s forwards}
+@keyframes ag-tst{0%{opacity:0;transform:translate(-50%,10px)}10%,85%{opacity:1;transform:translateX(-50%)}100%{opacity:0;transform:translateX(-50%)}}
+/* comissões */
+.ag .cm{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.ag .mc{display:flex;flex-direction:column;gap:9px}
+.ag .mc .tp{display:flex;align-items:center;gap:10px}.ag .mc .tp .av{width:36px;height:36px;font-size:12px}
+.ag .mc .tp b{font-size:13.5px;display:block}.ag .mc .tp small{font-size:11px;color:#8f97a7}
+.ag .st{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding-top:9px;border-top:1px solid rgba(255,255,255,.075)}
+.ag .st span{display:block;font-size:10.5px;color:#8f97a7}.ag .st b{font-size:12.5px}
+.ag .pd2,.ag .a1 .pd1{display:none}.ag .a1 .pd2{display:inline-flex}
+.ag .a-foot{position:absolute;left:0;right:0;bottom:3px;text-align:center;font-size:9px;color:#666;z-index:3}
+.ag .a-cur{position:absolute;left:0;top:0;z-index:58;width:22px;height:22px;transform:translate(900px,500px);pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.5))}
+.ag .a-cur::after{content:"";position:absolute;left:-11px;top:-11px;width:22px;height:22px;border-radius:50%;border:2px solid #3a8bff;opacity:0}
+.ag .a-cur.clk::after{animation:ag-ring2 .5s ease-out}
+@keyframes ag-ring2{0%{opacity:1;transform:scale(.3)}100%{opacity:0;transform:scale(1.7)}}
+@media(prefers-reduced-motion:reduce){.ag .ln,.ag .a-rg circle.f,.ag .bar i{animation-duration:.01s}}
+
 /* ===== Formulário rápido de contato ===== */
 .ctf{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(3,6,4,.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .ctf.open{display:flex;animation:ctfIn .25s ease both}
@@ -1301,9 +1471,14 @@ html[lang="fr"] .val2 .cur2{order:2}
 <div class="center" style="gap:18px">
 <span class="eyebrow rv" data-i18n="sisEy">Sistemas para todos os nichos</span>
 <h2 class="h2 words" style="max-width:900px" data-i18n="sisH">Sistemas sob medida para <span class="it gtxt">qualquer negócio.</span></h2>
-<p class="lead rv" style="max-width:660px" data-i18n="sisLead">Clínicas, lojas, restaurantes, escolas, academias, oficinas: criamos o sistema de gestão que a sua operação precisa, do jeito que ela funciona. Abaixo, um exemplo que desenvolvemos: o <b>Salão Omega</b>, feito para salões de beleza.</p>
+<p class="lead rv" style="max-width:660px" data-i18n="sisLead">Clínicas, lojas, restaurantes, escolas, academias, oficinas: criamos o sistema de gestão que a sua operação precisa, do jeito que ela funciona. Abaixo, dois exemplos que desenvolvemos: o <b>Salão Omega</b>, para salões de beleza, e o <b>Alpha Gestão</b>, que usamos para gerir a nossa própria agência.</p>
 <div class="niches rv" data-i18n="sisNi"><span>Clínicas</span><span>Lojas</span><span>Restaurantes</span><span>Escolas</span><span>Academias</span><span>Oficinas</span><span>Imobiliárias</span><span>Salões</span><span class="nmore">e o seu nicho</span></div>
 </div>
+<div class="sw rv" role="tablist" aria-label="Exemplos de sistemas" data-i18n-attr="aria-label:sisTabs">
+<button type="button" role="tab" id="swOm" aria-selected="true" aria-controls="paneOm" data-w="om"><b>Salão Omega</b><small data-i18n="sisTabO">Salões de beleza</small></button>
+<button type="button" role="tab" id="swAg" aria-selected="false" aria-controls="paneAg" data-w="ag" tabindex="-1"><b>Alpha Gestão</b><small data-i18n="sisTabA">Agências e prestadores de serviço</small></button>
+</div>
+<div class="sw-pane" id="paneOm" role="tabpanel" aria-labelledby="swOm" data-p="om">
 <div class="win rv" aria-label="Demonstração animada do sistema Salão Omega" data-i18n-attr="aria-label:sisAria">
 <div class="win-glow"></div>
 <span class="demo-tag" data-i18n="sisTag">Exemplo · Salão Omega</span>
@@ -1490,6 +1665,84 @@ html[lang="fr"] .val2 .cur2{order:2}
 </div>
 </div>
 <div class="chips" data-i18n="sisChips"><span>Dashboard</span><span>Agenda</span><span>Comandas</span><span>Caixa</span><span>Comissões</span><span>Relatórios</span><span>Clientes</span></div>
+</div>
+<div class="sw-pane" id="paneAg" role="tabpanel" aria-labelledby="swAg" data-p="ag" hidden>
+<div class="win" aria-label="Demonstração animada do sistema Alpha Gestão" data-i18n-attr="aria-label:agAria">
+<div class="win-glow" style="background:radial-gradient(closest-side,rgba(45,124,255,.26),transparent)"></div>
+<span class="demo-tag" data-i18n="agTag">Exemplo · Alpha Gestão</span>
+<div class="win-frame">
+<div class="win-bar"><i></i><i></i><i></i><span class="url">Alpha Gestão — Gestão da agência</span></div>
+<div class="ag-stage">
+<div class="ag" aria-hidden="true">
+<aside class="a-side">
+<div class="a-brand"><span class="a-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 12 4l8 16M7.5 13.5h9"/></svg></span><div><b>Alpha</b><small>Gestão da agência</small></div></div>
+<div class="a-sb"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM21 21l-4.3-4.3"/></svg>Buscar…<kbd>⌘K</kbd></div>
+<div class="a-nav"><div class="a-nh">Operação</div><div data-v=0><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Painel</div><div data-v=1><svg viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg>Agenda<i>4</i></div><div data-v=2><svg viewBox="0 0 24 24"><path d="M4 5h4v14H4zM10 5h4v9h-4zM16 5h4v6h-4z"/></svg>Projetos<i>11</i></div><div data-v=3><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3"/></svg>Comandas<i>3</i></div>
+<div class="a-nh">Cadastros</div><div><svg viewBox="0 0 24 24"><path d="M16 20v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1M9.5 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM21 20v-1a4 4 0 0 0-3-3.8M16 4.2a3.5 3.5 0 0 1 0 6.6"/></svg>Clientes</div><div><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg>Serviços</div><div><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0"/></svg>Equipe</div>
+<div class="a-nh">Dinheiro</div><div><svg viewBox="0 0 24 24"><path d="M3 7h18v12H3zM3 7l2-3h14l2 3M15 13h3"/></svg>Financeiro</div><div data-v=4><svg viewBox="0 0 24 24"><path d="M19 5 5 19M7 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>Comissões</div></div>
+<div class="a-sync">Sincronizado na nuvem</div>
+<div class="a-me"><span class="av " style="--c:#2d7cff">TL</span><div><b>Tiago Lewis</b><small>CEO · Configurações</small></div></div>
+</aside>
+<main class="a-main"><div class="a-orb"></div>
+<header class="a-top"><div class="hl"><h1>Boa tarde, Tiago</h1><p id="agS">Sábado, 28 de novembro · Painel</p></div>
+<span class="a-ib"><svg viewBox="0 0 24 24"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM21 21l-4.3-4.3"/></svg></span><span class="a-ib"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"/></svg><i>6</i></span><span class="a-btn p">+ Criar</span></header>
+<section class="a-view" data-t="Painel" data-dur="6200" data-acts=".s12@2600@a1">
+<div class="g-dash"><div>
+<div class="a-card pop"><div class="kp">
+<div><span>Hoje até agora</span><b data-n="11950" data-m>R$ 0,00</b><span class="dl"><em>↑ 23%</em>vs sábado passado</span></div>
+<div><span>Últimos 7 dias</span><b data-n="20025" data-m>R$ 0,00</b><span class="dl"><em>↑ 8%</em>vs semana anterior</span></div>
+<div><span>Comandas fechadas hoje</span><b data-n="2">0</b><span class="dl"><em>↑ 0%</em>vs semana passada</span></div></div>
+<div class="ch"><div><h3>Estúdio de vendas</h3><p>R$ 326.280,00 neste período · <span class="up">+52%</span> vs período anterior</p></div><div style="display:flex;gap:6px"><div class="seg"><span class="b">Anterior</span></div><div class="seg"><span class="s12">12M</span><span class="on s6">6M</span><span>30D</span><span>7D</span></div></div></div>
+<div class="fig"><svg viewBox="0 0 620 230" preserveAspectRatio="none"><defs><linearGradient id="agGa" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2d7cff" stop-opacity=".38"/><stop offset="1" stop-color="#2d7cff" stop-opacity="0"/></linearGradient></defs><line x1="0" x2="620" y1="12" y2="12" class="gl"/><line x1="0" x2="620" y1="60" y2="60" class="gl"/><line x1="0" x2="620" y1="108" y2="108" class="gl"/><line x1="0" x2="620" y1="156" y2="156" class="gl"/><line x1="0" x2="620" y1="204" y2="204" class="gl"/>
+<g class="r6"><path d="M0.0,169.4 C62.0,169.4 62.0,157.9 124.0,157.9 C186.0,157.9 186.0,146.4 248.0,146.4 C310.0,146.4 310.0,150.2 372.0,150.2 C434.0,150.2 434.0,127.2 496.0,127.2 C558.0,127.2 558.0,138.7 620.0,138.7" class="lp"/><path class="ar" d="M0.0,161.8 C62.0,161.8 62.0,146.4 124.0,146.4 C186.0,146.4 186.0,154.1 248.0,154.1 C310.0,154.1 310.0,125.3 372.0,125.3 C434.0,125.3 434.0,35.0 496.0,35.0 C558.0,35.0 558.0,100.3 620.0,100.3 L620,204 L0,204Z" fill="url(#agGa)"/><path d="M0.0,161.8 C62.0,161.8 62.0,146.4 124.0,146.4 C186.0,146.4 186.0,154.1 248.0,154.1 C310.0,154.1 310.0,125.3 372.0,125.3 C434.0,125.3 434.0,35.0 496.0,35.0 C558.0,35.0 558.0,100.3 620.0,100.3" class="ln" pathLength="1"/><text x="0" y="226" text-anchor="start" class="ax">jun</text><text x="124" y="226" text-anchor="middle" class="ax">jul</text><text x="248" y="226" text-anchor="middle" class="ax">ago</text><text x="372" y="226" text-anchor="middle" class="ax">set</text><text x="496" y="226" text-anchor="middle" class="ax">out</text><text x="620" y="226" text-anchor="end" class="ax">nov</text></g>
+<g class="r12"><path d="M0.0,181.0 C28.2,181.0 28.2,175.2 56.4,175.2 C84.5,175.2 84.5,169.4 112.7,169.4 C140.9,169.4 140.9,173.3 169.1,173.3 C197.3,173.3 197.3,165.6 225.5,165.6 C253.6,165.6 253.6,161.8 281.8,161.8 C310.0,161.8 310.0,157.9 338.2,157.9 C366.4,157.9 366.4,154.1 394.5,154.1 C422.7,154.1 422.7,150.2 450.9,150.2 C479.1,150.2 479.1,152.2 507.3,152.2 C535.5,152.2 535.5,127.2 563.6,127.2 C591.8,127.2 591.8,138.7 620.0,138.7" class="lp"/><path class="ar" d="M0.0,165.6 C28.2,165.6 28.2,154.1 56.4,154.1 C84.5,154.1 84.5,157.9 112.7,157.9 C140.9,157.9 140.9,140.6 169.1,140.6 C197.3,140.6 197.3,146.4 225.5,146.4 C253.6,146.4 253.6,131.0 281.8,131.0 C310.0,131.0 310.0,136.8 338.2,136.8 C366.4,136.8 366.4,123.4 394.5,123.4 C422.7,123.4 422.7,111.8 450.9,111.8 C479.1,111.8 479.1,117.6 507.3,117.6 C535.5,117.6 535.5,35.0 563.6,35.0 C591.8,35.0 591.8,100.3 620.0,100.3 L620,204 L0,204Z" fill="url(#agGa)"/><path d="M0.0,165.6 C28.2,165.6 28.2,154.1 56.4,154.1 C84.5,154.1 84.5,157.9 112.7,157.9 C140.9,157.9 140.9,140.6 169.1,140.6 C197.3,140.6 197.3,146.4 225.5,146.4 C253.6,146.4 253.6,131.0 281.8,131.0 C310.0,131.0 310.0,136.8 338.2,136.8 C366.4,136.8 366.4,123.4 394.5,123.4 C422.7,123.4 422.7,111.8 450.9,111.8 C479.1,111.8 479.1,117.6 507.3,117.6 C535.5,117.6 535.5,35.0 563.6,35.0 C591.8,35.0 591.8,100.3 620.0,100.3" class="ln" pathLength="1"/><text x="0" y="226" text-anchor="start" class="ax">dez</text><text x="56" y="226" text-anchor="middle" class="ax">jan</text><text x="113" y="226" text-anchor="middle" class="ax">fev</text><text x="169" y="226" text-anchor="middle" class="ax">mar</text><text x="225" y="226" text-anchor="middle" class="ax">abr</text><text x="282" y="226" text-anchor="middle" class="ax">mai</text><text x="338" y="226" text-anchor="middle" class="ax">jun</text><text x="395" y="226" text-anchor="middle" class="ax">jul</text><text x="451" y="226" text-anchor="middle" class="ax">ago</text><text x="507" y="226" text-anchor="middle" class="ax">set</text><text x="564" y="226" text-anchor="middle" class="ax">out</text><text x="620" y="226" text-anchor="end" class="ax">nov</text></g></svg></div></div>
+<div class="r2"><div class="a-card pop" style="--d:250"><h3 style="margin-bottom:4px">O que mais vende <span class="mut" style="font-weight:400">· 30 dias</span></h3>
+<div class="li"><div class="r"><span>Plataforma de cursos</span><b class="num">R$ 24.225,00</b></div><div class="bar"><i style="--w:100%"></i></div></div>
+<div class="li"><div class="r"><span>Site institucional</span><b class="num">R$ 9.000,00</b></div><div class="bar"><i style="--w:37%;--d:400"></i></div></div></div>
+<div class="a-card pop" style="--d:350"><h3 style="margin-bottom:4px">Projetos ativos</h3>
+<div class="li"><div class="r"><span>Produção</span><b>4</b></div><div class="bar"><i style="--w:36%"></i></div></div>
+<div class="li"><div class="r"><span>Revisão</span><b>3</b></div><div class="bar"><i style="--w:27%;--c:#f5a54a;--d:400"></i></div></div></div></div>
+</div>
+<div style="display:grid;gap:12px;align-content:start">
+<div class="a-card pop" style="--d:120"><h3>Meta de novembro</h3><span class="mut" style="font-size:10.5px">2 dias restantes</span>
+<div class="a-rg"><svg viewBox="0 0 122 122"><circle cx="61" cy="61" r="52" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="10"/><circle class="f" cx="61" cy="61" r="52" fill="none" stroke="#3a8bff" stroke-width="10" stroke-linecap="round" transform="rotate(-90 61 61)" style="--o:8"/><text x="61" y="62" text-anchor="middle" fill="#eef1f6" font-size="22" font-weight="700">98%</text><text x="61" y="80" text-anchor="middle" fill="#8f97a7" font-size="11">de R$ 50k</text></svg>
+<dl><div><dt>Fechado</dt><dd>R$ 49.090</dd></div><div><dt>Ritmo diário</dt><dd>R$ 455</dd></div><div><dt>Recorrente</dt><dd>R$ 11.820</dd></div></dl></div></div>
+<div class="a-card pop" style="--d:220"><h3 style="display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#3ddc84;box-shadow:0 0 6px #3ddc84"></span>Ao vivo hoje</h3>
+<div class="lv" style="border:0"><b>09:30</b><p>Reunião de briefing<small>Escola Nexus · Reunião</small></p><span class="av s" style="--c:#f5a54a">AS</span></div>
+<div class="lv nx"><b>11:30</b><p>Call de alinhamento<small>Prof. Marcos Concursos</small></p><span class="av s" style="--c:#2d7cff">TL</span></div>
+<div class="lv"><b>15:00</b><p>Gravação de criativos<small>Studio Bella Make</small></p><span class="av s" style="--c:#ff7a9c">LR</span></div>
+<div class="lv"><b>3</b><p>Comandas abertas<small>R$ 7.700,00 a receber</small></p></div></div>
+</div></div></section><section class="a-view" data-t="Agenda" data-dur="5200" data-acts=".nev@1700@a1">
+<div class="a-ph"><div><h2>Agenda</h2><p>23 nov – 29 nov 2026 · 12 compromissos — reuniões, gravações, entregas e otimizações</p></div><span class="a-btn">Hoje</span><span class="a-btn p nev">+ Novo compromisso</span></div>
+<div class="lg"><span class="on">Toda a equipe</span><span style="--c:#2d7cff">Reunião</span><span style="--c:#f5a54a">Gravação</span><span style="--c:#3ddc84">Entrega</span><span style="--c:#c58bff">Call</span><span style="--c:#ff7a9c">Tráfego</span></div>
+<div class="wk"><div class="dy pop" style="--d:0"><div class="dh"><span>Seg</span><b>23</b></div><div class="ev dn2" style="--c:#2d7cff"><span class="t">09:00–10:00</span><b>Reunião de briefing</b><small><span class="av s" style="--c:#2d7cff">TL</span>Clínica Vitta</small></div><div class="ev dn2" style="--c:#3ddc84"><span class="t">14:30–15:30</span><b>Entrega da página</b><small><span class="av s" style="--c:#3ddc84">RL</span>Lumen Fotografia</small></div></div><div class="dy pop" style="--d:70"><div class="dh"><span>Ter</span><b>24</b></div><div class="ev dn2" style="--c:#f5a54a"><span class="t">10:00–11:30</span><b>Gravação de criativos</b><small><span class="av s" style="--c:#ff7a9c">LR</span>Academia Prisma</small></div></div><div class="dy pop" style="--d:140"><div class="dh"><span>Qua</span><b>25</b></div><div class="ev dn2" style="--c:#ff7a9c"><span class="t">09:30–10:00</span><b>Otimização de campanhas</b><small><span class="av s" style="--c:#c58bff">JM</span>Pampa Fitness</small></div><div class="ev dn2" style="--c:#c58bff"><span class="t">13:00–14:00</span><b>Call de alinhamento</b><small><span class="av s" style="--c:#2d7cff">TL</span>Kraft Möbel</small></div><div class="ev dn2" style="--c:#2d7cff"><span class="t">16:00–17:00</span><b>Apresentação da identidade</b><small><span class="av s" style="--c:#f5a54a">AS</span>Café Andaluz</small></div></div><div class="dy pop" style="--d:210"><div class="dh"><span>Qui</span><b>26</b></div><div class="ev dn2" style="--c:#2d7cff"><span class="t">11:00–12:00</span><b>Reunião de resultados</b><small><span class="av s" style="--c:#c58bff">JM</span>Brightway Coaching</small></div></div><div class="dy pop" style="--d:280"><div class="dh"><span>Sex</span><b>27</b></div><div class="ev dn2" style="--c:#3ddc84"><span class="t">10:00–11:00</span><b>Entrega do sistema</b><small><span class="av s" style="--c:#3ddc84">RL</span>Escola Nexus</small></div><div class="ev dn2" style="--c:#f5a54a"><span class="t">15:00–16:30</span><b>Gravação de criativos</b><small><span class="av s" style="--c:#ff7a9c">LR</span>Doceria Flor de Açúcar</small></div></div><div class="dy td pop" style="--d:350"><div class="dh"><span>Sáb</span><b>28</b></div><div class="ev " style="--c:#2d7cff"><span class="t">09:30–10:30</span><b>Reunião de briefing</b><small><span class="av s" style="--c:#f5a54a">AS</span>Escola Nexus</small></div><div class="ev " style="--c:#c58bff"><span class="t">11:30–12:30</span><b>Call de alinhamento</b><small><span class="av s" style="--c:#2d7cff">TL</span>Prof. Marcos Concursos</small></div><div class="ev " style="--c:#f5a54a"><span class="t">15:00–16:00</span><b>Gravação de criativos</b><small><span class="av s" style="--c:#ff7a9c">LR</span>Studio Bella Make</small></div><div class="ev nw" style="--c:#3ddc84"><span class="t">17:00–18:00</span><b>Entrega da landing</b><small><span class="av s" style="--c:#3ddc84">RL</span>Ótica Visão Clara</small></div></div></div>
+<div class="tst t1">Compromisso agendado · Rafael Lima, 17:00</div></section><section class="a-view" data-t="Projetos" data-dur="6000" data-acts="drag@1500@a1">
+<div class="a-ph"><div><h2>Projetos</h2><p>Tudo o que a Alpha está produzindo: sites, sistemas, apps, branding, vídeos e tráfego.</p></div><span class="a-btn">Exportar</span><span class="a-btn p">+ Novo projeto</span></div>
+<div class="lg"><span class="on">Quadro · 11</span><span style="--c:#2d7cff">Tiago</span><span style="--c:#f5a54a">Ana</span><span style="--c:#3ddc84">Rafael</span><span style="--c:#c58bff">Júlia</span><span style="--c:#ff7a9c">Lucas</span></div>
+<div class="bd"><div class="ln2 pop" data-l="0" style="--c:#8f97a7;--d:0"><div class="lh"><b>Briefing<span>2</span></b><p>Aguardando materiais · R$ 34.700</p></div><div class="kc "><div class="k1"><b>AL-1041</b><span class="late">Vence hoje</span></div><p>Identidade visual completa</p><small>Academia Prisma · Branding</small><div class="pg"><div class="bar"><i style="--w:0%;--c:#8f97a7"></i></div>0/5</div><div class="k3"><span class="av s" style="--c:#f5a54a">AS</span><b>R$ 3.200</b></div></div><div class="kc "><div class="k1"><b>AL-1047</b><span class="mut">Em 4 dias</span></div><p>App de pedidos</p><small>Ótica Visão Clara · Apps</small><div class="pg"><div class="bar"><i style="--w:0%;--c:#8f97a7"></i></div>0/6</div><div class="k3"><span class="av s" style="--c:#3ddc84">RL</span><b>R$ 18.000</b></div></div></div><div class="ln2 pop" data-l="1" style="--c:#2d7cff;--d:80"><div class="lh"><b>Produção<span>3</span></b><p>Em execução · R$ 7.000</p></div><div class="kc "><div class="k1"><b>AL-1040</b><span class="mut">Em 13 dias</span></div><p>Página de vendas — Black Friday</p><small>Studio Bella Make · Sites</small><div class="pg"><div class="bar"><i style="--w:50%;--c:#2d7cff"></i></div>3/6</div><div class="k3"><span class="av s" style="--c:#3ddc84">RL</span><b>R$ 2.500</b></div></div><div class="kc " data-k=mv><div class="k1"><b>AL-1045</b><span class="mut">Em 11 dias</span></div><p>Pacote de 8 vídeos para Reels</p><small>Prof. Marcos · Vídeos</small><div class="pg"><div class="bar"><i style="--w:80%;--c:#2d7cff"></i></div>4/5</div><div class="k3"><span class="av s" style="--c:#ff7a9c">LR</span><b>R$ 900</b></div></div><div class="kc "><div class="k1"><b>AL-1042</b><span class="late">Atrasado 1d</span></div><p>Tráfego — lançamento</p><small>Escola Nexus · Tráfego</small><div class="pg"><div class="bar"><i style="--w:40%;--c:#2d7cff"></i></div>2/5</div><div class="k3"><span class="av s" style="--c:#c58bff">JM</span><b>R$ 1.800</b></div></div></div><div class="ln2 pop" data-l="2" style="--c:#f5a54a;--d:160"><div class="lh"><b>Revisão<span>2</span></b><p>Com o cliente · R$ 15.500</p></div><div class="kc "><div class="k1"><b>AL-1043</b><span class="mut">Em 3 dias</span></div><p>Plataforma de alunas</p><small>Clínica Vitta · Sistemas</small><div class="pg"><div class="bar"><i style="--w:80%;--c:#f5a54a"></i></div>4/5</div><div class="k3"><span class="av s" style="--c:#3ddc84">RL</span><b>R$ 8.500</b></div></div><div class="kc "><div class="k1"><b>AL-1048</b><span class="mut">Em 4 dias</span></div><p>Landing de captura</p><small>Lumen Fotografia · Sites</small><div class="pg"><div class="bar"><i style="--w:83%;--c:#f5a54a"></i></div>5/6</div><div class="k3"><span class="av s" style="--c:#3ddc84">RL</span><b>R$ 2.500</b></div></div></div><div class="ln2 pop" data-l="3" style="--c:#3ddc84;--d:240"><div class="lh"><b>Entregue<span>2</span></b><p>Publicado · R$ 8.600</p></div><div class="kc "><div class="k1"><b>AL-1044</b><span class="mut">Entregue 23/11</span></div><p>Site institucional bilíngue</p><small>Brightway · Sites</small><div class="pg"><div class="bar"><i style="--w:100%;--c:#3ddc84"></i></div>6/6</div><div class="k3"><span class="av s" style="--c:#3ddc84">RL</span><b>R$ 4.500</b></div></div><div class="kc "><div class="k1"><b>AL-1049</b><span class="mut">Entregue 23/11</span></div><p>Rebranding e manual</p><small>Kraft Möbel · Branding</small><div class="pg"><div class="bar"><i style="--w:100%;--c:#3ddc84"></i></div>5/5</div><div class="k3"><span class="av s" style="--c:#f5a54a">AS</span><b>R$ 3.200</b></div></div></div></div>
+<div class="tst t1">AL-1045 → Revisão <u>Desfazer</u></div></section><section class="a-view" data-t="Comandas" data-dur="6400" data-acts=".ncm@1400@a1,.fcm@3300@a2">
+<div class="a-ph"><div><h2>Comandas</h2><p>Abra a comanda, adicione serviços e feche: entra no financeiro e gera as comissões.</p></div><span class="a-btn">Gerar mensalidades</span><span class="a-btn p ncm">+ Nova comanda</span></div>
+<div class="sm3"><div class="a-card pop"><span>Abertas</span><b>3 · R$ 7.700,00</b></div><div class="a-card pop" style="--d:80"><span>Fechadas em 30 dias</span><b>12</b></div><div class="a-card pop" style="--d:160"><span>Ticket médio</span><b>R$ 4.443,33</b></div></div>
+<div class="a-card pop" style="--d:220;padding:4px 6px"><table><thead><tr><th>Comanda</th><th>Cliente</th><th>Serviços</th><th>Status</th><th class="n">Total</th></tr></thead><tbody>
+<tr class="nw"><td><b>CM-1146</b><br><span class="mut">28/11</span></td><td>Ótica Visão Clara</td><td>Página de vendas</td><td><span class="pl" style="--c:#3ddc84">Fechada · Pix</span></td><td class="n"><b>R$ 2.500,00</b></td></tr><tr class=""><td><b>CM-1145</b><br><span class="mut">28/11</span></td><td>Studio Bella Make</td><td>Página de vendas, Tráfego (mensal)</td><td><span class="pl" style="--c:#f5a54a">Aberta</span></td><td class="n"><b>R$ 4.300,00</b></td></tr><tr class=""><td><b>CM-1144</b><br><span class="mut">28/11</span></td><td>Café Andaluz</td><td>Página de vendas</td><td><span class="pl" style="--c:#f5a54a">Aberta</span></td><td class="n"><b>R$ 2.500,00</b></td></tr><tr class=""><td><b>CM-1141</b><br><span class="mut">28/11</span></td><td>Kraft Möbel</td><td>Plataforma de cursos, Site</td><td><span class="pl" style="--c:#3ddc84">Fechada · Pix</span></td><td class="n"><b>R$ 10.450,00</b></td></tr><tr class=""><td><b>CM-1140</b><br><span class="mut">28/11</span></td><td>Academia Prisma</td><td>Social media (mensal)</td><td><span class="pl" style="--c:#3ddc84">Fechada · Pix</span></td><td class="n"><b>R$ 1.500,00</b></td></tr><tr class=""><td><b>CM-1139</b><br><span class="mut">24/11</span></td><td>Café Andaluz</td><td>Plataforma de cursos</td><td><span class="pl" style="--c:#3ddc84">Fechada · Cartão</span></td><td class="n"><b>R$ 8.075,00</b></td></tr><tr class=""><td><b>CM-1138</b><br><span class="mut">21/11</span></td><td>Pampa Fitness</td><td>Gestão de tráfego (mensal)</td><td><span class="pl" style="--c:#3ddc84">Fechada · Pix</span></td><td class="n"><b>R$ 1.800,00</b></td></tr></tbody></table></div>
+<div class="md"><div class="mb"><h3>Nova comanda</h3>
+<div class="g2"><div class="fl"><label>Cliente</label><div class="fi">Ótica Visão Clara</div></div><div class="fl"><label>Pagamento</label><div class="fi">Pix</div></div></div>
+<div class="fl"><label>Serviços</label><div class="a-it"><div class="fi">Página de vendas</div><div class="fi">1</div><div class="fi">2.500,00</div><div class="fi">Rafael Lima</div></div></div>
+<div class="tt"><span class="mut">Total</span><b>R$ 2.500,00</b></div>
+<div class="mf"><span class="a-btn">Salvar aberta</span><span class="a-btn p fcm">✓ Fechar comanda</span></div></div></div>
+<div class="tst t2">Comanda CM-1146 fechada · R$ 2.500,00 <u>Desfazer</u></div></section><section class="a-view" data-t="Comissões" data-dur="5000" data-acts=".py@1600@a1">
+<div class="a-ph"><div><h2>Comissões</h2><p>Geradas sozinhas ao fechar cada comanda, pelo percentual de cada membro.</p></div><span class="a-btn">‹</span><span class="a-btn">Novembro 2026</span><span class="a-btn">›</span></div>
+<div class="cm"><div class="a-card mc pop" style="--d:0"><div class="tp"><span class="av " style="--c:#3ddc84">RL</span><div><b>Rafael Lima</b><small>12% · Desenvolvedor</small></div></div><div class="st"><div><span>Produção</span><b>R$ 40,6k</b></div><div><span>Comissão</span><b>R$ 4.872,00</b></div><div><span>A pagar</span><b class="dn">R$ 4.872,00</b></div></div><span class="a-btn p sm" style="align-self:flex-start">Pagar R$ 4.872,00</span></div><div class="a-card mc pop" style="--d:80"><div class="tp"><span class="av " style="--c:#c58bff">JM</span><div><b>Júlia Martins</b><small>15% · Gestora de tráfego</small></div></div><div class="st"><div><span>Produção</span><b>R$ 5,4k</b></div><div><span>Comissão</span><b>R$ 810,00</b></div><div><span>A pagar</span><b class="dn pd1">R$ 810,00</b><b class="up pd2">R$ 0,00</b></div></div><span class="a-btn p sm pd1 py" style="align-self:flex-start">Pagar R$ 810,00</span><span class="pl pd2" style="--c:#3ddc84;align-self:flex-start">Tudo pago</span></div><div class="a-card mc pop" style="--d:160"><div class="tp"><span class="av " style="--c:#f5a54a">AS</span><div><b>Ana Souza</b><small>10% · Designer</small></div></div><div class="st"><div><span>Produção</span><b>R$ 3k</b></div><div><span>Comissão</span><b>R$ 300,00</b></div><div><span>A pagar</span><b class="dn">R$ 300,00</b></div></div><span class="a-btn p sm" style="align-self:flex-start">Pagar R$ 300,00</span></div><div class="a-card mc pop" style="--d:240"><div class="tp"><span class="av " style="--c:#ff7a9c">LR</span><div><b>Lucas Rocha</b><small>10% · Editor de vídeo</small></div></div><div class="st"><div><span>Produção</span><b>R$ 900</b></div><div><span>Comissão</span><b>R$ 90,00</b></div><div><span>A pagar</span><b class="dn">R$ 90,00</b></div></div><span class="a-btn p sm" style="align-self:flex-start">Pagar R$ 90,00</span></div></div>
+<div class="tst t1">Comissão paga · lançada no financeiro <u>Desfazer</u></div></section>
+<div class="a-foot">Criado por Alpha Agência - Tiago Lewis</div></main>
+<svg class="a-cur" viewBox="0 0 24 24"><path d="M3 2l7.5 19 2.6-7.9L21 10.5z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg>
+<div class="a-wm"><span>DEMONSTRAÇÃO</span><span>ALPHA</span><span>DEMONSTRAÇÃO</span><span>ALPHA</span><span>DEMONSTRAÇÃO</span><span>ALPHA</span><span>DEMONSTRAÇÃO</span><span>ALPHA</span><span>DEMONSTRAÇÃO</span><span>ALPHA</span><span>DEMONSTRAÇÃO</span><span>ALPHA</span><span>DEMONSTRAÇÃO</span><span>ALPHA</span><span>DEMONSTRAÇÃO</span><span>ALPHA</span><span>DEMONSTRAÇÃO</span><span>ALPHA</span></div>
+<div class="a-shield"></div>
+</div></div>
+</div>
+</div>
+<div class="chips" data-i18n="agChips"><span>Painel</span><span>Agenda</span><span>Projetos</span><span>Comandas</span><span>Comissões</span></div>
+</div>
 <div class="sis-cta rv"><a data-origem="sistemas" class="botao" href="https://wa.me/5547984456073?text=Ol%C3%A1%2C%20Tiago!%20Quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio."><span class="tx" data-i18n="sisCta">Quero um sistema sob medida</span><span class="ic">↗</span></a><span class="sis-note" data-i18n="sisNote">Exemplo animado com dados fictícios. Cada sistema é desenhado do zero para o negócio do cliente.</span></div>
 </div>
 </section>
@@ -1713,7 +1966,7 @@ en:{
  rk:'The good news?',rbig:'Alpha takes care of <em>all of it.</em> Strategy, brand, website, traffic and AI working together so your business <em>sells more.</em>',rarr:'See how it works',rarrAria:'See how Alpha solves it',
  portEy:'Live websites and pages',portH:'Not screenshots. These are the pages <span class="it gtxt">running right now,</span> right here.',portLead:'Open the folder, pick a project and browse the real page. Next to it, the score Google gave each one.',live:'LIVE',
  moreB:'These 4 projects are just a sample.',moreS:'There’s much more on Behance: brands, websites, campaigns and creatives.',moreBeh:'View Behance ↗',moreCall:'Message me',
- sisEy:'Systems for every niche',sisH:'Custom-built systems for <span class="it gtxt">any business.</span>',sisLead:'Clinics, stores, restaurants, schools, gyms, auto shops: we build the management system your operation needs, the way it actually works. Below is one we developed: <b>Salão Omega</b>, made for beauty salons.',sisNi:'<span>Clinics</span><span>Stores</span><span>Restaurants</span><span>Schools</span><span>Gyms</span><span>Auto shops</span><span>Real estate</span><span>Salons</span><span class="nmore">and your niche</span>',sisTag:'Example · Salão Omega',sisAria:'Animated demo of the Salão Omega system',sisChips:'<span>Dashboard</span><span>Schedule</span><span>Tabs</span><span>Cash register</span><span>Commissions</span><span>Reports</span><span>Clients</span>',sisCta:'I want a custom system',sisNote:'Animated example with sample data. Every system is designed from scratch for the client’s business.',
+ sisEy:'Systems for every niche',sisH:'Custom-built systems for <span class="it gtxt">any business.</span>',sisLead:'Clinics, stores, restaurants, schools, gyms, auto shops: we build the management system your operation needs, the way it actually works. Below are two we developed: <b>Salão Omega</b>, for beauty salons, and <b>Alpha Gestão</b>, which we use to run our own agency.',sisTabs:'System examples',sisTabO:'Beauty salons',sisTabA:'Agencies and service providers',agTag:'Example · Alpha Gestão',agAria:'Animated demo of the Alpha Gestão system',agChips:'<span>Dashboard</span><span>Schedule</span><span>Projects</span><span>Tabs</span><span>Commissions</span>',sisNi:'<span>Clinics</span><span>Stores</span><span>Restaurants</span><span>Schools</span><span>Gyms</span><span>Auto shops</span><span>Real estate</span><span>Salons</span><span class="nmore">and your niche</span>',sisTag:'Example · Salão Omega',sisAria:'Animated demo of the Salão Omega system',sisChips:'<span>Dashboard</span><span>Schedule</span><span>Tabs</span><span>Cash register</span><span>Commissions</span><span>Reports</span><span>Clients</span>',sisCta:'I want a custom system',sisNote:'Animated example with sample data. Every system is designed from scratch for the client’s business.',
  depEy:'Social proof',depH:'Those who trust Alpha <span class="it gtxt">speak for us.</span>',depLead:'Real messages from clients, straight from WhatsApp. From first contact to the final result.',rating:'<b>Real feedback</b> from people who have worked with Alpha',depCta:'I want these results too',
  metEy:'What Alpha does',metH:'A complete operation, <span class="it">from ad to sale.</span>',metLead:'Six fronts working together, with the same strategy and the same language. You talk to a single team.',metAria:'Method steps',
  criEy:'Creatives',criH:'Creatives that <span class="it gtxt">grab attention.</span>',criLead:'Assets for campaigns, launches and social media, combining visual direction, clarity and impact.',criBtn:'I want a creative like this ↗',
@@ -1778,7 +2031,7 @@ es:{
  rk:'¿La buena noticia?',rbig:'Alpha se encarga de <em>todo eso.</em> Estrategia, marca, sitio, tráfico e IA trabajando juntos para que tu negocio <em>venda más.</em>',rarr:'Ver cómo funciona',rarrAria:'Ver cómo lo resuelve Alpha',
  portEy:'Sitios y páginas en vivo',portH:'No son capturas. Son las páginas <span class="it gtxt">funcionando ahora,</span> aquí dentro.',portLead:'Abre la carpeta, elige un proyecto y navega por la página real. Al lado, la nota que Google le dio a cada una.',live:'EN VIVO',
  moreB:'Estos 4 proyectos son solo una muestra.',moreS:'Hay mucho más en Behance: marcas, sitios, campañas y creativos.',moreBeh:'Ver Behance ↗',moreCall:'Escríbeme',
- sisEy:'Sistemas para todos los nichos',sisH:'Sistemas a medida para <span class="it gtxt">cualquier negocio.</span>',sisLead:'Clínicas, tiendas, restaurantes, escuelas, gimnasios, talleres: creamos el sistema de gestión que tu operación necesita, tal como funciona. Abajo, un ejemplo que desarrollamos: <b>Salão Omega</b>, hecho para salones de belleza.',sisNi:'<span>Clínicas</span><span>Tiendas</span><span>Restaurantes</span><span>Escuelas</span><span>Gimnasios</span><span>Talleres</span><span>Inmobiliarias</span><span>Salones</span><span class="nmore">y tu nicho</span>',sisTag:'Ejemplo · Salão Omega',sisAria:'Demostración animada del sistema Salão Omega',sisChips:'<span>Dashboard</span><span>Agenda</span><span>Comandas</span><span>Caja</span><span>Comisiones</span><span>Informes</span><span>Clientes</span>',sisCta:'Quiero un sistema a medida',sisNote:'Ejemplo animado con datos ficticios. Cada sistema se diseña desde cero para el negocio del cliente.',
+ sisEy:'Sistemas para todos los nichos',sisH:'Sistemas a medida para <span class="it gtxt">cualquier negocio.</span>',sisLead:'Clínicas, tiendas, restaurantes, escuelas, gimnasios, talleres: creamos el sistema de gestión que tu operación necesita, tal como funciona. Abajo, dos ejemplos que desarrollamos: <b>Salão Omega</b>, para salones de belleza, y <b>Alpha Gestão</b>, que usamos para gestionar nuestra propia agencia.',sisTabs:'Ejemplos de sistemas',sisTabO:'Salones de belleza',sisTabA:'Agencias y prestadores de servicios',agTag:'Ejemplo · Alpha Gestão',agAria:'Demostración animada del sistema Alpha Gestão',agChips:'<span>Panel</span><span>Agenda</span><span>Proyectos</span><span>Comandas</span><span>Comisiones</span>',sisNi:'<span>Clínicas</span><span>Tiendas</span><span>Restaurantes</span><span>Escuelas</span><span>Gimnasios</span><span>Talleres</span><span>Inmobiliarias</span><span>Salones</span><span class="nmore">y tu nicho</span>',sisTag:'Ejemplo · Salão Omega',sisAria:'Demostración animada del sistema Salão Omega',sisChips:'<span>Dashboard</span><span>Agenda</span><span>Comandas</span><span>Caja</span><span>Comisiones</span><span>Informes</span><span>Clientes</span>',sisCta:'Quiero un sistema a medida',sisNote:'Ejemplo animado con datos ficticios. Cada sistema se diseña desde cero para el negocio del cliente.',
  depEy:'Prueba social',depH:'Quien confía en Alpha <span class="it gtxt">habla por nosotros.</span>',depLead:'Mensajes reales de clientes, directo de WhatsApp. Del primer contacto al resultado final.',rating:'<b>Comentarios reales</b> de quienes ya trabajaron con Alpha',depCta:'Yo también quiero este resultado',
  metEy:'Lo que hace Alpha',metH:'Una operación completa, <span class="it">del anuncio a la venta.</span>',metLead:'Seis frentes trabajando juntos, con la misma estrategia y el mismo lenguaje. Hablas con un solo equipo.',metAria:'Etapas del método',
  criEy:'Creativos',criH:'Creativos que <span class="it gtxt">llaman la atención.</span>',criLead:'Piezas para campañas, lanzamientos y redes sociales, uniendo dirección visual, claridad e impacto.',criBtn:'Quiero un creativo así ↗',
@@ -1843,7 +2096,7 @@ fr:{
  rk:'La bonne nouvelle'+NB+'?',rbig:'Alpha s’occupe de <em>tout ça.</em> Stratégie, marque, site, acquisition et IA travaillent ensemble pour que votre activité <em>vende plus.</em>',rarr:'Voir comment ça marche',rarrAria:'Voir comment Alpha résout tout ça',
  portEy:'Sites et pages en direct',portH:'Ce ne sont pas des captures. Ce sont les pages <span class="it gtxt">en ligne en ce moment,</span> ici même.',portLead:'Ouvrez le dossier, choisissez un projet et naviguez sur la vraie page. À côté, la note que Google a donnée à chacune.',live:'EN DIRECT',
  moreB:'Ces 4 projets ne sont qu’un échantillon.',moreS:'Il y en a bien plus sur Behance'+NB+': marques, sites, campagnes et créatifs.',moreBeh:'Voir Behance ↗',moreCall:'Me contacter',
- sisEy:'Des systèmes pour tous les secteurs',sisH:'Des systèmes sur mesure pour <span class="it gtxt">toute entreprise.</span>',sisLead:'Cliniques, boutiques, restaurants, écoles, salles de sport, garages'+NB+': nous créons le système de gestion dont votre activité a besoin, tel qu’elle fonctionne. Ci-dessous, un exemple que nous avons développé'+NB+': <b>Salão Omega</b>, conçu pour les salons de beauté.',sisNi:'<span>Cliniques</span><span>Boutiques</span><span>Restaurants</span><span>Écoles</span><span>Salles de sport</span><span>Garages</span><span>Immobilier</span><span>Salons</span><span class="nmore">et votre secteur</span>',sisTag:'Exemple · Salão Omega',sisAria:'Démonstration animée du système Salão Omega',sisChips:'<span>Tableau de bord</span><span>Agenda</span><span>Tickets</span><span>Caisse</span><span>Commissions</span><span>Rapports</span><span>Clients</span>',sisCta:'Je veux un système sur mesure',sisNote:'Exemple animé avec des données fictives. Chaque système est conçu de zéro pour l’activité du client.',
+ sisEy:'Des systèmes pour tous les secteurs',sisH:'Des systèmes sur mesure pour <span class="it gtxt">toute entreprise.</span>',sisLead:'Cliniques, boutiques, restaurants, écoles, salles de sport, garages'+NB+': nous créons le système de gestion dont votre activité a besoin, tel qu’elle fonctionne. Ci-dessous, deux exemples que nous avons développés'+NB+': <b>Salão Omega</b>, pour les salons de beauté, et <b>Alpha Gestão</b>, que nous utilisons pour gérer notre propre agence.',sisTabs:'Exemples de systèmes',sisTabO:'Salons de beauté',sisTabA:'Agences et prestataires de services',agTag:'Exemple · Alpha Gestão',agAria:'Démonstration animée du système Alpha Gestão',agChips:'<span>Tableau de bord</span><span>Agenda</span><span>Projets</span><span>Tickets</span><span>Commissions</span>',sisNi:'<span>Cliniques</span><span>Boutiques</span><span>Restaurants</span><span>Écoles</span><span>Salles de sport</span><span>Garages</span><span>Immobilier</span><span>Salons</span><span class="nmore">et votre secteur</span>',sisTag:'Exemple · Salão Omega',sisAria:'Démonstration animée du système Salão Omega',sisChips:'<span>Tableau de bord</span><span>Agenda</span><span>Tickets</span><span>Caisse</span><span>Commissions</span><span>Rapports</span><span>Clients</span>',sisCta:'Je veux un système sur mesure',sisNote:'Exemple animé avec des données fictives. Chaque système est conçu de zéro pour l’activité du client.',
  depEy:'Preuve sociale',depH:'Ceux qui font confiance à Alpha <span class="it gtxt">parlent pour nous.</span>',depLead:'De vrais messages de clients, directement depuis WhatsApp. Du premier contact au résultat final.',rating:'<b>De vrais retours</b> de ceux qui ont travaillé avec Alpha',depCta:'Je veux ce résultat moi aussi',
  metEy:'Ce que fait Alpha',metH:'Une opération complète, <span class="it">de la pub à la vente.</span>',metLead:'Six expertises qui travaillent ensemble, avec la même stratégie et le même langage. Vous parlez à une seule équipe.',metAria:'Étapes de la méthode',
  criEy:'Créatifs',criH:'Des créatifs qui <span class="it gtxt">attirent l’attention.</span>',criLead:'Des visuels pour campagnes, lancements et réseaux sociaux, alliant direction artistique, clarté et impact.',criBtn:'Je veux un créatif comme ça ↗',
@@ -2118,7 +2371,7 @@ try{const sy=sessionStorage.getItem('alpha-scroll');if(sy!==null){sessionStorage
   new ResizeObserver(fit).observe(stage);fit();
   ['contextmenu','dragstart','selectstart','copy'].forEach(ev=>stage.addEventListener(ev,e=>e.preventDefault()));
   const views=[...om.querySelectorAll('.om-view')],navs=[...om.querySelectorAll('.om-nav [data-v]')],
-        chips=[...document.querySelectorAll('.chips span')],T=om.querySelector('#omT'),S=om.querySelector('#omS'),cur=om.querySelector('.o-cur');
+        chips=[...(stage.closest('.sw-pane')||document).querySelectorAll('.chips span')],T=om.querySelector('#omT'),S=om.querySelector('#omS'),cur=om.querySelector('.o-cur');
   const BASE=4400,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;let i=0,run=0,cx=900,cy=500;
   const sleep=ms=>new Promise(r=>setTimeout(r,Math.max(0,ms)));
   const pos=el=>{let x=0,y=0,e=el;while(e&&e!==om){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent}return[x+Math.min(el.offsetWidth*.5,46),y+el.offsetHeight*.55]};
@@ -2148,6 +2401,78 @@ try{const sy=sessionStorage.getItem('alpha-scroll');if(sy!==null){sessionStorage
   let on=false;const start=()=>{if(on)return;on=true;show(i,++run)},stop=()=>{on=false;run++};
   new IntersectionObserver(([e])=>e.isIntersecting?start():stop(),{threshold:.15}).observe(stage);
   document.addEventListener('visibilitychange',()=>document.hidden?stop():(stage.getBoundingClientRect().top<innerHeight&&stage.getBoundingClientRect().bottom>0&&start()));
+})();
+</script>
+<script>
+/* Demo animada do Alpha Gestão (só visual, sem lógica do sistema) */
+(()=>{
+  const stage=document.querySelector('.ag-stage');if(!stage)return;const ag=stage.querySelector('.ag');
+  const fit=()=>{ag.style.transform='scale('+stage.clientWidth/1200+')'};
+  new ResizeObserver(fit).observe(stage);fit();
+  ['contextmenu','dragstart','selectstart','copy'].forEach(ev=>stage.addEventListener(ev,e=>e.preventDefault()));
+  const pane=stage.closest('.sw-pane')||document;
+  const views=[...ag.querySelectorAll('.a-view')],navs=[...ag.querySelectorAll('.a-nav [data-v]')],
+        chips=[...pane.querySelectorAll('.chips span')],S=ag.querySelector('#agS'),cur=ag.querySelector('.a-cur');
+  const BASE=5000,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;let i=0,run=0,cx=900,cy=500;
+  const sleep=ms=>new Promise(r=>setTimeout(r,Math.max(0,ms)));
+  const off=el=>{let x=0,y=0,e=el;while(e&&e!==ag){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent}return[x,y]};
+  const pos=el=>{const[x,y]=off(el);return[x+Math.min(el.offsetWidth*.5,46),y+el.offsetHeight*.55]};
+  const tr=(x,y)=>'translate('+x+'px,'+y+'px)';
+  function moveTo(x,y,d=700){const a=cur.animate([{transform:tr(cx,cy)},{transform:tr(x,y)}],{duration:RM?0:d,easing:'cubic-bezier(.45,.05,.25,1)',fill:'forwards'});cx=x;cy=y;cur.style.transform=tr(x,y);return a.finished.then(()=>a.cancel(),()=>{})}
+  const move=el=>{const[x,y]=pos(el);return moveTo(x,y)};
+  const click=()=>{cur.classList.remove('clk');void cur.offsetWidth;cur.classList.add('clk')};
+  const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+  function count(el,id){const to=+el.dataset.n,m=el.hasAttribute('data-m'),t0=performance.now();
+    (function f(t){const p=Math.min(1,(t-t0)/1200),e=1-Math.pow(1-p,3),v=to*e;el.textContent=m?brl(v):Math.round(v);if(p<1&&id===run)requestAnimationFrame(f);else if(id!==run)el.textContent=m?brl(to):to})(t0)}
+  /* arrastar o card no Kanban */
+  const home={};
+  function resetBoard(v){const c=v.querySelector('[data-k="mv"]');if(!c)return;if(!home.p){home.p=c.parentElement;home.n=c.nextElementSibling}
+    v.querySelectorAll('.kc.gh').forEach(g=>g.remove());c.classList.remove('ph','dp');if(c.parentElement!==home.p)home.p.insertBefore(c,home.n);v.querySelectorAll('.ln2').forEach(l=>l.classList.remove('ov'))}
+  async function drag(v,id){
+    const card=v.querySelector('[data-k="mv"]'),to=v.querySelector('.ln2[data-l="2"]');
+    await move(card);if(id!==run)return;click();
+    const[x0,y0]=off(card),ox=cx-x0,oy=cy-y0,g=card.cloneNode(true);g.removeAttribute('data-k');g.classList.add('gh');
+    Object.assign(g.style,{left:x0+'px',top:y0+'px',width:card.offsetWidth+'px'});ag.appendChild(g);card.classList.add('ph');
+    const anchor=[...to.querySelectorAll('.kc')].pop()||to.lastElementChild,[tx,ty0]=off(anchor),ty=ty0+anchor.offsetHeight+8;
+    const tx2=tx,dur=RM?0:1100;to.classList.add('ov');
+    const ga=g.animate([{left:x0+'px',top:y0+'px'},{left:tx2+'px',top:ty+'px'}],{duration:dur,easing:'cubic-bezier(.45,.05,.25,1)',fill:'forwards'});
+    await Promise.all([moveTo(tx2+ox,ty+oy,dur),ga.finished.catch(()=>{})]);if(id!==run)return;
+    g.remove();to.classList.remove('ov');card.classList.remove('ph');to.appendChild(card);card.classList.add('dp');
+    const lc=to.querySelector('.lh span');if(lc)lc.textContent='3';const fc=v.querySelector('.ln2[data-l="1"] .lh span');if(fc)fc.textContent='2';
+    v.classList.add('a1');
+  }
+  async function show(n,id){
+    views.forEach((v,k)=>{v.classList.toggle('on',k===n);v.classList.remove('a1','a2')});
+    if(n===2)resetBoard(views[2]);
+    const lc=views[2].querySelector('.ln2[data-l="2"] .lh span'),fc=views[2].querySelector('.ln2[data-l="1"] .lh span');if(n===2&&lc){lc.textContent='2';fc.textContent='3'}
+    navs.forEach((l,k)=>l.classList.toggle('on',k===n));chips.forEach((c,k)=>c.classList.toggle('on',k===n));
+    const v=views[n],t0=performance.now(),el=()=>performance.now()-t0;S.textContent='Sábado, 28 de novembro · '+v.dataset.t;
+    v.querySelectorAll('[data-n]').forEach(e=>setTimeout(()=>count(e,id),300));
+    for(const a of (v.dataset.acts||'').split(',').filter(Boolean)){
+      const[sel,at,cls]=a.split('@');
+      await sleep(+at-700-el());if(id!==run)return;
+      if(sel==='drag'){await drag(v,id);if(id!==run)return;continue}
+      const tg=v.querySelector(sel);await move(tg);if(id!==run)return;
+      click();v.classList.add(cls);
+    }
+    const dur=+(v.dataset.dur||BASE),nx=(n+1)%views.length;
+    await sleep(dur-900-el());if(id!==run)return;
+    await move(navs[nx]);if(id!==run)return;
+    click();await sleep(200);if(id!==run)return;
+    i=nx;show(i,id);
+  }
+  let on=false;const start=()=>{if(on)return;on=true;show(i,++run)},stop=()=>{on=false;run++};
+  new IntersectionObserver(([e])=>e.isIntersecting?start():stop(),{threshold:.15}).observe(stage);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else{const r=stage.getBoundingClientRect();if(r.height&&r.top<innerHeight&&r.bottom>0)start()}});
+})();
+</script>
+
+<script>
+/* Abas dos exemplos de sistemas */
+(()=>{const tabs=[...document.querySelectorAll('.sw [role=tab]')];if(!tabs.length)return;
+ const sel=t=>{tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on});
+  const p=document.getElementById(t.getAttribute('aria-controls'));p.querySelectorAll('.rv').forEach(e=>e.classList.add('on'))};
+ tabs.forEach((t,k)=>{t.onclick=()=>sel(t);t.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const n=tabs[(k+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];sel(n);n.focus()}}});
 })();
 </script>
 <div class="ctf" id="qf" role="dialog" aria-modal="true" aria-labelledby="qfT1" aria-hidden="true">
