@@ -1397,6 +1397,10 @@ main>section:has(+ .tabw),main>.fitas+section:has(+ .tabw){padding-bottom:150px!
  .port.lt,.fotos,#processo.lt,#duvidas.lt,.deps{padding-top:72px!important}
  .fan{height:auto!important;min-height:0;margin-top:20px!important;padding-top:40px}
 }
+
+/* celular: prévia leve do portfólio (sem carregar o site ao vivo) */
+@media(max-width:900px){#screen .pane{background-size:100% auto;background-position:50% 0}#screen .pane.act{animation:pscroll 16s ease-in-out 1s infinite alternate}#screen .pane .ld{display:none}}
+@keyframes pscroll{0%,8%{background-position:50% 0}92%,100%{background-position:50% 100%}}
 /* leque final com 5 páginas */
 .fan a:nth-child(1){--r:-13deg;--y:70px;z-index:1}
 .fan a:nth-child(2){--r:-6deg;--y:24px;z-index:2}
@@ -1405,6 +1409,7 @@ main>section:has(+ .tabw),main>.fitas+section:has(+ .tabw){padding-bottom:150px!
 .fan a:nth-child(5){--r:13deg;--y:70px;z-index:1}
 @media(max-width:700px){.fan a{width:clamp(110px,27vw,170px);margin:0 -26px}}
 </style>
+<style>html.fw main{visibility:hidden}</style><script>(function(){if(innerWidth<900||!document.fonts)return;var d=document.documentElement;d.classList.add('fw');var ok=0,done=function(){if(ok)return;ok=1;d.classList.remove('fw')};setTimeout(done,1600);var go=function(){if(ok)return;document.fonts.load('700 48px "Bricolage Grotesque"').then(function(f){f.length?done():setTimeout(go,60)},done)};go()})();</script>
 </head>
 <body>
 <div class="progress" id="progress" aria-hidden="true"></div>
@@ -2325,7 +2330,7 @@ const info=i=>{const p=P[i];return `<span class="k">${String(i+1).padStart(2,'0'
 <div class="fnav"><button class="circ" type="button" data-step="-1" aria-label="${esc(D.prevP)}">←</button><span class="fcount">${String(i+1).padStart(2,'0')} / ${String(P.length).padStart(2,'0')}</span><button class="circ" type="button" data-step="1" aria-label="${esc(D.nextP)}">→</button><a class="botao sm" href="${p.url}" target="_blank" rel="noopener" style="margin-left:auto"><span class="tx">${esc(D.openPage)}</span><span class="ic">↗</span></a></div>`};
 const animGauge=()=>{document.querySelectorAll('#finfo .gauge').forEach(w=>{const g=w.querySelector('.fg'),n=w.querySelector('.gn'),v=+w.dataset.v;requestAnimationFrame(()=>{g.style.strokeDashoffset=C*(1-v/100)});n.dataset.count=v;delete n.dataset.done;count(n)})};
 const fit=pane=>{const f=pane.querySelector('iframe');if(!f)return;const w=pane.clientWidth||1;const s=w/1440;f.style.transform=`scale(${s})`;f.style.height=(pane.clientHeight/s)+'px'};
-const loadPane=i=>{const pane=$(`#screen .pane[data-i="${i}"]`);let f=pane.querySelector('iframe');if(!f){f=document.createElement('iframe');f.title=P[i].name+' '+D.liveT;f.referrerPolicy='no-referrer';pane.prepend(f);fit(pane);f.src=P[i].url;f.addEventListener('load',()=>{f.classList.add('ready');pane.querySelector('.ld').classList.add('gone')},{once:true})}};
+const loadPane=i=>{if(matchMedia('(max-width:900px)').matches)return;const pane=$(`#screen .pane[data-i="${i}"]`);let f=pane.querySelector('iframe');if(!f){f=document.createElement('iframe');f.title=P[i].name+' '+D.liveT;f.referrerPolicy='no-referrer';pane.prepend(f);fit(pane);f.src=P[i].url;f.addEventListener('load',()=>{f.classList.add('ready');pane.querySelector('.ld').classList.add('gone')},{once:true})}};
 const show=i=>{cur=(i+P.length)%P.length;
   document.querySelectorAll('.ftab').forEach((t,j)=>t.setAttribute('aria-selected',j===cur?'true':'false'));
   document.querySelectorAll('#screen .pane').forEach((p,j)=>p.classList.toggle('act',j===cur));
