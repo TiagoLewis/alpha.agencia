@@ -1353,6 +1353,15 @@ html{overflow-x:clip}
 .vign,.pblur{transition:opacity .6s ease}
 html.onlt .vign{opacity:0!important}
 html.onlt .pblur{opacity:.35}
+
+/* v2.1 · ajustes de espaçamento e brilho das abas */
+main>section:has(+ .tabw),main>.fitas+section:has(+ .tabw){padding-bottom:200px!important}
+.fnd{margin-top:0!important}
+.sis{background:none!important}
+.tabw.up .tab{filter:drop-shadow(0 -2px 18px rgba(42,166,90,.38));clip-path:inset(-80px -80px 0 -80px)}
+.tabw.up .glo{top:0;bottom:auto;height:320px;width:min(1100px,100vw);background:radial-gradient(ellipse 50% 100% at 50% 0%,rgba(42,166,90,.22),rgba(30,127,68,.07) 45%,transparent 72%)}
+.method{padding-top:130px!important}
+@media(max-width:600px){main>section:has(+ .tabw),main>.fitas+section:has(+ .tabw){padding-bottom:140px!important}.method{padding-top:90px!important}}
 /* leque final com 5 páginas */
 .fan a:nth-child(1){--r:-13deg;--y:70px;z-index:1}
 .fan a:nth-child(2){--r:-6deg;--y:24px;z-index:2}
@@ -1808,7 +1817,7 @@ html.onlt .pblur{opacity:.35}
 </div>
 </section>
 
-<div class="tabw up" style="--c:var(--bg)" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
+<div class="tabw up" style="--c:#030403" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
 <section class="mentor fnd" id="mentor">
 <div class="wrap fgrid">
 <div class="fphoto rv"><span class="fbadge"><i></i>CEO · Alpha</span><img src="founder.webp" alt="Tiago Lewis, fundador da Alpha" data-i18n-attr="alt:fAlt" width="500" height="500" loading="lazy"></div>
@@ -2253,7 +2262,7 @@ $('#fan').innerHTML=P.map(p=>`<a href="${p.url}" target="_blank" rel="noopener" 
 
 
 /* vinheta some nas seções claras */
-(function(){const L=[...document.querySelectorAll('section.lt')];if(!L.length)return;let raf=0;const chk=()=>{raf=0;const y=innerHeight*.5;const on=L.some(e=>{const r=e.getBoundingClientRect();return r.top<y&&r.bottom>y});document.documentElement.classList.toggle('onlt',on)};addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(chk)},{passive:true});chk()})();
+(function(){const L=[...document.querySelectorAll('section.lt')];if(!L.length)return;let raf=0;const chk=()=>{raf=0;const y=innerHeight*.5;const H=innerHeight;const on=L.some(e=>{const r=e.getBoundingClientRect();return Math.min(H,r.bottom)-Math.max(0,r.top)>H*.3});document.documentElement.classList.toggle('onlt',on)};addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(chk)},{passive:true});chk()})();
 /* ===== galeria de fotos ===== */
 (function(){const g=document.getElementById('fgal');if(!g)return;
 const F=[['01','cas','Saída dos noivos',720],['02','fes','15 anos · Bênção',320],['03','ens','Ensaio feminino',720],['06','ens','Ensaio gestante',640],['04','cas','Making of da noiva',720],['05','fes','Hora do parabéns',320],['11','fes','Aniversário de 1 ano',720],['07','cas','O primeiro beijo',360],['12','ens','Retrato em estúdio',720],['10','cas','Noiva e madrinhas',320],['14','fes','Pura alegria',584],['09','ens','Passeio em família',360]];
