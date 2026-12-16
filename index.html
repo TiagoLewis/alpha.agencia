@@ -1343,7 +1343,7 @@ html{overflow-x:clip}
 .fph.pop{animation:fpop .5s cubic-bezier(.2,.8,.2,1)}
 @keyframes fpop{from{opacity:0;transform:translateY(16px) scale(.98)}}
 .fcred{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px;margin-top:40px;padding:18px 20px;border-radius:22px;background:#fff;border:1px solid var(--pline);box-shadow:0 20px 50px -30px rgba(16,30,20,.3)}
-.fcred .av{width:62px;height:62px;border-radius:50%;background:#0B100D url(isabelly.webp) 50% 18%/160% auto no-repeat;box-shadow:0 0 0 3px #fff,0 0 0 5px #2AA65A}
+.fcred .av{width:62px;height:62px;border-radius:50%;background:#E9EDF2 url(isabelly.webp) 52% 4%/175% auto no-repeat;box-shadow:0 0 0 3px #fff,0 0 0 5px #2AA65A}
 .fcred b{display:block;color:var(--ink);font-size:18px;letter-spacing:-.02em}
 .fcred>div>span{display:block;margin-top:3px;font-size:15px;color:var(--inkm)}
 .fcred .bt{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
@@ -1363,6 +1363,27 @@ main>section:has(+ .tabw),main>.fitas+section:has(+ .tabw){padding-bottom:200px!
 @media(max-width:600px){.tabw.up .glo{bottom:0;height:200px;background:radial-gradient(ellipse 48% 36% at 50% 62%,rgba(42,166,90,.24),rgba(42,166,90,.07) 55%,transparent 100%)}}
 .method{padding-top:130px!important}
 @media(max-width:600px){main>section:has(+ .tabw),main>.fitas+section:has(+ .tabw){padding-bottom:140px!important}.method{padding-top:90px!important}}
+
+/* v2.2 */
+.deps{padding-top:120px!important}
+.fotos{padding-bottom:200px!important}
+@media(max-width:860px){.ffil{display:grid;grid-template-columns:1fr 1fr;width:100%;overflow:visible;border-radius:20px}.ffil button{width:100%;padding:12px 8px}}
+/* processo: cards estilo Angra, nas cores da Alpha */
+.lt .ptrack{display:none}
+.lt .pcards{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:16px!important;padding-left:0!important;margin-top:46px;counter-reset:st}
+.lt .pcd{counter-increment:st;position:relative;overflow:hidden;background:linear-gradient(180deg,#121915,#0A0E0B)!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:22px;padding:28px 24px 28px!important;min-height:280px;gap:10px;box-shadow:0 30px 60px -34px rgba(10,30,18,.6)!important;transition:transform .35s,border-color .35s,box-shadow .35s}
+.lt .pcd::before{content:"";position:absolute;left:8%;right:8%;top:0;height:2px;background:linear-gradient(90deg,transparent,#CDF59A 30%,#2AA65A 75%,transparent);opacity:.9}
+.lt .pcd::after{content:counter(st);position:absolute;right:18px;top:2px;font-size:84px;font-weight:300;line-height:1;letter-spacing:-.04em;background:linear-gradient(135deg,#E6FBC9 0%,#8EF0A6 35%,#2AA65A 75%,#1E7F44 100%);-webkit-background-clip:text;background-clip:text;color:transparent;pointer-events:none}
+.lt .pcd:hover{transform:translateY(-8px);border-color:rgba(142,240,166,.4)!important;box-shadow:0 30px 60px -30px rgba(42,166,90,.55)!important}
+.lt .pcd .pt{position:static!important;margin:0 0 18px!important}
+.lt .pcd .pic,.lt .pcd.act .pic{width:60px;height:60px;border-radius:16px;background:rgba(42,166,90,.12)!important;border:1px solid rgba(142,240,166,.35)!important;color:#8EF0A6!important;box-shadow:none!important;transform:none}
+.lt .pcd:hover .pic{background:rgba(42,166,90,.22)!important;transform:rotate(-6deg) scale(1.05)}
+.lt .pcd .pn2,.lt .pcd.act .pn2{color:#5DD488!important}
+.lt .pcd h3,.lt .pcd.act h3{color:#F3F5F1!important;font-size:21px}
+.lt .pcd p,.lt .pcd.act p{color:#A7B1A9!important}
+.lt .pcd .pdl,.lt .pcd.act .pdl{color:#8EF0A6!important;border-color:#2E6B45!important;background:rgba(42,166,90,.08)!important;margin-top:auto!important}
+@media(max-width:1100px){.lt .pcards{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:700px){.lt .pcards{grid-template-columns:1fr!important}.lt .pcd{min-height:0}}
 /* leque final com 5 páginas */
 .fan a:nth-child(1){--r:-13deg;--y:70px;z-index:1}
 .fan a:nth-child(2){--r:-6deg;--y:24px;z-index:2}
@@ -1410,7 +1431,7 @@ main>section:has(+ .tabw),main>.fitas+section:has(+ .tabw){padding-bottom:200px!
 <div class="wrap content">
 <span class="pill rv"><span class="av" id="pillav"></span><span style="display:contents" data-i18n="pill">Marketing <b>·</b> Design <b>·</b> Tecnologia <b>·</b> IA</span></span>
 <div class="selwrap rv d1" id="selwrap"><h1 data-i18n="h1">O seu <span class="swt">negócio digital</span> <span class="swt">inteiro,</span> pronto para <span class="swoosh"><span class="it gtxt">vender mais.</span><svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C 80 4, 200 2, 296 10"/></svg></span></h1><div class="selbox" id="selbox"><span class="seltag" id="selsize"></span><i class="hd h-tl"></i><i class="hd h-tr"></i><i class="hd h-bl"></i><i class="hd h-br"></i></div><span class="cur cur-l" id="curl" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2l7.5 19 2.6-7.7L21 10.8z" fill="currentColor" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/></svg><b>Lewis</b></span></div>
-<p class="sub rv d2" data-i18n="heroSub">Estratégia, posicionamento, identidade visual, sites e páginas de vendas, tráfego pago, criativos e automações com IA. <b>Uma operação completa</b> para experts e empresas que querem crescer.</p>
+<p class="sub rv d2" data-i18n="heroSub">Estratégia, posicionamento, identidade visual, sites e páginas de vendas, tráfego pago, criativos, sistemas, fotografia, vídeos e automações com IA. <b>Uma operação completa</b> para experts e empresas que querem crescer.</p>
 <div class="ctas rv d3" style="position:relative">
 <span class="cur cur-v" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2l7.5 19 2.6-7.7L21 10.8z" fill="currentColor" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/></svg><b data-i18n="curYou">Você</b></span>
 <a data-origem="hero" class="botao" href="https://wa.me/5547984456073?text=Ol%C3%A1%2C%20Tiago!%20Quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio."><span class="tx" data-i18n="ctaHero">Quero crescer com a Alpha</span><span class="ic">↗</span></a>
@@ -1719,8 +1740,8 @@ main>section:has(+ .tabw),main>.fitas+section:has(+ .tabw){padding-bottom:200px!
 <div class="wrap">
 <div class="fhead">
 <div><span class="eyebrow rv" data-i18n="fotEy">Fotografia · Isabelly Budnhak Lewis</span>
-<h2 class="h2 words" style="max-width:760px" data-i18n="fotH">Agora a Alpha também <span class="it gtxt">fotografa.</span></h2>
-<p class="lead rv" data-i18n="fotLead">Ensaios, eventos e fotos para marcas e experts, com uma década de trabalhos autorais. A mesma imagem que aparece no seu site, nos anúncios e no Instagram.</p></div>
+<h2 class="h2 words" style="max-width:760px" data-i18n="fotH">Fotografia que conta <span class="it gtxt">a sua história.</span></h2>
+<p class="lead rv" data-i18n="fotLead">A fotografia sempre fez parte da Alpha. Ensaios, eventos e fotos para marcas e experts, com uma década de trabalhos autorais: a mesma imagem que aparece no seu site, nos anúncios e no Instagram.</p></div>
 <div class="ffil rv d1" role="group" aria-label="Filtrar fotos" id="ffil" data-i18n-attr="aria-label:fotAria">
 <button type="button" data-f="all" aria-pressed="true" data-i18n="fotAll">Todos</button>
 <button type="button" data-f="cas" aria-pressed="false" data-i18n="fotCas">Casamentos</button>
@@ -1737,8 +1758,8 @@ main>section:has(+ .tabw),main>.fitas+section:has(+ .tabw){padding-bottom:200px!
 </div>
 </div>
 </section>
-<div class="tabw flat" style="--c:var(--paper2)" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
-<section class="deps lt wh" id="depoimentos">
+<div class="tabw up" style="--c:var(--bg)" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
+<section class="deps" id="depoimentos">
 <div class="wrap">
 <div class="center" style="gap:18px">
 <span class="eyebrow rv" data-i18n="depEy">Prova social</span>
@@ -1753,7 +1774,6 @@ main>section:has(+ .tabw),main>.fitas+section:has(+ .tabw){padding-bottom:200px!
 </div>
 </section>
 
-<div class="tabw up" style="--c:var(--bg)" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
 <section class="method" id="metodo">
 <div class="wrap">
 <div class="mcard rv">
@@ -1895,7 +1915,7 @@ pt:{
  agenda:m=>`Agenda de <b>${m}</b> aberta`,
  tb:m=>[`AGENDA DE <b>${m}</b> ABERTA`,'ESTRATÉGIA, DESIGN, TRÁFEGO E <b>IA</b> EM UM SÓ LUGAR','<b>99+</b> NO PAGESPEED DESKTOP','POUCAS VAGAS POR MÊS'],
  big:'alpha · marketing · design · tecnologia · ia · ',
- XW:['Estratégia','Branding','Sites e páginas','Tráfego pago','Criativos','IA e automação'],
+ XW:['Estratégia','Branding','Sites e páginas','Tráfego pago','Criativos','Sistemas','Fotografia','Vídeos','IA e automação'],
  P:[
   ['Instituto Souto','Site oficial · Preparatório policial','Site completo de um preparatório para Guarda Municipal e Polícia Militar: vídeo no topo, time de professores, vitrine de cursos e a plataforma do aluno, tudo em um lugar só.',['Vídeo no hero','Vitrine de cursos','Área do aluno']],
   ['Bruna Dallo Make-Up','Página de vendas · Maquiagem','Curso completo de maquiagem com clima editorial, preto e dourado, e a autoridade da Bruna no centro de tudo. Página em três idiomas.',['Identidade premium','3 idiomas','Método em etapas']],
@@ -1917,7 +1937,7 @@ pt:{
  OKS:['Diagnóstico concluído','Identidade visual aprovada','Site publicado · 99 no PageSpeed','Campanhas no ar','Automação de WhatsApp ativa','Relatório da semana enviado'],
  STEPS:[['Diagnóstico','Uma conversa para entender o negócio, o público, a oferta e onde você quer chegar.'],['Estratégia','Posicionamento, funil e plano de ação. Você aprova antes de começar.'],['Construção','Marca, site, páginas, criativos e automações produzidos pelo time.'],['Lançamento','Tudo no ar, com pixel, eventos e campanhas configurados.'],['Escala','Acompanhamento dos números e ajustes para vender mais.']],
  PDEL:['Raio-x do negócio','Plano de ação aprovado','Marca, site e criativos','Campanhas no ar','Relatórios e otimização'],step:'ETAPA',
- FAQ:[['A Alpha faz só página de vendas?','Não. A Alpha cuida do negócio digital inteiro: estratégia, posicionamento, identidade visual, sites e páginas, tráfego pago, criativos e automações com IA. Você pode contratar uma frente ou a operação completa.'],['Atende experts ou empresas?','Os dois. A Alpha nasceu para ajudar empresas e experts a construírem uma presença digital de alto nível.'],['Funciona para lançamento e para perpétuo?','Sim. Lançamento pede escassez e data; perpétuo pede uma estrutura que venda todos os dias. A estratégia muda conforme o seu modelo.']],
+ FAQ:[['A Alpha faz só página de vendas?','Não. A Alpha cuida do negócio digital inteiro: estratégia, posicionamento, identidade visual, sites e páginas, tráfego pago, criativos, sistemas sob medida, fotografia, vídeos e automações com IA. Você pode contratar uma frente ou a operação completa.'],['Atende experts ou empresas?','Os dois. A Alpha nasceu para ajudar empresas e experts a construírem uma presença digital de alto nível.'],['Funciona para lançamento e para perpétuo?','Sim. Lançamento pede escassez e data; perpétuo pede uma estrutura que venda todos os dias. A estratégia muda conforme o seu modelo.']],
  DEPS:[['Projeto digital','A página superou a expectativa. Os elementos, cores, cada seção… tudo ficou perfeito!',''],['Performance','Aquele ajuste melhorou muito a velocidade de carregamento. E nossa taxa de conversão está aumentando.',''],['Projeto internacional','“The design is super professional and the performance is way better.”','O design está super profissional e a performance muito melhor.']],
  via:'via WhatsApp',depOf:'Ver depoimento de',dep:'Depoimento',depPrev:'Depoimento anterior',depNext:'Próximo depoimento',depProof:'Print real · WhatsApp',depNxH:'O próximo depoimento <span class="it gtxt">pode ser o seu.</span>',depNxS:'Conte o seu projeto e veja o que a Alpha pode fazer pelo seu negócio.',depCtaS:'Quero esse resultado',depHint:'Prints reais, enviados pelos próprios clientes. Clique em um card para ver a conversa completa.',close:'Fechar',
  ARTS:[['Criativo / Campanha','Design com presença.','Criativo de campanha para curso de TRT'],['Criativo / Concursos','Comunicação que destaca.','Criativo para concurso PM SP'],['Criativo / Infoproduto','Visual pensado para converter.','Criativo de infoproduto Bruna Dallo']],
@@ -1931,7 +1951,7 @@ en:{
  agenda:m=>`<b>${m}</b> bookings open`,
  tb:m=>[`<b>${m}</b> BOOKINGS OPEN`,'STRATEGY, DESIGN, TRAFFIC AND <b>AI</b> IN ONE PLACE','<b>99+</b> ON DESKTOP PAGESPEED','LIMITED SPOTS EACH MONTH'],
  big:'alpha · marketing · design · technology · ai · ',
- XW:['Strategy','Branding','Websites & pages','Paid traffic','Creatives','AI & automation'],
+ XW:['Strategy','Branding','Websites & pages','Paid traffic','Creatives','Systems','Photography','Videos','AI & automation'],
  P:[
   ['Instituto Souto','Official website · Police exam prep','A complete website for a prep school for Municipal Guard and Military Police exams: video at the top, the teaching team, a course showcase and the student platform, all in one place.',['Hero video','Course showcase','Student area']],
   ['Bruna Dallo Make-Up','Sales page · Makeup','A complete makeup course with an editorial black-and-gold mood and Bruna’s authority at the center of everything. Page in three languages.',['Premium identity','3 languages','Step-by-step method']],
@@ -1953,7 +1973,7 @@ en:{
  OKS:['Diagnosis completed','Visual identity approved','Website live · 99 on PageSpeed','Campaigns running','WhatsApp automation active','Weekly report sent'],
  STEPS:[['Diagnosis','A conversation to understand the business, the audience, the offer and where you want to go.'],['Strategy','Positioning, funnel and action plan. You approve before we start.'],['Build','Brand, website, pages, creatives and automations produced by the team.'],['Launch','Everything live, with pixel, events and campaigns set up.'],['Scale','Tracking the numbers and making adjustments to sell more.']],
  PDEL:['Business X-ray','Approved action plan','Brand, website and creatives','Campaigns live','Reports and optimization'],step:'STEP',
- FAQ:[['Does Alpha only build sales pages?','No. Alpha takes care of your entire digital business: strategy, positioning, visual identity, websites and pages, paid traffic, creatives and AI automations. You can hire a single service or the complete operation.'],['Do you work with experts or companies?','Both. Alpha was created to help companies and experts build a high-level digital presence.'],['Does it work for launches and evergreen sales?','Yes. A launch calls for scarcity and a deadline; evergreen calls for a structure that sells every day. The strategy adapts to your model.']],
+ FAQ:[['Does Alpha only build sales pages?','No. Alpha takes care of your entire digital business: strategy, positioning, visual identity, websites and pages, paid traffic, creatives, custom systems, photography, videos and AI automations. You can hire a single service or the complete operation.'],['Do you work with experts or companies?','Both. Alpha was created to help companies and experts build a high-level digital presence.'],['Does it work for launches and evergreen sales?','Yes. A launch calls for scarcity and a deadline; evergreen calls for a structure that sells every day. The strategy adapts to your model.']],
  DEPS:[['Digital project','The page exceeded my expectations. The elements, the colors, every section… everything turned out perfect!',''],['Performance','That tweak greatly improved the loading speed. And our conversion rate is going up.',''],['International project','The design is super professional and the performance is way better.','']],
  via:'via WhatsApp',depOf:'View testimonial from',dep:'Testimonial',depPrev:'Previous testimonial',depNext:'Next testimonial',depProof:'Real screenshot · WhatsApp',depNxH:'The next testimonial <span class="it gtxt">could be yours.</span>',depNxS:'Tell me about your project and see what Alpha can do for your business.',depCtaS:'I want these results',depHint:'Real screenshots, sent by the clients themselves. Click a card to see the full conversation.',close:'Close',
  ARTS:[['Creative / Campaign','Design with presence.','Campaign creative for a TRT exam course'],['Creative / Public exams','Communication that stands out.','Creative for the PM SP exam'],['Creative / Digital product','Visuals built to convert.','Digital product creative for Bruna Dallo']],
@@ -1964,7 +1984,7 @@ en:{
  nav1:'Projects',nav2:'Method',nav3:'Process',nav4:'FAQ',ctaNav:'Talk to Alpha',langAria:'Language',
  pill:'Marketing <b>·</b> Design <b>·</b> Technology <b>·</b> AI',
  h1:`Your <span class="swt">entire</span> <span class="swt">digital business,</span> ready to ${SW('sell more.')}`,
- curYou:'You',heroSub:'Strategy, positioning, visual identity, websites and sales pages, paid traffic, creatives and AI automations. <b>A complete operation</b> for experts and companies that want to grow.',
+ curYou:'You',heroSub:'Strategy, positioning, visual identity, websites and sales pages, paid traffic, creatives, systems, photography, videos and AI automations. <b>A complete operation</b> for experts and companies that want to grow.',
  ctaHero:'I want to grow with Alpha',heroSee:'See live projects',chip1t:'Performance',chip2t:'Complete operation',chip2s:'from ad to sale',
  expertsP:'Experts and companies that have trusted <b>Alpha</b>',
  probEy:'The problem',probH:'You have an amazing product. But the business around it was <span class="it gtxt">thrown together in a rush.</span>',
@@ -1996,7 +2016,7 @@ es:{
  agenda:m=>`Agenda de <b>${m}</b> abierta`,
  tb:m=>[`AGENDA DE <b>${m}</b> ABIERTA`,'ESTRATEGIA, DISEÑO, TRÁFICO E <b>IA</b> EN UN SOLO LUGAR','<b>99+</b> EN PAGESPEED ESCRITORIO','POCOS CUPOS POR MES'],
  big:'alpha · marketing · diseño · tecnología · ia · ',
- XW:['Estrategia','Branding','Sitios y páginas','Tráfico pago','Creativos','IA y automatización'],
+ XW:['Estrategia','Branding','Sitios y páginas','Tráfico pago','Creativos','Sistemas','Fotografía','Videos','IA y automatización'],
  P:[
   ['Instituto Souto','Sitio oficial · Preparación policial','Sitio completo de una academia preparatoria para Guardia Municipal y Policía Militar: video en la portada, equipo de profesores, vitrina de cursos y la plataforma del alumno, todo en un solo lugar.',['Video en la portada','Vitrina de cursos','Área del alumno']],
   ['Bruna Dallo Make-Up','Página de ventas · Maquillaje','Curso completo de maquillaje con un clima editorial en negro y dorado, y la autoridad de Bruna en el centro de todo. Página en tres idiomas.',['Identidad premium','3 idiomas','Método por etapas']],
@@ -2018,7 +2038,7 @@ es:{
  OKS:['Diagnóstico concluido','Identidad visual aprobada','Sitio publicado · 99 en PageSpeed','Campañas activas','Automatización de WhatsApp activa','Informe semanal enviado'],
  STEPS:[['Diagnóstico','Una conversación para entender el negocio, el público, la oferta y adónde quieres llegar.'],['Estrategia','Posicionamiento, embudo y plan de acción. Tú apruebas antes de empezar.'],['Construcción','Marca, sitio, páginas, creativos y automatizaciones producidos por el equipo.'],['Lanzamiento','Todo publicado, con píxel, eventos y campañas configurados.'],['Escala','Seguimiento de los números y ajustes para vender más.']],
  PDEL:['Radiografía del negocio','Plan de acción aprobado','Marca, sitio y creativos','Campañas activas','Informes y optimización'],step:'ETAPA',
- FAQ:[['¿Alpha hace solo páginas de ventas?','No. Alpha se encarga de todo tu negocio digital: estrategia, posicionamiento, identidad visual, sitios y páginas, tráfico pago, creativos y automatizaciones con IA. Puedes contratar un solo servicio o la operación completa.'],['¿Trabajan con expertos o con empresas?','Con ambos. Alpha nació para ayudar a empresas y expertos a construir una presencia digital de alto nivel.'],['¿Funciona para lanzamientos y para ventas perpetuas?','Sí. Un lanzamiento exige escasez y fecha; el perpetuo exige una estructura que venda todos los días. La estrategia cambia según tu modelo.']],
+ FAQ:[['¿Alpha hace solo páginas de ventas?','No. Alpha se encarga de todo tu negocio digital: estrategia, posicionamiento, identidad visual, sitios y páginas, tráfico pago, creativos, sistemas a medida, fotografía, videos y automatizaciones con IA. Puedes contratar un solo servicio o la operación completa.'],['¿Trabajan con expertos o con empresas?','Con ambos. Alpha nació para ayudar a empresas y expertos a construir una presencia digital de alto nivel.'],['¿Funciona para lanzamientos y para ventas perpetuas?','Sí. Un lanzamiento exige escasez y fecha; el perpetuo exige una estructura que venda todos los días. La estrategia cambia según tu modelo.']],
  DEPS:[['Proyecto digital','La página superó mis expectativas. Los elementos, los colores, cada sección… ¡todo quedó perfecto!',''],['Rendimiento','Ese ajuste mejoró mucho la velocidad de carga. Y nuestra tasa de conversión está aumentando.',''],['Proyecto internacional','El diseño es súper profesional y el rendimiento es mucho mejor.','']],
  via:'vía WhatsApp',depOf:'Ver testimonio de',dep:'Testimonio',depPrev:'Testimonio anterior',depNext:'Siguiente testimonio',depProof:'Captura real · WhatsApp',depNxH:'El próximo testimonio <span class="it gtxt">puede ser el tuyo.</span>',depNxS:'Cuéntame tu proyecto y descubre lo que Alpha puede hacer por tu negocio.',depCtaS:'Quiero ese resultado',depHint:'Capturas reales, enviadas por los propios clientes. Haz clic en una tarjeta para ver la conversación completa.',close:'Cerrar',
  ARTS:[['Creativo / Campaña','Diseño con presencia.','Creativo de campaña para un curso de TRT'],['Creativo / Concursos','Comunicación que destaca.','Creativo para el concurso PM SP'],['Creativo / Infoproducto','Un visual pensado para convertir.','Creativo de infoproducto de Bruna Dallo']],
@@ -2029,7 +2049,7 @@ es:{
  nav1:'Proyectos',nav2:'Método',nav3:'Proceso',nav4:'Preguntas',ctaNav:'Hablar con Alpha',langAria:'Idioma',
  pill:'Marketing <b>·</b> Diseño <b>·</b> Tecnología <b>·</b> IA',
  h1:`Tu <span class="swt">negocio digital</span> <span class="swt">completo,</span> listo para ${SW('vender más.')}`,
- curYou:'Tú',heroSub:'Estrategia, posicionamiento, identidad visual, sitios y páginas de ventas, tráfico pago, creativos y automatizaciones con IA. <b>Una operación completa</b> para expertos y empresas que quieren crecer.',
+ curYou:'Tú',heroSub:'Estrategia, posicionamiento, identidad visual, sitios y páginas de ventas, tráfico pago, creativos, sistemas, fotografía, videos y automatizaciones con IA. <b>Una operación completa</b> para expertos y empresas que quieren crecer.',
  ctaHero:'Quiero crecer con Alpha',heroSee:'Ver proyectos en línea',chip1t:'Rendimiento',chip2t:'Operación completa',chip2s:'del anuncio a la venta',
  expertsP:'Expertos y empresas que ya confiaron en <b>Alpha</b>',
  probEy:'El problema',probH:'Tienes un producto increíble. Pero el negocio a su alrededor está <span class="it gtxt">armado a las apuradas.</span>',
@@ -2061,7 +2081,7 @@ fr:{
  agenda:m=>`Créneaux de <b>${m}</b> disponibles`,
  tb:m=>[`CRÉNEAUX DE <b>${m}</b> DISPONIBLES`,'STRATÉGIE, DESIGN, ACQUISITION ET <b>IA</b> AU MÊME ENDROIT','<b>99+</b> SUR PAGESPEED DESKTOP','PEU DE PLACES PAR MOIS'],
  big:'alpha · marketing · design · technologie · ia · ',
- XW:['Stratégie','Branding','Sites et pages','Publicité payante','Créatifs','IA et automatisation'],
+ XW:['Stratégie','Branding','Sites et pages','Publicité payante','Créatifs','Systèmes','Photographie','Vidéos','IA et automatisation'],
  P:[
   ['Instituto Souto','Site officiel · Prépa concours de police','Site complet d’une prépa aux concours de la Garde municipale et de la Police militaire'+NB+': vidéo en haut de page, équipe de professeurs, vitrine des formations et plateforme élève, tout au même endroit.',['Vidéo en hero','Vitrine des formations','Espace élève']],
   ['Bruna Dallo Make-Up','Page de vente · Maquillage','Formation complète de maquillage dans une ambiance éditoriale noir et or, avec l’autorité de Bruna au cœur de tout. Page en trois langues.',['Identité premium','3 langues','Méthode par étapes']],
@@ -2083,7 +2103,7 @@ fr:{
  OKS:['Diagnostic terminé','Identité visuelle validée','Site en ligne · 99 sur PageSpeed','Campagnes lancées','Automatisation WhatsApp active','Rapport hebdo envoyé'],
  STEPS:[['Diagnostic','Un échange pour comprendre l’activité, l’audience, l’offre et où vous voulez aller.'],['Stratégie','Positionnement, tunnel et plan d’action. Vous validez avant le lancement.'],['Construction','Marque, site, pages, créatifs et automatisations produits par l’équipe.'],['Lancement','Tout est en ligne, avec pixel, événements et campagnes configurés.'],['Croissance','Suivi des chiffres et ajustements pour vendre plus.']],
  PDEL:['Radiographie de l’activité','Plan d’action validé','Marque, site et créatifs','Campagnes en ligne','Rapports et optimisation'],step:'ÉTAPE',
- FAQ:[['Alpha ne fait-elle que des pages de vente'+NB+'?','Non. Alpha prend en charge toute votre activité digitale'+NB+': stratégie, positionnement, identité visuelle, sites et pages, publicité payante, créatifs et automatisations IA. Vous pouvez choisir un seul service ou l’opération complète.'],['Vous travaillez avec des experts ou des entreprises'+NB+'?','Les deux. Alpha est née pour aider entreprises et experts à bâtir une présence digitale haut de gamme.'],['Ça marche pour un lancement et pour l’evergreen'+NB+'?','Oui. Un lancement demande de la rareté et une date'+NB+'; l’evergreen demande une structure qui vend tous les jours. La stratégie s’adapte à votre modèle.']],
+ FAQ:[['Alpha ne fait-elle que des pages de vente'+NB+'?','Non. Alpha prend en charge toute votre activité digitale'+NB+': stratégie, positionnement, identité visuelle, sites et pages, publicité payante, créatifs, systèmes sur mesure, photographie, vidéos et automatisations IA. Vous pouvez choisir un seul service ou l’opération complète.'],['Vous travaillez avec des experts ou des entreprises'+NB+'?','Les deux. Alpha est née pour aider entreprises et experts à bâtir une présence digitale haut de gamme.'],['Ça marche pour un lancement et pour l’evergreen'+NB+'?','Oui. Un lancement demande de la rareté et une date'+NB+'; l’evergreen demande une structure qui vend tous les jours. La stratégie s’adapte à votre modèle.']],
  DEPS:[['Projet digital','La page a dépassé mes attentes. Les éléments, les couleurs, chaque section… tout est parfait'+NB+'!',''],['Performance','Cet ajustement a beaucoup amélioré la vitesse de chargement. Et notre taux de conversion augmente.',''],['Projet international','Le design est super professionnel et les performances sont bien meilleures.','']],
  via:'via WhatsApp',depOf:'Voir le témoignage de',dep:'Témoignage',depPrev:'Témoignage précédent',depNext:'Témoignage suivant',depProof:'Capture réelle · WhatsApp',depNxH:'Le prochain témoignage <span class="it gtxt">pourrait être le vôtre.</span>',depNxS:'Parlez-moi de votre projet et découvrez ce qu’Alpha peut faire pour votre activité.',depCtaS:'Je veux ces résultats',depHint:'De vraies captures, envoyées par les clients eux-mêmes. Cliquez sur une carte pour voir la conversation complète.',close:'Fermer',
  ARTS:[['Créatif / Campagne','Un design qui s’impose.','Créatif de campagne pour une formation TRT'],['Créatif / Concours','Une communication qui se démarque.','Créatif pour le concours PM SP'],['Créatif / Infoproduit','Un visuel pensé pour convertir.','Créatif d’infoproduit pour Bruna Dallo']],
@@ -2094,7 +2114,7 @@ fr:{
  nav1:'Projets',nav2:'Méthode',nav3:'Processus',nav4:'FAQ',ctaNav:'Parler à Alpha',langAria:'Langue',
  pill:'Marketing <b>·</b> Design <b>·</b> Technologie <b>·</b> IA',
  h1:`Votre <span class="swt">activité digitale</span> <span class="swt">complète,</span> prête à ${SW('vendre plus.')}`,
- curYou:'Vous',heroSub:'Stratégie, positionnement, identité visuelle, sites et pages de vente, publicité payante, créatifs et automatisations IA. <b>Une opération complète</b> pour les experts et les entreprises qui veulent grandir.',
+ curYou:'Vous',heroSub:'Stratégie, positionnement, identité visuelle, sites et pages de vente, publicité payante, créatifs, systèmes, photographie, vidéos et automatisations IA. <b>Une opération complète</b> pour les experts et les entreprises qui veulent grandir.',
  ctaHero:'Je veux grandir avec Alpha',heroSee:'Voir les projets en ligne',chip1t:'Performance',chip2t:'Opération complète',chip2s:'de la pub à la vente',
  expertsP:'Experts et entreprises qui ont fait confiance à <b>Alpha</b>',
  probEy:'Le problème',probH:'Vous avez un produit incroyable. Mais l’activité autour a été <span class="it gtxt">montée à la va-vite.</span>',
@@ -2129,11 +2149,11 @@ ins('es',['CFO PMERJ · Instituto Souto','Página de ventas · Concurso militar'
 ins('fr',['CFO PMERJ · Instituto Souto','Page de vente · Concours militaire','Prépa au concours d’officier de la PMERJ'+NB+': instructeur et blason en haut, rubans croisés, un tableau de planification tactique qui se construit au défilement et une offre noir et or.',['Tableau tactique animé','Rubans croisés','Identité noir et or']]);
 ['en','es','fr'].forEach(l=>{TX[l].moreB=TX[l].moreB.replace('4','5')});
 Object.assign(TX.pt,{FC:{cas:'Casamento',fes:'Festa',ens:'Ensaio'}});
-Object.assign(TX.en,{nav5:'Photography',fotEy:'Photography · Isabelly Budnhak Lewis',fotH:'Alpha now does <span class="it gtxt">photography too.</span>',fotLead:'Portrait sessions, events and photos for brands and experts, backed by a decade of signature work. The same images that show up on your website, your ads and your Instagram.',fotAria:'Filter photos',fotAll:'All',fotCas:'Weddings',fotFes:'Parties',fotEns:'Sessions',fotCrB:'Photos by Isabelly Budnhak Lewis',fotCrS:'Weddings, parties, portrait sessions and brand photos · Francisco Beltrão, Brazil',fotSite:'See full portfolio ↗',fotCta:'I want photos like these',FC:{cas:'Wedding',fes:'Party',ens:'Session'},
+Object.assign(TX.en,{nav5:'Photography',fotEy:'Photography · Isabelly Budnhak Lewis',fotH:'Photography that tells <span class="it gtxt">your story.</span>',fotLead:'Photography has always been part of Alpha. Portrait sessions, events and photos for brands and experts, backed by a decade of signature work: the same images that show up on your website, your ads and your Instagram.',fotAria:'Filter photos',fotAll:'All',fotCas:'Weddings',fotFes:'Parties',fotEns:'Sessions',fotCrB:'Photos by Isabelly Budnhak Lewis',fotCrS:'Weddings, parties, portrait sessions and brand photos · Francisco Beltrão, Brazil',fotSite:'See full portfolio ↗',fotCta:'I want photos like these',FC:{cas:'Wedding',fes:'Party',ens:'Session'},
  isBadge:'Photography · Alpha',isAlt:'Isabelly Budnhak Lewis, Alpha’s photographer',isEy:'Photography expert',isH:'Who is behind Alpha’s <span class="gtxt">photos?</span>',isRole:'Photographer and image director.',isP1:'For a decade I’ve photographed weddings, parties, portrait sessions and portraits with a signature eye, capturing what is most genuine in each person.',isP2:'At ALPHA, I create the images that put a face on brands and experts: positioning shoots, product photos, behind the scenes and event coverage, made for your website, ads and social media.',isT1:'Brand shoots',isT2:'Events',isT3:'Weddings and parties',faqLead:'Everything people usually ask before the first contact. Still have a question? Message me.',faqCta:'Ask on WhatsApp'});
-Object.assign(TX.es,{nav5:'Fotografía',fotEy:'Fotografía · Isabelly Budnhak Lewis',fotH:'Ahora Alpha también <span class="it gtxt">fotografía.</span>',fotLead:'Sesiones, eventos y fotos para marcas y expertos, con una década de trabajos de autor. Las mismas imágenes que aparecen en tu sitio, tus anuncios y tu Instagram.',fotAria:'Filtrar fotos',fotAll:'Todas',fotCas:'Bodas',fotFes:'Fiestas',fotEns:'Sesiones',fotCrB:'Fotos de Isabelly Budnhak Lewis',fotCrS:'Bodas, fiestas, sesiones y fotos de marca · Francisco Beltrão, Brasil',fotSite:'Ver portafolio completo ↗',fotCta:'Quiero fotos así',FC:{cas:'Boda',fes:'Fiesta',ens:'Sesión'},
+Object.assign(TX.es,{nav5:'Fotografía',fotEy:'Fotografía · Isabelly Budnhak Lewis',fotH:'Fotografía que cuenta <span class="it gtxt">tu historia.</span>',fotLead:'La fotografía siempre fue parte de Alpha. Sesiones, eventos y fotos para marcas y expertos, con una década de trabajos de autor: las mismas imágenes que aparecen en tu sitio, tus anuncios y tu Instagram.',fotAria:'Filtrar fotos',fotAll:'Todas',fotCas:'Bodas',fotFes:'Fiestas',fotEns:'Sesiones',fotCrB:'Fotos de Isabelly Budnhak Lewis',fotCrS:'Bodas, fiestas, sesiones y fotos de marca · Francisco Beltrão, Brasil',fotSite:'Ver portafolio completo ↗',fotCta:'Quiero fotos así',FC:{cas:'Boda',fes:'Fiesta',ens:'Sesión'},
  isBadge:'Fotografía · Alpha',isAlt:'Isabelly Budnhak Lewis, fotógrafa de Alpha',isEy:'Experta en fotografía',isH:'¿Quién firma las fotos de <span class="gtxt">ALPHA?</span>',isRole:'Fotógrafa y directora de imagen.',isP1:'Hace una década que fotografío bodas, fiestas, sesiones y retratos con una mirada de autor, registrando lo más auténtico de cada persona.',isP2:'En ALPHA, creo las imágenes que dan rostro a las marcas y a los expertos: fotos de posicionamiento, producto, detrás de escena y cobertura de eventos, pensadas para el sitio, los anuncios y las redes.',isT1:'Sesiones de marca',isT2:'Eventos',isT3:'Bodas y fiestas',faqLead:'Todo lo que suelen preguntar antes del primer contacto. ¿Te quedó alguna duda? Escríbeme.',faqCta:'Preguntar por WhatsApp'});
-Object.assign(TX.fr,{nav5:'Photographie',fotEy:'Photographie · Isabelly Budnhak Lewis',fotH:'Alpha fait désormais aussi de la <span class="it gtxt">photo.</span>',fotLead:'Séances, événements et photos pour les marques et les experts, avec dix ans de travail d’auteur. Les mêmes images sur votre site, vos publicités et votre Instagram.',fotAria:'Filtrer les photos',fotAll:'Toutes',fotCas:'Mariages',fotFes:'Fêtes',fotEns:'Séances',fotCrB:'Photos d’Isabelly Budnhak Lewis',fotCrS:'Mariages, fêtes, séances et photos de marque · Francisco Beltrão, Brésil',fotSite:'Voir le portfolio complet ↗',fotCta:'Je veux des photos comme ça',FC:{cas:'Mariage',fes:'Fête',ens:'Séance'},
+Object.assign(TX.fr,{nav5:'Photographie',fotEy:'Photographie · Isabelly Budnhak Lewis',fotH:'Des photos qui racontent <span class="it gtxt">votre histoire.</span>',fotLead:'La photographie a toujours fait partie d’Alpha. Séances, événements et photos pour les marques et les experts, avec dix ans de travail d’auteur'+NB+': les mêmes images sur votre site, vos publicités et votre Instagram.',fotAria:'Filtrer les photos',fotAll:'Toutes',fotCas:'Mariages',fotFes:'Fêtes',fotEns:'Séances',fotCrB:'Photos d’Isabelly Budnhak Lewis',fotCrS:'Mariages, fêtes, séances et photos de marque · Francisco Beltrão, Brésil',fotSite:'Voir le portfolio complet ↗',fotCta:'Je veux des photos comme ça',FC:{cas:'Mariage',fes:'Fête',ens:'Séance'},
  isBadge:'Photographie · Alpha',isAlt:'Isabelly Budnhak Lewis, photographe d’Alpha',isEy:'Experte en photographie',isH:'Qui signe les photos d’<span class="gtxt">ALPHA'+NB+'?</span>',isRole:'Photographe et directrice de l’image.',isP1:'Depuis dix ans, je photographie mariages, fêtes, séances et portraits avec un regard d’auteur, en saisissant ce que chaque personne a de plus vrai.',isP2:'Chez ALPHA, je crée les images qui donnent un visage aux marques et aux experts'+NB+': photos de positionnement, de produit, coulisses et couverture d’événements, pensées pour le site, les publicités et les réseaux.',isT1:'Séances de marque',isT2:'Événements',isT3:'Mariages et fêtes',faqLead:'Tout ce qu’on demande souvent avant le premier contact. Encore une question'+NB+'? Écrivez-moi.',faqCta:'Poser ma question sur WhatsApp'});
 }
 const D=TX[LANG];
