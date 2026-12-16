@@ -1201,6 +1201,165 @@ html[lang="fr"] .val2 .cur2{order:2}
 .mv-ads .ctr{position:absolute;z-index:3;right:6%;top:6%;padding:7px 11px;border-radius:999px;background:rgba(6,8,7,.9);border:1px solid #2E6B45;font-size:12px;font-weight:700;color:var(--g1)}
 @media(max-width:860px){.mviz{min-height:400px}}
 @media(max-width:600px){.mv{padding:22px 18px 80px}.mv-tile{min-height:110px;padding:12px}.mv-tile img{width:84px}.mv-aa{font-size:48px}.mv-sw i{height:54px;font-size:0;padding:0}.mv-sw{gap:6px}.mv-gauge{width:80px;height:80px;right:12px;top:12px}.mv-gauge b{font-size:22px}.mv-fun>div{min-height:50px;padding:0 14px}.mv-fun b{font-size:14px}}
+
+/* =================== v2 · identidade por seção (estilo Oficial PMERJ) =================== */
+:root{--img-pmerj-sm:url(pmerj-sm.webp);--paper:#F4F2EC;--paper2:#FFFFFF;--warm:#FAF7F2;--pline:rgba(16,20,16,.09)}
+html.ld{--img-pmerj:url(pmerj.webp)}
+/* fitas cruzadas */
+.fitas{position:relative;height:190px;overflow:hidden;z-index:6;margin:-40px 0 -40px;pointer-events:none}
+.fita{position:absolute;left:-10%;width:120%;white-space:nowrap;overflow:hidden;padding:17px 0;text-transform:uppercase;font-size:20px;font-weight:600;letter-spacing:.02em;color:#F3F5F1}
+.fita.a{top:76px;transform:rotate(-3deg);z-index:2;background:linear-gradient(180deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,.03) 45%,rgba(0,0,0,.25) 100%),rgba(14,19,16,.45);backdrop-filter:blur(10px) saturate(140%);-webkit-backdrop-filter:blur(10px) saturate(140%);border-top:1px solid rgba(255,255,255,.2);border-bottom:1px solid rgba(255,255,255,.07);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 -1px 0 rgba(0,0,0,.4),0 18px 40px rgba(0,0,0,.55);text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.fita.a:after{content:"";position:absolute;top:0;bottom:0;left:0;width:30%;background:linear-gradient(90deg,transparent,rgba(142,240,166,.12),transparent);animation:fsheen 6s linear infinite}
+.fita.b{top:46px;transform:rotate(-.6deg);opacity:.5;color:transparent;text-shadow:0 0 5px rgba(255,255,255,.75);background:linear-gradient(180deg,#121714,#070907 55%,#0c100d);border-top:1px solid rgba(255,255,255,.08)}
+.fita.b .fic{opacity:.5}
+.ftk{display:inline-flex;animation:fmar 45s linear infinite;will-change:transform}
+.fita.b .ftk{animation-direction:reverse;animation-duration:60s}
+.ftk span{display:inline-flex;align-items:center;gap:22px;padding-right:22px}
+.fic{width:16px;height:16px;flex:none;color:#5DD488;filter:drop-shadow(0 0 6px rgba(93,212,136,.6))}
+@keyframes fmar{to{transform:translateX(-50%)}}
+@keyframes fsheen{from{transform:translateX(-100%)}to{transform:translateX(440%)}}
+@media(max-width:600px){.fitas{height:150px;margin:-30px 0}.fita{font-size:15px;padding:13px 0}.fita.a{top:62px}.fita.b{top:38px}}
+@media(prefers-reduced-motion:reduce){.ftk,.fita.a:after{animation:none}}
+
+/* divisória em aba */
+.tabw{position:relative;height:0;z-index:7;pointer-events:none}
+.tabw .tab{position:absolute;left:50%;top:-87px;transform:translateX(-50%);width:min(700px,88vw);height:88px;filter:drop-shadow(0 -4px 26px rgba(42,166,90,.55));clip-path:inset(-80px -80px 0 -80px)}
+.tabw .tab:before{content:"";position:absolute;inset:0;background:var(--c);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 88' preserveAspectRatio='none'%3E%3Cpath d='M0 88 Q66 88 70 46 Q74 0 124 0 L556 0 Q606 0 610 46 Q614 88 680 88 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 88' preserveAspectRatio='none'%3E%3Cpath d='M0 88 Q66 88 70 46 Q74 0 124 0 L556 0 Q606 0 610 46 Q614 88 680 88 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+html{overflow-x:clip}
+.tabw .glo{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:min(1000px,100vw);height:340px;background:radial-gradient(ellipse 50% 100% at 50% 100%,rgba(42,166,90,.34),rgba(30,127,68,.10) 45%,transparent 72%)}
+.tabw.up .glo{background:radial-gradient(ellipse 50% 100% at 50% 100%,rgba(42,166,90,.20),transparent 66%);height:260px}
+.tabw.up .tab{filter:drop-shadow(0 -4px 22px rgba(42,166,90,.35))}
+.tabw.flat .tab{filter:none}.tabw.flat .glo{display:none}
+@media(max-width:600px){.tabw .tab{height:54px;top:-53px}}
+
+/* seções claras */
+.lt{background:var(--paper)!important;color:var(--inkm)}
+.lt.wh{background:var(--paper2)!important}
+.lt.wm{background:var(--warm)!important}
+.lt .h2{color:var(--ink)}
+.lt .lead{color:var(--inkm)}
+.lt .lead b{color:var(--ink)}
+.lt .gtxt{background:linear-gradient(92deg,#1E7F44 0%,#2AA65A 55%,#4FB571 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lt .eyebrow{color:var(--ink);background:#fff;border:1px solid var(--pline);padding:6px 16px 6px 6px;border-radius:999px;font-size:13px;letter-spacing:.01em;text-transform:none;font-weight:600;box-shadow:0 6px 20px -8px rgba(0,0,0,.16)}
+.lt .eyebrow::before{width:24px;height:24px;border-radius:50%;opacity:1;background:radial-gradient(circle,#8EF0A6 0 3px,rgba(142,240,166,.25) 3.5px 5px,transparent 5.5px),#0B100D}
+.lt.wh .eyebrow{background:var(--paper)}
+.lt .ghost{border-color:rgba(16,20,16,.16);color:var(--ink)}
+.lt .ghost:hover{border-color:#2AA65A;background:rgba(42,166,90,.08)}
+/* cabeçalho dividido (título à esquerda, apoio à direita) */
+.shead{display:grid;grid-template-columns:1.7fr 1fr;gap:48px;align-items:end;text-align:left}
+.shead>div{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.shead .lead{max-width:440px;justify-self:end;padding-bottom:8px}
+@media(max-width:860px){.shead{grid-template-columns:1fr;gap:18px}.shead .lead{justify-self:start}}
+/* kicker "//" nas seções escuras */
+.dkk{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--g1)}
+.dkk::before{content:"// ";color:#3E8A58}
+
+/* projetos em fundo claro */
+.port.lt{padding:120px 0 130px}
+.port.lt .ftab{background:#E8E4DA;color:#59615A;border-color:rgba(16,20,16,.06)}
+.port.lt .ftab:hover{color:var(--ink)}
+.port.lt .ftab[aria-selected="true"]{background:var(--card2);color:#F3F5F1;border-color:var(--line2)}
+.port.lt .ftab .sc{background:#F4F2EC;border-color:rgba(16,20,16,.1);color:#1E7F44}
+.port.lt .ftab[aria-selected="true"] .sc{background:#122218;border-color:#24432F;color:var(--g1)}
+.port.lt .folder{filter:drop-shadow(0 50px 60px rgba(16,30,20,.28))}
+.lt .more2{background:#fff;border-color:var(--pline);box-shadow:0 20px 50px -30px rgba(16,30,20,.35)}
+.lt .mtx b{color:var(--ink)}.lt .mtx span{color:var(--inkm)}
+.lt .mstack i,.lt .mstack span{border-color:#fff}
+
+/* depoimentos em fundo claro */
+.deps.lt{padding:130px 0 130px}
+.deps.lt::before{background:radial-gradient(ellipse at center,rgba(42,166,90,.16),transparent 62%)}
+.lt .rating{background:var(--paper);border-color:var(--pline);color:var(--inkm)}
+.lt .rating b{color:var(--ink)}
+.lt .av4 i{border-color:#fff}
+.lt .dk-hint{color:#8A918B}
+
+/* processo em fundo claro */
+#processo.lt{padding:130px 0 140px!important}
+.lt .ptrack{background:#E2DED4}
+.lt .pcd{background:#fff;border:1px solid var(--pline);padding:22px 22px 24px;box-shadow:0 20px 40px -30px rgba(16,30,20,.3)}
+.lt .pcd .pic{background:var(--paper);border-color:var(--pline);color:#A3AAA4}
+.lt .pcd h3{color:#9AA29C}.lt .pcd p{color:#A6ACA7}.lt .pn2{color:#B4BAB5}
+.lt .pcd .pdl{border-color:var(--pline);color:#A6ACA7}
+.lt .pcd.act{border-color:rgba(42,166,90,.35);box-shadow:0 30px 60px -30px rgba(42,166,90,.45)}
+.lt .pcd.act .pic{background:linear-gradient(145deg,#1E5C36,#0F2A1A);border-color:#3E8A58;color:#CDF59A}
+.lt .pcd.act h3{color:var(--ink)}.lt .pcd.act p{color:var(--inkm)}.lt .pcd.act .pn2{color:#1E7F44}
+.lt .pcd.act .pdl{color:#1E7F44;border-color:rgba(42,166,90,.4);background:rgba(42,166,90,.08)}
+
+/* dúvidas (layout lateral) */
+#duvidas.lt{padding:130px 0 150px!important;margin-top:0}
+#duvidas.lt::before{display:none}
+.qgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.qside{position:sticky;top:110px;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.qside .botao{margin-top:10px}
+.lt .faq{margin:0;max-width:none}
+.lt .faq details{background:#fff;border-color:var(--pline)}
+.lt .faq details[open]{background:#fff;border-color:rgba(42,166,90,.45);box-shadow:0 18px 40px -28px rgba(20,60,30,.4)}
+.lt .faq summary{color:var(--ink)}
+.lt .faq .pl{border:0;background:var(--paper);color:#1E7F44}
+.lt .faq details[open] .pl{background:linear-gradient(135deg,#9FF5B6,#24A85A);color:#04210F}
+.lt .faq .ans{color:var(--inkm)}
+@media(max-width:860px){.qgrid{grid-template-columns:1fr;gap:34px}.qside{position:static}}
+
+/* fundadores */
+.fnd{padding-top:150px!important}
+.fgrid.rev{grid-template-columns:minmax(0,1fr) minmax(0,.82fr);margin-top:150px}
+.fgrid.rev .fphoto{order:2}
+.fphoto .fbadge{position:absolute;left:16px;bottom:16px;z-index:2;display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border-radius:999px;background:rgba(6,8,7,.78);backdrop-filter:blur(8px);border:1px solid #2A3830;font-size:12px;font-weight:600;color:#D6DED8}
+.fphoto .fbadge i{width:7px;height:7px;border-radius:50%;background:#8EF0A6;box-shadow:0 0 10px #8EF0A6}
+.fsig{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.fsig span{padding:7px 13px;border-radius:999px;border:1px solid #233029;background:rgba(42,166,90,.06);font-size:13px;color:#CFE0D4}
+@media(max-width:900px){.fgrid.rev{grid-template-columns:1fr;margin-top:90px}.fgrid.rev .fphoto{order:0}}
+
+/* ======= FOTOGRAFIA ======= */
+.fotos{padding:130px 0 120px;overflow:hidden}
+.fotos .bgw{position:absolute;right:-2%;top:40px;font-size:clamp(120px,17vw,250px);font-weight:700;letter-spacing:-.06em;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(16,20,16,.07);pointer-events:none;user-select:none;white-space:nowrap}
+.fhead{position:relative;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end}
+.fhead>div:first-child{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.fhead .lead{max-width:560px}
+.ffil{display:inline-flex;gap:4px;padding:6px;border-radius:999px;background:#fff;border:1px solid var(--pline);box-shadow:0 10px 30px -18px rgba(0,0,0,.25)}
+.ffil button{font:inherit;font-size:15px;font-weight:600;color:var(--inkm);background:none;border:0;padding:11px 20px;border-radius:999px;cursor:pointer;transition:background .3s,color .3s}
+.ffil button:hover{color:var(--ink)}
+.ffil button[aria-pressed="true"]{background:linear-gradient(145deg,#1E5C36,#0B100D);color:#fff;box-shadow:0 8px 20px -8px rgba(30,92,54,.7)}
+.fhud{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin:44px 0 18px;padding:12px 18px;border-radius:14px;background:#0B100D;color:#9FB0A4;font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase}
+.fhud .rec{display:inline-flex;align-items:center;gap:8px;color:#F3F5F1}
+.fhud .rec i{width:8px;height:8px;border-radius:50%;background:#ff4d4d;box-shadow:0 0 10px #ff4d4d;animation:recb 1.4s steps(2) infinite}
+.fhud .cnt{margin-left:auto;color:#8EF0A6}
+.fhud .bat{display:inline-block;width:22px;height:11px;border:1.5px solid #9FB0A4;border-radius:3px;position:relative;vertical-align:-1px}
+.fhud .bat:after{content:"";position:absolute;inset:1.5px 4px 1.5px 1.5px;background:#8EF0A6;border-radius:1px}
+@keyframes recb{50%{opacity:.2}}
+.fgal{columns:4 230px;column-gap:16px}
+.fph{position:relative;break-inside:avoid;margin:0 0 16px;border-radius:18px;overflow:hidden;background:#E8E4DA;transform:translateZ(0);transition:opacity .45s,transform .45s}
+.fph img{display:block;width:100%;height:auto;transition:transform .9s cubic-bezier(.2,.8,.2,1),filter .6s}
+.fph:hover img{transform:scale(1.05)}
+.fph::before{content:"";position:absolute;inset:14px;z-index:2;pointer-events:none;opacity:0;transform:scale(1.06);transition:opacity .35s,transform .35s;
+ background:linear-gradient(#fff,#fff) left top/22px 2px no-repeat,linear-gradient(#fff,#fff) left top/2px 22px no-repeat,linear-gradient(#fff,#fff) right top/22px 2px no-repeat,linear-gradient(#fff,#fff) right top/2px 22px no-repeat,linear-gradient(#fff,#fff) left bottom/22px 2px no-repeat,linear-gradient(#fff,#fff) left bottom/2px 22px no-repeat,linear-gradient(#fff,#fff) right bottom/22px 2px no-repeat,linear-gradient(#fff,#fff) right bottom/2px 22px no-repeat}
+.fph::after{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;z-index:2;border:1.5px solid rgba(255,255,255,.85);border-radius:50%;opacity:0;transform:scale(1.6);transition:opacity .35s,transform .35s;pointer-events:none}
+.fph:hover::before,.fph:hover::after{opacity:1;transform:none}
+.fph .cap{position:absolute;left:12px;right:12px;bottom:12px;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;background:rgba(6,8,7,.62);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font-size:13px;font-weight:600;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s}
+.fph .cap small{font:600 10.5px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;color:#8EF0A6;text-transform:uppercase}
+.fph:hover .cap{opacity:1;transform:none}
+.fph.off{display:none}
+.fph.pop{animation:fpop .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes fpop{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.fcred{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px;margin-top:40px;padding:18px 20px;border-radius:22px;background:#fff;border:1px solid var(--pline);box-shadow:0 20px 50px -30px rgba(16,30,20,.3)}
+.fcred .av{width:62px;height:62px;border-radius:50%;background:#0B100D url(isabelly.webp) 50% 18%/160% auto no-repeat;box-shadow:0 0 0 3px #fff,0 0 0 5px #2AA65A}
+.fcred b{display:block;color:var(--ink);font-size:18px;letter-spacing:-.02em}
+.fcred>div>span{display:block;margin-top:3px;font-size:15px;color:var(--inkm)}
+.fcred .bt{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:860px){.fhead{grid-template-columns:1fr}.ffil{overflow-x:auto;max-width:100%}.ffil button{padding:10px 15px;font-size:14px}.fcred{grid-template-columns:1fr;justify-items:center;text-align:center}.fcred .bt{justify-content:center}.fgal{columns:2 150px;column-gap:10px}.fph{margin-bottom:10px;border-radius:14px}.fhud{gap:8px 14px;font-size:10.5px}.fhud .hx{display:none}}
+
+
+.vign,.pblur{transition:opacity .6s ease}
+html.onlt .vign{opacity:0!important}
+html.onlt .pblur{opacity:.35}
+/* leque final com 5 páginas */
+.fan a:nth-child(1){--r:-13deg;--y:70px;z-index:1}
+.fan a:nth-child(2){--r:-6deg;--y:24px;z-index:2}
+.fan a:nth-child(3){--r:0deg;--y:0px;z-index:3}
+.fan a:nth-child(4){--r:6deg;--y:24px;z-index:2}
+.fan a:nth-child(5){--r:13deg;--y:70px;z-index:1}
+@media(max-width:700px){.fan a{width:clamp(110px,27vw,170px);margin:0 -26px}}
 </style>
 </head>
 <body>
@@ -1218,7 +1377,7 @@ html[lang="fr"] .val2 .cur2{order:2}
 <header class="nav" id="nav">
 <div class="wrap in">
 <a class="logo" href="#topo" aria-label="Alpha, início" data-i18n-attr="aria-label:logoAria"><img src="logo.png" alt="Alpha" width="96" height="34" style="height:30px;width:auto;display:block"></a>
-<nav class="menu" aria-label="Seções" data-i18n-attr="aria-label:navAria"><a href="#projetos" data-i18n="nav1">Projetos</a><a href="#metodo" data-i18n="nav2">Método</a><a href="#processo" data-i18n="nav3">Processo</a><a href="#duvidas" data-i18n="nav4">Dúvidas</a></nav>
+<nav class="menu" aria-label="Seções" data-i18n-attr="aria-label:navAria"><a href="#projetos" data-i18n="nav1">Projetos</a><a href="#metodo" data-i18n="nav2">Método</a><a href="#processo" data-i18n="nav3">Processo</a><a href="#fotos" data-i18n="nav5">Fotografia</a><a href="#duvidas" data-i18n="nav4">Dúvidas</a></nav>
 <div class="hright">
 <div class="lang" id="lang">
 <button class="lbtn" type="button" id="lbtn" aria-haspopup="true" aria-expanded="false" aria-controls="lmenu" aria-label="Idioma" data-i18n-attr="aria-label:langAria"><svg class="glb" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span id="lcode">PT</span><svg class="chv" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
@@ -1254,8 +1413,9 @@ html[lang="fr"] .val2 .cur2{order:2}
 <p data-i18n="expertsP">Experts e empresas que já confiaram na <b>Alpha</b></p>
 <div class="emq"><div class="track" id="experts"></div></div>
 </div>
-<div class="xband" aria-hidden="true"><div class="xin"><div class="xtrack" id="xtrack"></div></div></div>
 </section>
+<div class="fitas" aria-hidden="true"><div class="fita b"><div class="ftk"></div></div><div class="fita a"><div class="ftk"></div></div></div>
+
 
 <section class="prob">
 <div class="wrap">
@@ -1318,13 +1478,13 @@ html[lang="fr"] .val2 .cur2{order:2}
 </div>
 </section>
 
-<section class="port" id="projetos">
-<div class="divider" aria-hidden="true"><svg viewBox="0 0 380 30" preserveAspectRatio="none"><path d="M0 0 L56 30 L324 30 L380 0 Z" fill="#060807"/><path class="ln" d="M0 .75 L56 30 L324 30 L380 .75" fill="none" stroke="#2AA65A" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg></div>
+<div class="tabw " style="--c:var(--paper)" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
+<section class="port lt" id="projetos">
 <div class="wrap">
-<div class="center" style="gap:18px">
-<span class="eyebrow rv" data-i18n="portEy">Sites e páginas ao vivo</span>
-<h2 class="h2 words" style="max-width:900px" data-i18n="portH">Não é print. São as páginas <span class="it gtxt">rodando agora,</span> aqui dentro.</h2>
-<p class="lead rv" style="max-width:640px" data-i18n="portLead">Abra a pasta, escolha um projeto e navegue pela página real. Ao lado, a nota que o Google deu para cada uma.</p>
+<div class="shead">
+<div><span class="eyebrow rv" data-i18n="portEy">Sites e páginas ao vivo</span>
+<h2 class="h2 words" data-i18n="portH">Não é print. São as páginas <span class="it gtxt">rodando agora,</span> aqui dentro.</h2></div>
+<p class="lead rv" data-i18n="portLead">Abra a pasta, escolha um projeto e navegue pela página real. Ao lado, a nota que o Google deu para cada uma.</p>
 </div>
 <div class="folder rv">
 <div class="ftabs" role="tablist" aria-label="Projetos" data-i18n-attr="aria-label:nav1" id="ftabs"></div>
@@ -1338,12 +1498,13 @@ html[lang="fr"] .val2 .cur2{order:2}
 </div>
 <div class="more2 rv">
 <div class="mstack" aria-hidden="true"><i style="background-image:var(--img-art2)"></i><i style="background-image:var(--img-bruna)"></i><i style="background-image:var(--img-art1)"></i><span>+</span></div>
-<div class="mtx"><b data-i18n="moreB">Esses 4 projetos são só uma amostra.</b><span data-i18n="moreS">Tem muito mais no Behance: marcas, sites, campanhas e criativos.</span></div>
+<div class="mtx"><b data-i18n="moreB">Esses 5 projetos são só uma amostra.</b><span data-i18n="moreS">Tem muito mais no Behance: marcas, sites, campanhas e criativos.</span></div>
 <div class="mbt"><a class="ghost" href="https://www.behance.net/2k_lewis" target="_blank" rel="noopener" data-i18n="moreBeh">Ver Behance ↗</a><a data-origem="projetos" class="botao sm" href="https://wa.me/5547984456073?text=Ol%C3%A1%2C%20Tiago!%20Quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio."><span class="tx" data-i18n="moreCall">Me chamar</span><span class="ic">↗</span></a></div>
 </div>
 </div>
 </section>
 
+<div class="tabw up" style="--c:var(--bg)" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
 <section class="sis" id="sistemas">
 <div class="wrap">
 <div class="center" style="gap:18px">
@@ -1542,7 +1703,32 @@ html[lang="fr"] .val2 .cur2{order:2}
 </div>
 </section>
 
-<section class="deps" id="depoimentos">
+<div class="tabw " style="--c:var(--warm)" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
+<section class="fotos lt wm" id="fotos">
+<span class="bgw" aria-hidden="true">Fotografia</span>
+<div class="wrap">
+<div class="fhead">
+<div><span class="eyebrow rv" data-i18n="fotEy">Fotografia · Isabelly Budnhak Lewis</span>
+<h2 class="h2 words" style="max-width:760px" data-i18n="fotH">Agora a Alpha também <span class="it gtxt">fotografa.</span></h2>
+<p class="lead rv" data-i18n="fotLead">Ensaios, eventos e fotos para marcas e experts, com uma década de trabalhos autorais. A mesma imagem que aparece no seu site, nos anúncios e no Instagram.</p></div>
+<div class="ffil rv d1" role="group" aria-label="Filtrar fotos" id="ffil" data-i18n-attr="aria-label:fotAria">
+<button type="button" data-f="all" aria-pressed="true" data-i18n="fotAll">Todos</button>
+<button type="button" data-f="cas" aria-pressed="false" data-i18n="fotCas">Casamentos</button>
+<button type="button" data-f="fes" aria-pressed="false" data-i18n="fotFes">Festas</button>
+<button type="button" data-f="ens" aria-pressed="false" data-i18n="fotEns">Ensaios</button>
+</div>
+</div>
+<div class="fhud rv" aria-hidden="true"><span class="rec"><i></i>REC</span><span>ISO 400</span><span>f/2.8</span><span>1/250</span><span class="hx">35mm</span><span class="hx">RAW</span><span class="cnt" id="fcnt">12</span><span class="bat"></span></div>
+<div class="fgal" id="fgal"></div>
+<div class="fcred rv">
+<span class="av" aria-hidden="true"></span>
+<div><b data-i18n="fotCrB">Fotos por Isabelly Budnhak Lewis</b><span data-i18n="fotCrS">Casamentos, festas, ensaios e fotos de posicionamento · Francisco Beltrão – PR</span></div>
+<div class="bt"><a class="ghost" href="https://www.isabellyfotografias.com.br/" target="_blank" rel="noopener" data-i18n="fotSite">Ver portfólio completo ↗</a><a data-origem="fotos" class="botao sm" href="https://wa.me/5547984456073?text=Ol%C3%A1%2C%20Tiago!%20Quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio."><span class="tx" data-i18n="fotCta">Quero fotos assim</span><span class="ic">↗</span></a></div>
+</div>
+</div>
+</section>
+<div class="tabw flat" style="--c:var(--paper2)" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
+<section class="deps lt wh" id="depoimentos">
 <div class="wrap">
 <div class="center" style="gap:18px">
 <span class="eyebrow rv" data-i18n="depEy">Prova social</span>
@@ -1557,6 +1743,7 @@ html[lang="fr"] .val2 .cur2{order:2}
 </div>
 </section>
 
+<div class="tabw up" style="--c:var(--bg)" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
 <section class="method" id="metodo">
 <div class="wrap">
 <div class="mcard rv">
@@ -1588,7 +1775,8 @@ html[lang="fr"] .val2 .cur2{order:2}
 </div>
 </section>
 
-<section style="padding:0 0 120px">
+<div class="fitas" aria-hidden="true"><div class="fita b"><div class="ftk"></div></div><div class="fita a"><div class="ftk"></div></div></div>
+<section style="padding:80px 0 120px">
 <div class="wrap">
 <div class="center" style="gap:18px">
 <span class="eyebrow rv" data-i18n="difEy">A diferença</span>
@@ -1608,23 +1796,24 @@ html[lang="fr"] .val2 .cur2{order:2}
 </div>
 </section>
 
-<section id="processo" style="padding:0 0 120px">
+<div class="tabw " style="--c:var(--paper)" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
+<section id="processo" class="lt">
 <div class="wrap">
-<div class="center" style="gap:18px">
-<span class="eyebrow rv" data-i18n="procEy">Como funciona</span>
-<h2 class="h2 words" style="max-width:860px" data-i18n="procH">Do diagnóstico à escala, <span class="it gtxt">passo a passo.</span></h2>
-<p class="lead rv" style="max-width:600px" data-i18n="procLead">Você acompanha cada etapa e aprova antes de seguir. Nada vai para o ar sem o seu ok.</p>
+<div class="shead">
+<div><span class="eyebrow rv" data-i18n="procEy">Como funciona</span>
+<h2 class="h2 words" data-i18n="procH">Do diagnóstico à escala, <span class="it gtxt">passo a passo.</span></h2></div>
+<p class="lead rv" data-i18n="procLead">Você acompanha cada etapa e aprova antes de seguir. Nada vai para o ar sem o seu ok.</p>
 </div>
 <div class="proc" id="proc"><div class="ptrack" aria-hidden="true"><i id="pfill"></i><b id="pdot"></b></div><div class="pcards" id="pcards"></div></div>
 </div>
 </section>
 
+<div class="tabw up" style="--c:var(--bg)" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
 <section class="mentor fnd" id="mentor">
-<div class="fdiv" aria-hidden="true"></div>
 <div class="wrap fgrid">
-<div class="fphoto rv"><img src="founder.webp" alt="Tiago Lewis, fundador da Alpha" data-i18n-attr="alt:fAlt" width="500" height="500" loading="lazy"></div>
+<div class="fphoto rv"><span class="fbadge"><i></i>CEO · Alpha</span><img src="founder.webp" alt="Tiago Lewis, fundador da Alpha" data-i18n-attr="alt:fAlt" width="500" height="500" loading="lazy"></div>
 <div class="ftx">
-<span class="fey rv" data-i18n="fey">Fundador</span>
+<span class="fey rv dkk" data-i18n="fey">Fundador</span>
 <h2 class="fh rv d1" data-i18n="fh">Quem é o fundador da <span class="gtxt">ALPHA?</span></h2>
 <p class="fname rv d2">Tiago Lewis</p>
 <p class="frole rv d2" data-i18n="frole">Designer, web designer e estrategista digital.</p>
@@ -1633,18 +1822,34 @@ html[lang="fr"] .val2 .cur2{order:2}
 <p class="fp rv d4" data-i18n="fp3">Hoje, conto com uma equipe qualificada para atender cada projeto com excelência — profissionais que já ajudaram empresas e experts a faturarem milhões através de estratégias, campanhas, páginas e experiências digitais.</p>
 </div>
 </div>
+<div class="wrap fgrid rev">
+<div class="fphoto rv"><span class="fbadge"><i></i><span data-i18n="isBadge">Fotografia · Alpha</span></span><img src="isabelly.webp" alt="Isabelly Budnhak Lewis, fotógrafa da Alpha" data-i18n-attr="alt:isAlt" width="600" height="710" loading="lazy"></div>
+<div class="ftx">
+<span class="fey rv dkk" data-i18n="isEy">Expert em fotografia</span>
+<h2 class="fh rv d1" data-i18n="isH">Quem assina as fotos da <span class="gtxt">ALPHA?</span></h2>
+<p class="fname rv d2">Isabelly Budnhak Lewis</p>
+<p class="frole rv d2" data-i18n="isRole">Fotógrafa e diretora de imagem.</p>
+<p class="fp rv d3" data-i18n="isP1">Há uma década fotografo casamentos, festas, ensaios e retratos com um olhar autoral, registrando o que cada pessoa tem de mais verdadeiro.</p>
+<p class="fp rv d3" data-i18n="isP2">Na ALPHA, cuido das imagens que dão rosto às marcas e aos experts: fotos de posicionamento, produto, bastidores e cobertura de eventos, pensadas para o site, os anúncios e as redes.</p>
+<div class="fsig rv d4"><span data-i18n="isT1">Ensaios de marca</span><span data-i18n="isT2">Eventos</span><span data-i18n="isT3">Casamentos e festas</span></div>
+</div>
+</div>
 </section>
 
-<section id="duvidas" style="padding:0 0 40px">
-<div class="wrap">
-<div class="center" style="gap:18px">
+<div class="tabw " style="--c:var(--paper)" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
+<section id="duvidas" class="lt">
+<div class="wrap qgrid">
+<div class="qside">
 <span class="eyebrow rv" data-i18n="faqEy">Dúvidas</span>
 <h2 class="h2 words" data-i18n="faqH">Antes de você <span class="it gtxt">me chamar.</span></h2>
+<p class="lead rv" data-i18n="faqLead">Tudo o que costumam perguntar antes do primeiro contato. Ficou alguma dúvida? Me chama.</p>
+<a data-origem="duvidas" class="botao sm rv" href="https://wa.me/5547984456073?text=Ol%C3%A1%2C%20Tiago!%20Quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio."><span class="tx" data-i18n="faqCta">Tirar dúvida no WhatsApp</span><span class="ic">↗</span></a>
 </div>
 <div class="faq" id="faq"></div>
 </div>
 </section>
 
+<div class="tabw up" style="--c:var(--bg)" aria-hidden="true"><i class="glo"></i><i class="tab"></i></div>
 <section class="final">
 <div class="big" aria-hidden="true" id="bigtx">alpha · marketing · design · tecnologia · ia · alpha · marketing · design · tecnologia · ia · </div>
 <div class="wrap center">
@@ -1905,6 +2110,22 @@ fr:{
  finH:`Votre prochain niveau commence par une ${SW('bonne stratégie.')}`,finLead:'Dites-moi où en est votre activité aujourd’hui. Je vous montre où sont les opportunités et quelles seraient les prochaines étapes.',finCta:'Parler à Tiago sur WhatsApp',finNote:'Peu de projets par mois, pour que chacun reçoive toute notre attention.',
  foot:'© 2026 Alpha · Marketing · Design · Technologie · IA',waAria:'Discuter sur WhatsApp'
 }};
+
+/* ===== v2: CFO PMERJ no portfólio + fotografia + fundadores ===== */
+{const ins=(l,row)=>TX[l].P.splice(3,0,row);
+ins('pt',['CFO PMERJ · Instituto Souto','Página de vendas · Concurso militar','Preparatório para Oficial da PMERJ: instrutor e brasão no topo, fitas cruzadas, um quadro de planejamento tático que se monta na rolagem e a oferta em preto e dourado.',['Quadro tático animado','Fitas cruzadas','Identidade preto e dourado']]);
+ins('en',['CFO PMERJ · Instituto Souto','Sales page · Military police exam','Prep course for PMERJ officer candidates: instructor and crest at the top, crossed ribbons, a tactical planning board that builds as you scroll and a black-and-gold offer.',['Animated tactical board','Crossed ribbons','Black-and-gold identity']]);
+ins('es',['CFO PMERJ · Instituto Souto','Página de ventas · Concurso militar','Preparación para Oficial de la PMERJ: instructor y escudo arriba, cintas cruzadas, un tablero de planificación táctica que se arma con el scroll y la oferta en negro y dorado.',['Tablero táctico animado','Cintas cruzadas','Identidad negro y dorado']]);
+ins('fr',['CFO PMERJ · Instituto Souto','Page de vente · Concours militaire','Prépa au concours d’officier de la PMERJ'+NB+': instructeur et blason en haut, rubans croisés, un tableau de planification tactique qui se construit au défilement et une offre noir et or.',['Tableau tactique animé','Rubans croisés','Identité noir et or']]);
+['en','es','fr'].forEach(l=>{TX[l].moreB=TX[l].moreB.replace('4','5')});
+Object.assign(TX.pt,{FC:{cas:'Casamento',fes:'Festa',ens:'Ensaio'}});
+Object.assign(TX.en,{nav5:'Photography',fotEy:'Photography · Isabelly Budnhak Lewis',fotH:'Alpha now does <span class="it gtxt">photography too.</span>',fotLead:'Portrait sessions, events and photos for brands and experts, backed by a decade of signature work. The same images that show up on your website, your ads and your Instagram.',fotAria:'Filter photos',fotAll:'All',fotCas:'Weddings',fotFes:'Parties',fotEns:'Sessions',fotCrB:'Photos by Isabelly Budnhak Lewis',fotCrS:'Weddings, parties, portrait sessions and brand photos · Francisco Beltrão, Brazil',fotSite:'See full portfolio ↗',fotCta:'I want photos like these',FC:{cas:'Wedding',fes:'Party',ens:'Session'},
+ isBadge:'Photography · Alpha',isAlt:'Isabelly Budnhak Lewis, Alpha’s photographer',isEy:'Photography expert',isH:'Who is behind Alpha’s <span class="gtxt">photos?</span>',isRole:'Photographer and image director.',isP1:'For a decade I’ve photographed weddings, parties, portrait sessions and portraits with a signature eye, capturing what is most genuine in each person.',isP2:'At ALPHA, I create the images that put a face on brands and experts: positioning shoots, product photos, behind the scenes and event coverage, made for your website, ads and social media.',isT1:'Brand shoots',isT2:'Events',isT3:'Weddings and parties',faqLead:'Everything people usually ask before the first contact. Still have a question? Message me.',faqCta:'Ask on WhatsApp'});
+Object.assign(TX.es,{nav5:'Fotografía',fotEy:'Fotografía · Isabelly Budnhak Lewis',fotH:'Ahora Alpha también <span class="it gtxt">fotografía.</span>',fotLead:'Sesiones, eventos y fotos para marcas y expertos, con una década de trabajos de autor. Las mismas imágenes que aparecen en tu sitio, tus anuncios y tu Instagram.',fotAria:'Filtrar fotos',fotAll:'Todas',fotCas:'Bodas',fotFes:'Fiestas',fotEns:'Sesiones',fotCrB:'Fotos de Isabelly Budnhak Lewis',fotCrS:'Bodas, fiestas, sesiones y fotos de marca · Francisco Beltrão, Brasil',fotSite:'Ver portafolio completo ↗',fotCta:'Quiero fotos así',FC:{cas:'Boda',fes:'Fiesta',ens:'Sesión'},
+ isBadge:'Fotografía · Alpha',isAlt:'Isabelly Budnhak Lewis, fotógrafa de Alpha',isEy:'Experta en fotografía',isH:'¿Quién firma las fotos de <span class="gtxt">ALPHA?</span>',isRole:'Fotógrafa y directora de imagen.',isP1:'Hace una década que fotografío bodas, fiestas, sesiones y retratos con una mirada de autor, registrando lo más auténtico de cada persona.',isP2:'En ALPHA, creo las imágenes que dan rostro a las marcas y a los expertos: fotos de posicionamiento, producto, detrás de escena y cobertura de eventos, pensadas para el sitio, los anuncios y las redes.',isT1:'Sesiones de marca',isT2:'Eventos',isT3:'Bodas y fiestas',faqLead:'Todo lo que suelen preguntar antes del primer contacto. ¿Te quedó alguna duda? Escríbeme.',faqCta:'Preguntar por WhatsApp'});
+Object.assign(TX.fr,{nav5:'Photographie',fotEy:'Photographie · Isabelly Budnhak Lewis',fotH:'Alpha fait désormais aussi de la <span class="it gtxt">photo.</span>',fotLead:'Séances, événements et photos pour les marques et les experts, avec dix ans de travail d’auteur. Les mêmes images sur votre site, vos publicités et votre Instagram.',fotAria:'Filtrer les photos',fotAll:'Toutes',fotCas:'Mariages',fotFes:'Fêtes',fotEns:'Séances',fotCrB:'Photos d’Isabelly Budnhak Lewis',fotCrS:'Mariages, fêtes, séances et photos de marque · Francisco Beltrão, Brésil',fotSite:'Voir le portfolio complet ↗',fotCta:'Je veux des photos comme ça',FC:{cas:'Mariage',fes:'Fête',ens:'Séance'},
+ isBadge:'Photographie · Alpha',isAlt:'Isabelly Budnhak Lewis, photographe d’Alpha',isEy:'Experte en photographie',isH:'Qui signe les photos d’<span class="gtxt">ALPHA'+NB+'?</span>',isRole:'Photographe et directrice de l’image.',isP1:'Depuis dix ans, je photographie mariages, fêtes, séances et portraits avec un regard d’auteur, en saisissant ce que chaque personne a de plus vrai.',isP2:'Chez ALPHA, je crée les images qui donnent un visage aux marques et aux experts'+NB+': photos de positionnement, de produit, coulisses et couverture d’événements, pensées pour le site, les publicités et les réseaux.',isT1:'Séances de marque',isT2:'Événements',isT3:'Mariages et fêtes',faqLead:'Tout ce qu’on demande souvent avant le premier contact. Encore une question'+NB+'? Écrivez-moi.',faqCta:'Poser ma question sur WhatsApp'});
+}
 const D=TX[LANG];
 try{localStorage.setItem('alpha-lang',LANG)}catch(e){}
 if(LANG!=='pt'){
@@ -1944,6 +2165,7 @@ const PB=[
  {key:'souto',url:'https://siteoficial.institutosouto.com.br/',domain:'siteoficial.institutosouto.com.br',d:99,m:100,a:95,bp:100,seo:100},
  {key:'bruna',url:'https://brunadallo.vercel.app/',domain:'brunadallo.vercel.app',d:100,m:95,a:90,bp:100,seo:100},
  {key:'trt5',url:'https://trt5.oesquadraodeelite.com.br/',domain:'trt5.oesquadraodeelite.com.br',m:95},
+ {key:'pmerj',url:'https://oficialpmerj.institutosouto.com.br/',domain:'oficialpmerj.institutosouto.com.br',d:100,m:99,a:100,bp:100,seo:100},
  {key:'apostila',url:'https://apostila.saogoncalo.institutosouto.com.br/',domain:'apostila.saogoncalo.institutosouto.com.br',d:100,m:98,a:92,bp:100,seo:100}
 ];
 const P=PB.map((p,i)=>{const t=D.P[i];return Object.assign({},p,{name:t[0],kind:t[1],desc:t[2],tags:t[3]})});
@@ -1973,7 +2195,8 @@ const tb='<span>'+D.tb(MON.toLocaleUpperCase(LOC)).map(s=>`<span>${s}</span>•`
 $('#topbar').innerHTML=tb+tb;
 const XW=D.XW.map((w,i)=>[w,['','o','','o','','g'][i]]);
 const xs=XW.map(w=>`<span class="xw ${w[1]}">${w[0]}</span><i class="xs"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></i>`).join('');
-$('#xtrack').innerHTML=xs+xs+xs;
+if($('#xtrack'))$('#xtrack').innerHTML=xs+xs+xs;
+{const it=D.XW.concat(D.XW).map(w=>`<span>${w}<svg class="fic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span>`).join('');document.querySelectorAll('.fitas .ftk').forEach(t=>t.innerHTML=it+it);}
 
 /* mural e avatares */
 let wall='';const ks=['souto','bruna','trt5','apostila'];
@@ -2027,6 +2250,19 @@ $('#pcards').innerHTML=STEPS.map((s,i)=>`<article class="pcd" data-i="${i}"><div
 $('#faq').innerHTML=FAQ.map(f=>`<details class="rv"><summary>${esc(f[0])}<span class="pl" aria-hidden="true">+</span></summary><div class="ans">${esc(f[1])}</div></details>`).join('');
 $('#fan').innerHTML=P.map(p=>`<a href="${p.url}" target="_blank" rel="noopener" style="background-image:var(--img-${p.key})" aria-label="${esc(D.open)} ${esc(p.name)}"><span>${esc(p.name)}<b>${p.d??p.m}</b></span></a>`).join('');
 
+
+
+/* vinheta some nas seções claras */
+(function(){const L=[...document.querySelectorAll('section.lt')];if(!L.length)return;let raf=0;const chk=()=>{raf=0;const y=innerHeight*.5;const on=L.some(e=>{const r=e.getBoundingClientRect();return r.top<y&&r.bottom>y});document.documentElement.classList.toggle('onlt',on)};addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(chk)},{passive:true});chk()})();
+/* ===== galeria de fotos ===== */
+(function(){const g=document.getElementById('fgal');if(!g)return;
+const F=[['01','cas','Saída dos noivos',720],['02','fes','15 anos · Bênção',320],['03','ens','Ensaio feminino',720],['06','ens','Ensaio gestante',640],['04','cas','Making of da noiva',720],['05','fes','Hora do parabéns',320],['11','fes','Aniversário de 1 ano',720],['07','cas','O primeiro beijo',360],['12','ens','Retrato em estúdio',720],['10','cas','Noiva e madrinhas',320],['14','fes','Pura alegria',584],['09','ens','Passeio em família',360]];
+const FC=D.FC||{cas:'Casamento',fes:'Festa',ens:'Ensaio'};
+g.innerHTML=F.map((f,i)=>`<figure class="fph" data-c="${f[1]}"><img src="fotos/f${f[0]}.webp" width="480" height="${f[3]}" loading="lazy" decoding="async" alt="${esc(LANG==='pt'?f[2]:FC[f[1]])} · Isabelly Budnhak Lewis"><figcaption class="cap">${esc(LANG==='pt'?f[2]:FC[f[1]])}<small>${String(i+1).padStart(3,'0')}</small></figcaption></figure>`).join('');
+const cnt=document.getElementById('fcnt'),bs=[...document.querySelectorAll('#ffil button')];
+const setF=k=>{let n=0;g.querySelectorAll('.fph').forEach(el=>{const on=k==='all'||el.dataset.c===k;el.classList.toggle('off',!on);if(on){n++;el.classList.remove('pop');void el.offsetWidth;el.classList.add('pop')}});bs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===k)));if(cnt)cnt.textContent=n};
+bs.forEach(b=>b.addEventListener('click',()=>setF(b.dataset.f)));if(cnt)cnt.textContent=F.length;
+})();
 /* contadores */
 const count=el=>{if(el.dataset.done)return;el.dataset.done=1;const to=+el.dataset.count,suf=el.dataset.suffix||'',t0=performance.now();const tk=t=>{const k=Math.min(1,(t-t0)/1300);el.textContent=Math.round(to*(1-Math.pow(1-k,3)))+suf;if(k<1)requestAnimationFrame(tk)};requestAnimationFrame(tk)};
 
