@@ -1401,6 +1401,18 @@ main>section:has(+ .tabw),main>.fitas+section:has(+ .tabw){padding-bottom:150px!
 /* celular: prévia leve do portfólio (sem carregar o site ao vivo) */
 @media(max-width:900px){#screen .pane{background-size:100% auto;background-position:50% 0}#screen .pane.act{animation:pscroll 16s ease-in-out 1s infinite alternate}#screen .pane .ld{display:none}}
 @keyframes pscroll{0%,8%{background-position:50% 0}92%,100%{background-position:50% 100%}}
+
+/* caso real: Cantinho do Céu */
+.case{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:56px;align-items:center;max-width:1080px;margin:90px auto 40px;padding:44px 48px;border-radius:30px;background:radial-gradient(ellipse at 85% 50%,rgba(42,166,90,.16),transparent 60%),linear-gradient(160deg,#0f1712,#090c0a);border:1px solid #1d2a22;text-align:left}
+.case-tx{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.case h3{font-size:clamp(26px,2.6vw,36px);line-height:1.1;letter-spacing:-.03em;color:#F3F5F1;margin:0}
+.case p{color:#A7B1A9;font-size:17px;line-height:1.6;margin:0;max-width:520px}
+.case-ch{display:flex;flex-wrap:wrap;gap:8px}
+.case-ch span{padding:7px 13px;border-radius:999px;border:1px solid #233029;background:rgba(42,166,90,.06);font-size:13px;color:#CFE0D4}
+.case-nt{color:#6F7C73;font-size:12.5px}
+.csph{width:270px;padding:9px;border-radius:40px;background:linear-gradient(160deg,#1b241e,#070908);border:1px solid #2a3a30;box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 6px rgba(255,255,255,.02)}
+.csph video{display:block;width:100%;height:auto;aspect-ratio:432/800;border-radius:32px;background:#e9eef7;object-fit:cover}
+@media(max-width:860px){.case{grid-template-columns:1fr;gap:34px;padding:30px 22px;margin:60px auto 30px;justify-items:center}.case-tx{align-items:flex-start}.csph{width:min(260px,72vw)}}
 /* leque final com 5 páginas */
 .fan a:nth-child(1){--r:-13deg;--y:70px;z-index:1}
 .fan a:nth-child(2){--r:-6deg;--y:24px;z-index:2}
@@ -1749,6 +1761,17 @@ main>section:has(+ .tabw),main>.fitas+section:has(+ .tabw){padding-bottom:150px!
 </div>
 <div class="chips" data-i18n="sisChips"><span>Dashboard</span><span>Agenda</span><span>Comandas</span><span>Caixa</span><span>Comissões</span><span>Relatórios</span><span>Clientes</span></div>
 <div class="sis-cta rv"><a data-origem="sistemas" class="botao" href="https://wa.me/5547984456073?text=Ol%C3%A1%2C%20Tiago!%20Quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio."><span class="tx" data-i18n="sisCta">Quero um sistema sob medida</span><span class="ic">↗</span></a><span class="sis-note" data-i18n="sisNote">Exemplo animado com dados fictícios. Cada sistema é desenhado do zero para o negócio do cliente.</span></div>
+<div class="case rv">
+<div class="case-tx">
+<span class="dkk" data-i18n="csEy">Sistema real em uso</span>
+<h3 data-i18n="csH">CMEI Cantinho do Céu · <span class="gtxt">Horários da equipe</span></h3>
+<p data-i18n="csP">Sistema que desenvolvemos para a escola organizar a hora atividade das professoras: quem sai, quem fica e quem cobre cada sala, dia a dia. Também reúne a semana da equipe, os contatos, o mural de comunicados e o calendário, tudo pensado para o celular.</p>
+<div class="case-ch"><span data-i18n="csT1">Hora atividade</span><span data-i18n="csT2">Semana da equipe</span><span data-i18n="csT3">Mural e calendário</span><span data-i18n="csT4">Feito para o celular</span></div>
+<a class="ghost case-lk" href="https://cantinho-do-ceu-horarios.vercel.app" target="_blank" rel="noopener" data-i18n="csLk">Conhecer o sistema ↗</a>
+<small class="case-nt" data-i18n="csNt">Gravação real do sistema. Nomes e fotos da equipe foram borrados para preservar a privacidade.</small>
+</div>
+<div class="csph"><video id="csVid" muted loop playsinline preload="none" poster="cantinho-demo.webp" width="432" height="800" aria-label="Demonstração do sistema de horários do CMEI Cantinho do Céu" data-i18n-attr="aria-label:csAlt"><source data-src="video/cantinho-demo.mp4" type="video/mp4"></video></div>
+</div>
 </div>
 </section>
 
@@ -2174,6 +2197,9 @@ Object.assign(TX.es,{nav5:'Fotografía',fotEy:'Fotografía · Isabelly Budnhak L
 Object.assign(TX.fr,{nav5:'Photographie',fotEy:'Photographie · Isabelly Budnhak Lewis',fotH:'Des photos qui racontent <span class="it gtxt">votre histoire.</span>',fotLead:'La photographie a toujours fait partie d’Alpha. Séances, événements et photos pour les marques et les experts, avec dix ans de travail d’auteur'+NB+': les mêmes images sur votre site, vos publicités et votre Instagram.',fotAria:'Filtrer les photos',fotAll:'Toutes',fotCas:'Mariages',fotFes:'Fêtes',fotEns:'Séances',fotCrB:'Photos d’Isabelly Budnhak Lewis',fotCrS:'Mariages, fêtes, séances et photos de marque · Francisco Beltrão, Brésil',fotSite:'Voir le portfolio complet ↗',fotCta:'Je veux des photos comme ça',FC:{cas:'Mariage',fes:'Fête',ens:'Séance'},
  isBadge:'Photographie · Alpha',isAlt:'Isabelly Budnhak Lewis, photographe d’Alpha',isEy:'Experte en photographie',isH:'Qui signe les photos d’<span class="gtxt">ALPHA'+NB+'?</span>',isRole:'Photographe et directrice de l’image.',isP1:'Depuis dix ans, je photographie mariages, fêtes, séances et portraits avec un regard d’auteur, en saisissant ce que chaque personne a de plus vrai.',isP2:'Chez ALPHA, je crée les images qui donnent un visage aux marques et aux experts'+NB+': photos de positionnement, de produit, coulisses et couverture d’événements, pensées pour le site, les publicités et les réseaux.',isT1:'Séances de marque',isT2:'Événements',isT3:'Mariages et fêtes',faqLead:'Tout ce qu’on demande souvent avant le premier contact. Encore une question'+NB+'? Écrivez-moi.',faqCta:'Poser ma question sur WhatsApp'});
 }
+Object.assign(TX.en,{csEy:'Real system in use',csH:'CMEI Cantinho do Céu · <span class="gtxt">Staff schedules</span>',csP:'A system we built for the school to organize teachers’ planning time: who steps out, who stays and who covers each classroom, day by day. It also brings together the team’s week, contacts, the notice board and the calendar, all designed for the phone.',csT1:'Planning time',csT2:'Team week',csT3:'Notice board & calendar',csT4:'Built for mobile',csLk:'See the system ↗',csNt:'Real recording of the system. Staff names and photos are blurred to protect their privacy.',csAlt:'Demo of the CMEI Cantinho do Céu scheduling system'});
+Object.assign(TX.es,{csEy:'Sistema real en uso',csH:'CMEI Cantinho do Céu · <span class="gtxt">Horarios del equipo</span>',csP:'Sistema que desarrollamos para que la escuela organice las horas de planificación de las docentes: quién sale, quién se queda y quién cubre cada sala, día a día. También reúne la semana del equipo, los contactos, el mural de avisos y el calendario, todo pensado para el celular.',csT1:'Horas de planificación',csT2:'Semana del equipo',csT3:'Mural y calendario',csT4:'Hecho para el celular',csLk:'Conocer el sistema ↗',csNt:'Grabación real del sistema. Los nombres y fotos del equipo están difuminados para proteger su privacidad.',csAlt:'Demostración del sistema de horarios del CMEI Cantinho do Céu'});
+Object.assign(TX.fr,{csEy:'Système réel en service',csH:'CMEI Cantinho do Céu · <span class="gtxt">Horaires de l’équipe</span>',csP:'Un système que nous avons conçu pour que l’école organise le temps de préparation des enseignantes'+NB+': qui sort, qui reste et qui couvre chaque classe, jour après jour. Il réunit aussi la semaine de l’équipe, les contacts, le panneau d’affichage et le calendrier, le tout pensé pour le mobile.',csT1:'Temps de préparation',csT2:'Semaine de l’équipe',csT3:'Affichage et calendrier',csT4:'Pensé pour le mobile',csLk:'Découvrir le système ↗',csNt:'Enregistrement réel du système. Les noms et photos de l’équipe sont floutés pour protéger leur vie privée.',csAlt:'Démonstration du système d’horaires du CMEI Cantinho do Céu'});
 const D=TX[LANG];
 try{localStorage.setItem('alpha-lang',LANG)}catch(e){}
 if(LANG!=='pt'){
@@ -2304,6 +2330,9 @@ $('#fan').innerHTML=P.map(p=>`<a href="${p.url}" target="_blank" rel="noopener" 
 /* vinheta some nas seções claras */
 (function(){const L=[...document.querySelectorAll('section.lt')];if(!L.length)return;let raf=0;const chk=()=>{raf=0;const y=innerHeight*.5;const H=innerHeight;const on=L.some(e=>{const r=e.getBoundingClientRect();return Math.min(H,r.bottom)-Math.max(0,r.top)>H*.3});document.documentElement.classList.toggle('onlt',on)};addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(chk)},{passive:true});chk()})();
 await new Promise(r=>setTimeout(r,0));
+
+/* vídeo do caso real: só carrega e toca quando aparece */
+(function(){const v=document.getElementById('csVid');if(!v)return;let ok=0;const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){if(!ok){ok=1;const s=v.querySelector('source');s.src=s.dataset.src;v.load()}v.play().catch(()=>{})}else if(ok)v.pause()})},{rootMargin:'200px'});io.observe(v)})();
 /* ===== galeria de fotos ===== */
 (function(){const g=document.getElementById('fgal');if(!g)return;
 const F=[['01','cas','Saída dos noivos',720],['02','fes','15 anos · Bênção',320],['03','ens','Ensaio feminino',720],['06','ens','Ensaio gestante',640],['04','cas','Making of da noiva',720],['05','fes','Hora do parabéns',320],['11','fes','Aniversário de 1 ano',720],['07','cas','O primeiro beijo',360],['12','ens','Retrato em estúdio',720],['10','cas','Noiva e madrinhas',320],['14','fes','Pura alegria',584],['09','ens','Passeio em família',360]];
